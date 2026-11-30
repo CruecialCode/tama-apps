@@ -7,7 +7,7 @@
       "devDependencies": {
         "@modelcontextprotocol/sdk": "1.32.1",
         "@types/node": "24.10.1",
-        "apps": "0.0.1-beta.142",
+        "apps": "file:./vendor/apps-0.0.1-beta.148.tgz",
         "graphql": "16.11.0",
         "simple-icons": "16.35.0",
         "typescript": "5.9.3",
@@ -29,7 +29,7 @@
 
     "ajv-formats": ["ajv-formats@3.0.1", "", { "dependencies": { "ajv": "^8.0.0" } }, "sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ=="],
 
-    "apps": ["apps@0.0.1-beta.142", "", { "dependencies": { "@cloudflare/workers-types": "5.20260729.1", "effect": "4.1.4" }, "peerDependencies": { "@modelcontextprotocol/sdk": "^1.31.0", "graphql": "^16.11.0", "react": "^19.2.0" }, "optionalPeers": ["@modelcontextprotocol/sdk", "graphql", "react"] }, "sha512-hJXCtwKcQX8ED+GAwuyHL5iSh/CnOu3y8bD/7D1CtmB6lvoRNEHVyAVA5zVn7SWkrYHX6g1AQ8vEpZXCX7ekXQ=="],
+    "apps": ["apps@./vendor/apps-0.0.1-beta.148.tgz", { "dependencies": { "@cloudflare/workers-types": "5.20260729.1", "effect": "4.1.4" }, "peerDependencies": { "@modelcontextprotocol/sdk": "^1.31.0", "graphql": "^16.11.0", "react": "^19.2.0" }, "optionalPeers": ["@modelcontextprotocol/sdk", "graphql", "react"] }, "sha512-J2Vg6y16AN+iKmgqSxv+o0uA9BMYCdSiSnDVH1TN6izBzD03YzVBsvuKNmw0Czac6Wm867xFZQq5FoUqjCnY4Q=="],
 
     "body-parser": ["body-parser@2.3.0", "", { "dependencies": { "bytes": "^3.1.2", "content-type": "^2.0.0", "debug": "^4.4.3", "http-errors": "^2.0.1", "iconv-lite": "^0.7.2", "on-finished": "^2.4.1", "qs": "^6.15.2", "raw-body": "^3.0.2", "type-is": "^2.1.0" } }, "sha512-2cGmJupaNgg+QUwVLAucDuWuoMZ6EX9iHDRswZ5lsNYEmwPaRknMPCLZz07yTzVq/83p4o/wzbDZbBrTvGGTIw=="],
 

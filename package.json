@@ -9,7 +9,7 @@
   "devDependencies": {
     "@modelcontextprotocol/sdk": "1.32.1",
     "@types/node": "24.10.1",
-    "apps": "0.0.1-beta.142",
+    "apps": "file:./vendor/apps-0.0.1-beta.148.tgz",
     "graphql": "16.11.0",
     "simple-icons": "16.35.0",
     "typescript": "5.9.3"
