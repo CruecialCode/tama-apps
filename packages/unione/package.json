@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/unione",
+  "name": "@tama/unione",
   "description": "Send and manage transactional email with UniOne: sending, templates, webhooks, domains, suppressions, projects and email validation.",
   "private": true,
   "type": "module",

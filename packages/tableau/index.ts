@@ -21,7 +21,7 @@ import { icons } from "./icon.js";
 
 const tableau = defineProvider({
   name: "Tableau",
-  // Tableau Cloud pods only. The token secret is a handle that Executor substitutes on requests to
+  // Tableau Cloud pods only. The token secret is a handle that Tama substitutes on requests to
   // these hosts; a Tableau Server (or any other) `server` value is refused with NetworkRefused
   // instead of receiving the secret.
   hosts: ["*.online.tableau.com"],

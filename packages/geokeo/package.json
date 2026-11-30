@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/geokeo",
+  "name": "@tama/geokeo",
   "description": "Forward and reverse geocoding with the Geokeo API.",
   "private": true,
   "type": "module",

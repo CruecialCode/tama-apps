@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/onlogist",
+  "name": "@tama/onlogist",
   "description": "Order vehicle transfers on ONLOGIST: orders, price offers, messages, locations, cost centers, changes, qualifications and invoices.",
   "private": true,
   "type": "module",

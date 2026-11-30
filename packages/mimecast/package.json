@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mimecast",
+  "name": "@tama/mimecast",
   "description": "Mimecast API 2.0: email security gateway, audit and security logs, users and groups, domains, policies, threat remediation, archive search and awareness training.",
   "private": true,
   "type": "module",

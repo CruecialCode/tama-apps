@@ -8,7 +8,7 @@ export const options = {
   fallbackSecurity: [{ BearerAuth: [] }],
   methods: { apiKey: [{ scheme: "BearerAuth", field: "token", part: "value", prefix: "" }] },
   oauth: [],
-  // The document's top-level `security: [{}, { BearerAuth: [] }]` lists no authentication first, and Executor
+  // The document's top-level `security: [{}, { BearerAuth: [] }]` lists no authentication first, and Tama
   // uses the first alternative an account can meet, so the token was never sent; every operation needs it.
   patches: [
     { op: "add", path: "/security", value: [{ BearerAuth: [] }] },

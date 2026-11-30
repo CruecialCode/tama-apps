@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/paypal",
+  "name": "@tama/paypal",
   "description": "PayPal orders, payments, refunds, subscriptions, invoices, payouts, disputes, webhooks, vault and transaction reporting.",
   "private": true,
   "type": "module",

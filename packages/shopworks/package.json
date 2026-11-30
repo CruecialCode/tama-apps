@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/shopworks",
+  "name": "@tama/shopworks",
   "description": "ShopWorks ManageOrders: read orders, line items, payments, tracking numbers and inventory levels.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/triggerdev",
+  "name": "@tama/triggerdev",
   "description": "Trigger tasks and manage runs, schedules, queues, batches, environment variables, deployments and waitpoints on Trigger.dev.",
   "private": true,
   "type": "module",

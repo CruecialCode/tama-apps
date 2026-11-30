@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ipgeolocation",
+  "name": "@tama/ipgeolocation",
   "description": "IPGeolocation.io: IP geolocation, security threat, ASN, abuse contact, timezone, astronomy and user-agent lookups.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hackernews",
+  "name": "@tama/hackernews",
   "description": "Read Hacker News: top, new, best, Ask, Show and job stories, items, comments, users, and full-text search.",
   "private": true,
   "type": "module",

@@ -1,6 +1,6 @@
 # BugBug
 
-Manage and run BugBug browser tests from Executor: tests, suites, test and suite runs, steps, step groups, reusable components, folders, tags, import/export, project settings and visual regression references (95 tools, 48 of them mutations that require approval).
+Manage and run BugBug browser tests from Tama: tests, suites, test and suite runs, steps, step groups, reusable components, folders, tags, import/export, project settings and visual regression references (95 tools, 48 of them mutations that require approval).
 
 Interface: OpenAPI, BugBug's official public API v2 document at https://app.bugbug.io/docs/schema/?version=v2 (the spec declares no server, so the package sets `https://app.bugbug.io` as the base URL; docs at https://docs.bugbug.io/integrations/public-api).
 

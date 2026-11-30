@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/givebutter",
+  "name": "@tama/givebutter",
   "description": "Manage Givebutter fundraising: campaigns, contacts, transactions, tickets, payouts, funds and more.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vantage",
+  "name": "@tama/vantage",
   "description": "Cloud cost reports, budgets, anomalies, recommendations, folders, tags and the rest of the Vantage REST API.",
   "private": true,
   "type": "module",

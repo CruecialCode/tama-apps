@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/northbeam",
+  "name": "@tama/northbeam",
   "description": "Query Northbeam marketing attribution, spend, ROAS and dashboards through Northbeam's official MCP server.",
   "private": true,
   "type": "module",

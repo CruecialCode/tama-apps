@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gitcafe",
+  "name": "@tama/gitcafe",
   "description": "Repositories, code search, issues, pull requests, reviews, merges, server-side commits and CI results through GitCafe's official MCP server.",
   "private": true,
   "type": "module",

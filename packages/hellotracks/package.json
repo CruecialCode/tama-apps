@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hellotracks",
+  "name": "@tama/hellotracks",
   "description": "Hellotracks field workforce management: jobs, members, places, live locations, GPS tracks, route optimization, reports and webhooks.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ntfy",
+  "name": "@tama/ntfy",
   "description": "Send and read push notifications on ntfy.sh, and manage access tokens and topic reservations.",
   "private": true,
   "type": "module",

@@ -10,7 +10,7 @@ Hand-written tools (137) over the Accelo REST API v0 at `https://<deployment>.ap
 
 - **Service application** (client credentials). In Accelo open Configuration > API, register a Service application, and copy its client id and client secret. Connect with the deployment name (the `<deployment>` of `<deployment>.accelo.com`), the client id and the client secret. The app requests a token with scope `write(all)` each time it starts working; Accelo's token calls do not count against the rate limit.
 
-OAuth 2.0 authorization-code (Web and Installed applications) is not offered. Accelo's authorize and token URLs are per deployment (`<deployment>.api.accelo.com/oauth2/v0/...`) and Executor declares OAuth URLs as static strings, so a single connect page cannot serve every deployment. The service application acts with the permissions Accelo grants it, not those of a person.
+OAuth 2.0 authorization-code (Web and Installed applications) is not offered. Accelo's authorize and token URLs are per deployment (`<deployment>.api.accelo.com/oauth2/v0/...`) and Tama declares OAuth URLs as static strings, so a single connect page cannot serve every deployment. The service application acts with the permissions Accelo grants it, not those of a person.
 
 ## Known gaps
 

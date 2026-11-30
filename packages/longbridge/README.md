@@ -8,7 +8,7 @@ Longbridge's official remote MCP server (Streamable HTTP), documented at https:/
 
 ## Auth
 
-OAuth 2.1 with dynamic client registration (`discover` on the MCP URL); no client to create. Redirect URI: whatever the Executor connect page shows. Access can be revoked in Longbridge account security settings. No API-key method: the MCP server only accepts OAuth.
+OAuth 2.1 with dynamic client registration (`discover` on the MCP URL); no client to create. Redirect URI: whatever the Tama connect page shows. Access can be revoked in Longbridge account security settings. No API-key method: the MCP server only accepts OAuth.
 
 ## Known gaps
 

@@ -6,7 +6,7 @@ The catalog target was "MongoDB MCP". MongoDB's official MCP server (`mongodb-mc
 
 ## Auth
 
-- Service account (OAuth 2.0 client credentials): in Atlas, go to Organization (or Project) Access Manager > Applications > Service Accounts, create an account, grant it the roles it needs (permissions come from the roles, no scopes), and copy the client ID and secret. Executor exchanges them at `https://cloud.mongodb.com/api/oauth/token`. If you restrict the account with an IP access list, add Executor's egress addresses.
+- Service account (OAuth 2.0 client credentials): in Atlas, go to Organization (or Project) Access Manager > Applications > Service Accounts, create an account, grant it the roles it needs (permissions come from the roles, no scopes), and copy the client ID and secret. Tama exchanges them at `https://cloud.mongodb.com/api/oauth/token`. If you restrict the account with an IP access list, add Tama's egress addresses.
 
 ## Gaps
 

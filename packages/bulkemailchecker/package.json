@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bulkemailchecker",
+  "name": "@tama/bulkemailchecker",
   "description": "Verify email addresses in real time with Bulk Email Checker: deliverability, disposable, role and catch-all detection, and mail-server details.",
   "private": true,
   "type": "module",

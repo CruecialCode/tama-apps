@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/canvas",
+  "name": "@tama/canvas",
   "description": "Courses, assignments, submissions, grades, enrollments, modules, discussions, files and the rest of the Canvas LMS REST API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/braintrust",
+  "name": "@tama/braintrust",
   "description": "Manage Braintrust projects, experiments, datasets, prompts, functions, logs and evaluations.",
   "private": true,
   "type": "module",

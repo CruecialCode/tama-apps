@@ -26,13 +26,13 @@ for OAuth clients whose Google Cloud project has the Calendar MCP API
 
 OAuth 2.0 only. The app requests the `https://www.googleapis.com/auth/calendar` scope with
 `access_type=offline` and `prompt=consent` so a refresh token is issued. Discovery is from
-`https://accounts.google.com`. This is the scope Executor for Google, the hosted operator's
-Google client, allows for Calendar, so on Executor Cloud the connect page offers one-click sign-in.
+`https://accounts.google.com`. This is the scope Tama for Google, the hosted operator's
+Google client, allows for Calendar, so on Tama Cloud the connect page offers one-click sign-in.
 
 To use your own client instead, create an OAuth client of type "Web application" in Google Cloud
 Console (APIs & Services > Credentials), enable the Google Calendar API
 (`calendar-json.googleapis.com`) for the project, configure the consent screen (add test users
-while it is External and unverified), and add Executor's OAuth redirect URI shown on the connect
+while it is External and unverified), and add Tama's OAuth redirect URI shown on the connect
 page to the client's authorized redirect URIs. `auth/calendar` is a sensitive scope: beyond
 testing mode, Google's OAuth app verification applies.
 

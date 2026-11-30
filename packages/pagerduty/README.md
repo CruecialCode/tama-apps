@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/PagerDuty/api-schema/main/reference/REST/opena
 - REST API key: create one under Integrations > API Access Keys (account-level) or a user's
   Profile > User Settings > Create API User Token. Sent as `Authorization: Token token=<key>`.
 - OAuth: register an app under Integrations > App Registration, enable OAuth 2.0, and use
-  `https://identity.pagerduty.com/oauth/authorize` and `/oauth/token`. Add Executor's callback URL
+  `https://identity.pagerduty.com/oauth/authorize` and `/oauth/token`. Add Tama's callback URL
   shown on the connect page as the app's redirect URI. Scopes requested are `read write`
   (classic user OAuth); PagerDuty ignores invalid scopes, so check the token's granted scope.
 

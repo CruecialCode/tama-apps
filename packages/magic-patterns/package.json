@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/magic-patterns",
+  "name": "@tama/magic-patterns",
   "description": "Magic Patterns AI interface design: create and iterate on designs, read and edit artifact files and publish designs, through Magic Patterns' official MCP server.",
   "private": true,
   "type": "module",

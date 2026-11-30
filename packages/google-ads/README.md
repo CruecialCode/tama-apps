@@ -26,10 +26,10 @@ hosted one, so OpenAPI is used.
 
 ## Auth
 
-One account, Google Ads (OAuth 2.0). Choose Executor for Google on Executor Cloud when offered.
+One account, Google Ads (OAuth 2.0). Choose Tama for Google on Tama Cloud when offered.
 For a custom client, create an OAuth client of type "Web application" in
 Google Cloud Console (APIs & Services > Credentials), enable the Google Ads API for the
-project, and configure the consent screen (add test users while unverified). Add Executor's
+project, and configure the consent screen (add test users while unverified). Add Tama's
 OAuth redirect URI shown on the connect page to the client's authorized redirect URIs. The app
 requests `https://www.googleapis.com/auth/adwords` (a sensitive scope, so production use
 needs Google OAuth verification) with `access_type=offline` and `prompt=consent` so a
@@ -54,4 +54,4 @@ Not verified with a real account.
 - `searchStream` is exposed as a normal call that returns the whole response.
 - Only the stable v25 surface is covered; older versions are not.
 
-Executor Cloud can offer its shared **Executor for Google** OAuth client when the operator has configured it and enabled these scopes. Custom OAuth clients remain available; use the callback URL shown on the connect page. Self-hosted operators configure their own client. Google project API enablement, quotas, billing and account permissions still apply.
+Tama Cloud can offer its shared **Tama for Google** OAuth client when the operator has configured it and enabled these scopes. Custom OAuth clients remain available; use the callback URL shown on the connect page. Self-hosted operators configure their own client. Google project API enablement, quotas, billing and account permissions still apply.

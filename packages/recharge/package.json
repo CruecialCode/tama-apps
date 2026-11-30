@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/recharge",
+  "name": "@tama/recharge",
   "description": "Recharge subscriptions: customers, subscriptions, charges, orders, addresses, plans, discounts and more.",
   "private": true,
   "type": "module",

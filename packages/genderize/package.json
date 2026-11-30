@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/genderize",
+  "name": "@tama/genderize",
   "description": "Genderize.io: predict the gender of a first name, optionally localized by country, singly or in batches of up to 100.",
   "private": true,
   "type": "module",

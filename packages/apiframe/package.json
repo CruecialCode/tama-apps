@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apiframe",
+  "name": "@tama/apiframe",
   "description": "Generate images, video and music, edit and upscale media, and check jobs with Apiframe, through Apiframe's official MCP server.",
   "private": true,
   "type": "module",

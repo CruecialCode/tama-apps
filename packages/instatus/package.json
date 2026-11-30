@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/instatus",
+  "name": "@tama/instatus",
   "description": "Manage Instatus status pages: components, incidents, maintenances, subscribers, metrics, monitors, alerts, routing rules and on-call schedules.",
   "private": true,
   "type": "module",

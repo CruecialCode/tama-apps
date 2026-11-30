@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/spendesk",
+  "name": "@tama/spendesk",
   "description": "Spendesk Public API: payables, settlements, suppliers, users, cost centers, cards, purchase orders, invoices, accounting exports and webhooks.",
   "private": true,
   "type": "module",

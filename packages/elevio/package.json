@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/elevio",
+  "name": "@tama/elevio",
   "description": "Manage Elevio knowledge base content: articles, categories and search.",
   "private": true,
   "type": "module",

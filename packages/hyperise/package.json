@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hyperise",
+  "name": "@tama/hyperise",
   "description": "Personalized images and short links with Hyperise: image templates, views, prospect business data, enrichment and short links.",
   "private": true,
   "type": "module",

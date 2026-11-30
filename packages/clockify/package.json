@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clockify",
+  "name": "@tama/clockify",
   "description": "Track time with Clockify: workspaces, projects, clients, tasks, tags, time entries, users, groups, expenses, invoices and approvals.",
   "private": true,
   "type": "module",

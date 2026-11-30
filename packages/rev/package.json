@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rev",
+  "name": "@tama/rev",
   "description": "Rev AI speech-to-text: transcription jobs, transcripts, captions, custom vocabularies, topic extraction, sentiment analysis, language identification and forced alignment.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zohoinventory",
+  "name": "@tama/zohoinventory",
   "description": "Zoho Inventory: items, sales and purchase orders, invoices, bills, packages, shipments, transfer orders, inventory adjustments, contacts and the rest of the Inventory REST API.",
   "private": true,
   "type": "module",

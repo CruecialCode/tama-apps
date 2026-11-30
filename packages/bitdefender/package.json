@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bitdefender",
+  "name": "@tama/bitdefender",
   "description": "Manage Bitdefender GravityZone endpoints, policies, packages, quarantine, reports, licensing and incidents through the GravityZone Public API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mapulus",
+  "name": "@tama/mapulus",
   "description": "Manage Mapulus maps and locations, and query boundary, demographic and incident data.",
   "private": true,
   "type": "module",

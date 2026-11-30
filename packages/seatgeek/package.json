@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/seatgeek",
+  "name": "@tama/seatgeek",
   "description": "Discover live events, performers and venues and find tickets, through SeatGeek's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/opengraphio",
+  "name": "@tama/opengraphio",
   "description": "OpenGraph.io: unfurl links, scrape pages, take screenshots, extract data and ask questions about web pages.",
   "private": true,
   "type": "module",

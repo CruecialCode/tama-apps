@@ -17,7 +17,8 @@ import { always } from "apps/operations/approval";
 import { icons } from "./icon.js";
 
 const base = "https://api.discogs.com";
-const userAgent = "ExecutorDiscogs/1.0 (+https://executor.sh)";
+// TODO(release): add a Tama contact address to the User-Agent once one is on record.
+const userAgent = "TamaDiscogs/1.0";
 
 const discogs = defineProvider({
   name: "Discogs",

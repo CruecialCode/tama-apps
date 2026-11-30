@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/autumn",
+  "name": "@tama/autumn",
   "description": "Billing infrastructure on Stripe with Autumn: customers, plans, features, subscriptions, balances, usage tracking and invoices.",
   "private": true,
   "type": "module",

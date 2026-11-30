@@ -19,7 +19,7 @@ Mutations ask for approval.
 ## Auth
 
 - OAuth client credentials (application token): create a keyset at https://developer.ebay.com/my/keys and
-  enter the App ID (client ID) and Cert ID (client secret) on the connect page. Executor exchanges them at
+  enter the App ID (client ID) and Cert ID (client secret) on the connect page. Tama exchanges them at
   `https://api.ebay.com/identity/v1/oauth2/token` for the base `api_scope`, which is the only scope Browse search/get
   operations need (Browse bulk item operations need `buy.item.bulk`, and the Buy feed and Marketplace Insights
   style APIs need their own scopes granted to the keyset; those are not requested). It covers public data such as
@@ -32,7 +32,7 @@ Production only; the sandbox hosts are not supported.
 
 ## Known gaps
 
-- eBay's authorization-code flow requires a RuName in the `redirect_uri` parameter instead of a URL. Executor
+- eBay's authorization-code flow requires a RuName in the `redirect_uri` parameter instead of a URL. Tama
   reserves `redirect_uri` (it is not allowed in `authorizationParams`), so it cannot send a RuName; there is no
   user OAuth sign-in or token refresh, and `authorizationUrl` `auth.ebay.com` is deliberately not declared.
 - The Compliance and Listing contracts, and Sell Account v2, have no file at the `developer.ebay.com` pattern

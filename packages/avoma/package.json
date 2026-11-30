@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/avoma",
+  "name": "@tama/avoma",
   "description": "Avoma AI meeting assistant: meetings, recordings, transcriptions, notes, insights, scorecards, calls, categories and templates.",
   "private": true,
   "type": "module",

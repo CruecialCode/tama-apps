@@ -19,7 +19,7 @@ Auth:
   registration (scopes `leadiq:api`, `offline_access`, PKCE S256). Sign in with
   a LeadIQ account (a free tier works). No client ID or secret to create. The Auth0 tenant is declared as a
   credential host because the token exchange and refresh go to it. Redirect URI:
-  Executor supplies its own and registers it automatically through dynamic client
+  Tama supplies its own and registers it automatically through dynamic client
   registration, so no redirect URI setup is needed.
   Verified only by the unauthenticated probe, not a full sign-in.
 

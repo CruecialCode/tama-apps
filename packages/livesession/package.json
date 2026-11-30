@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/livesession",
+  "name": "@tama/livesession",
   "description": "Session replay and product analytics with LiveSession: sessions, alerts, webhooks and websites.",
   "private": true,
   "type": "module",

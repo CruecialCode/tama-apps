@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clicksend",
+  "name": "@tama/clicksend",
   "description": "Send SMS, MMS, email, voice, fax and post with ClickSend, and manage contacts, lists, campaigns and account settings.",
   "private": true,
   "type": "module",

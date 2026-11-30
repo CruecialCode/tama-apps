@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/nmkrstudio",
+  "name": "@tama/nmkrstudio",
   "description": "Create and sell Cardano NFT projects with NMKR Studio: projects, NFTs, uploads, minting, sales, payouts, wallets and payment transactions.",
   "private": true,
   "type": "module",

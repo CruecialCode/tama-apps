@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/conductorone",
+  "name": "@tama/conductorone",
   "description": "Apps, access requests, entitlements, reviews, policies, users, tasks and the rest of the ConductorOne (C1) API for a tenant.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/postaldataapi",
+  "name": "@tama/postaldataapi",
   "description": "Validate and look up postal codes, cities, coordinates and regional metadata for 240+ countries with PostalDataPI.",
   "private": true,
   "type": "module",

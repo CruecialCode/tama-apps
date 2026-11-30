@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pingdom",
+  "name": "@tama/pingdom",
   "description": "Monitor uptime and performance with Pingdom: checks, results, probes, alerting contacts, maintenance windows, summaries and transaction checks.",
   "private": true,
   "type": "module",

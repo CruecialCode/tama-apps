@@ -15,11 +15,11 @@ the MCP server is the interface.
 Auth:
 
 - OAuth (`oauth`): the server publishes OAuth metadata and a dynamic client
-  registration endpoint (`/oauth/register`), so Executor registers its own client
+  registration endpoint (`/oauth/register`), so Tama registers its own client
   and no manual OAuth app is needed. Scopes `read:schema`, `read:data`,
   `write:data`, `write:keywords`, `write:exports` and `write:alerts` (the full set
   the authorization server advertises; the protected resource lists only four). Sign in with a Keyword.com user (a free trial
-  works). Executor's redirect URI is shown on the connect page.
+  works). Tama's redirect URI is shown on the connect page.
 
 Approvals: every tool the server does not mark read-only asks for approval; the
 vendor notes `delete_project` and `delete_keywords` cannot be undone.

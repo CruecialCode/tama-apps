@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/moosend",
+  "name": "@tama/moosend",
   "description": "Email marketing with Moosend: campaigns, mailing lists, custom fields, segments, subscribers and campaign reports.",
   "private": true,
   "type": "module",

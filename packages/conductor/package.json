@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/conductor",
+  "name": "@tama/conductor",
   "description": "Run coding agents in Conductor Cloud: projects, workspaces, sessions, messages, routines and transcript search.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/youtube",
+  "name": "@tama/youtube",
   "description": "Videos, channels, playlists, comments, captions, subscriptions and live broadcasts on YouTube.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/connectwise-psa",
+  "name": "@tama/connectwise-psa",
   "description": "ConnectWise PSA (Manage): tickets, projects, companies, contacts, time entries, agreements, configurations, opportunities, members and system lookups.",
   "private": true,
   "type": "module",

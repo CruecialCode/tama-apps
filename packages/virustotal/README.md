@@ -12,4 +12,4 @@ API key, sent in the `x-apikey` header. Find it in your VirusTotal account menu 
 
 ## Known gaps
 
-Livehunt and Retrohunt rulesets, IoC Stream, saved searches, ZIP creation, file download and the PCAP/EVTX/memdump behaviour downloads are not exposed. Files over 32 MB: files.uploadUrl returns the one-time upload URL, but the upload itself must be done outside Executor. The separate VTAI service at ai.virustotal.com (keyless, Bearer token, 7 MCP tools) is a different product and is not used here.
+Livehunt and Retrohunt rulesets, IoC Stream, saved searches, ZIP creation, file download and the PCAP/EVTX/memdump behaviour downloads are not exposed. Files over 32 MB: files.uploadUrl returns the one-time upload URL, but the upload itself must be done outside Tama. The separate VTAI service at ai.virustotal.com (keyless, Bearer token, 7 MCP tools) is a different product and is not used here.

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chatarmin",
+  "name": "@tama/chatarmin",
   "description": "Chatarmin WhatsApp marketing: contacts, messages, flows, campaigns, voucher pools, webhooks and analytics.",
   "private": true,
   "type": "module",

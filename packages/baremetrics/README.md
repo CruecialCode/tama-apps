@@ -15,8 +15,8 @@ Auth:
   Settings > API keys.
 - OAuth (`oauth`): the server publishes OAuth metadata and dynamic client
   registration (authorization code with PKCE, scopes `read` and `write`), so
-  Executor registers its own client. If registration is refused, use the
-  redirect URI shown on Executor's connect page.
+  Tama registers its own client. If registration is refused, use the
+  redirect URI shown on Tama's connect page.
 
 Approvals: every tool the server does not mark read-only asks for approval.
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/swoogo",
+  "name": "@tama/swoogo",
   "description": "Swoogo event management: events, registrants, sessions, speakers, sponsors, contacts, packages, discount codes, transactions and webhooks.",
   "private": true,
   "type": "module",

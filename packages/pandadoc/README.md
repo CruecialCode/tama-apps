@@ -7,7 +7,7 @@ Create, send, track and e-sign documents with PandaDoc: documents, templates, co
 **Auth**
 
 - API key: generate one on the Configuration page of the PandaDoc Developer Dashboard (https://app.pandadoc.com/a/#/settings/api-dashboard/configuration). Sandbox keys are self-serve; production keys need an Enterprise plan and activation by PandaDoc Sales/Support. Sent as `Authorization: API-Key <key>`.
-- OAuth 2.0 (authorization code): create an OAuth application in the Developer Dashboard (same link). PandaDoc only allows creating OAuth applications with production API access enabled; a sandbox key cannot create one. Enter the application's client ID and secret on the connect page and add Executor's redirect URI shown there to the application's allowed redirect URIs (PandaDoc's docs do not say exactly where in the dashboard these are entered, so check the application form). Scopes requested: `read write`.
+- OAuth 2.0 (authorization code): create an OAuth application in the Developer Dashboard (same link). PandaDoc only allows creating OAuth applications with production API access enabled; a sandbox key cannot create one. Enter the application's client ID and secret on the connect page and add Tama's redirect URI shown there to the application's allowed redirect URIs (PandaDoc's docs do not say exactly where in the dashboard these are entered, so check the application form). Scopes requested: `read write`.
 
 **Known gaps**
 

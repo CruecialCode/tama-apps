@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/beatapi",
+  "name": "@tama/beatapi",
   "description": "BeatAPI: one API key for AI text, image and video models, music and ecommerce video workflows, web and social data, files, usage and webhooks.",
   "private": true,
   "type": "module",

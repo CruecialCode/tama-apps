@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/osv",
+  "name": "@tama/osv",
   "description": "Query the OSV open source vulnerability database: vulnerabilities by package version, commit or OSV ID.",
   "private": true,
   "type": "module",

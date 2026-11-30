@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bird",
+  "name": "@tama/bird",
   "description": "Bird (formerly MessageBird): send and manage email, SMS and WhatsApp, verification, realtime messaging and workspace settings.",
   "private": true,
   "type": "module",

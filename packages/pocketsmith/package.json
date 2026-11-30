@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pocketsmith",
+  "name": "@tama/pocketsmith",
   "description": "Manage PocketSmith budgets: accounts, transactions, categories, budgets, events, attachments and forecasts.",
   "private": true,
   "type": "module",

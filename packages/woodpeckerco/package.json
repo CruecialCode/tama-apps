@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/woodpeckerco",
+  "name": "@tama/woodpeckerco",
   "description": "Cold email and LinkedIn outreach in Woodpecker: campaigns, steps, prospects, mailboxes and statistics, through Woodpecker's official MCP server.",
   "private": true,
   "type": "module",

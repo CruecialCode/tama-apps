@@ -9,7 +9,7 @@ Auth:
 - Account token (`apiKey`): create at https://railway.com/account/tokens with "No workspace" selected. Sent as `Authorization: Bearer`.
 - Workspace token: create at the same page with a workspace chosen. Sent as `Authorization: Bearer`.
 - Project token: create in a project's Settings, Tokens. Scoped to one environment of one project, sent as `Project-Access-Token`.
-- OAuth: create an OAuth app in your workspace's Developer settings (https://docs.railway.com/integrations/oauth/creating-an-app) and enter its client ID and secret on the connect page; add Executor's redirect URI to the app. Endpoints come from Railway's OIDC discovery document. Requests `offline_access` (with `prompt=consent`) for refresh tokens, plus `workspace:member` and `project:member`; the user picks which workspaces and projects to share. Sends no RFC 8707 `resource`: Railway's protected-resource metadata names `https://backboard.railway.com`, but its token endpoint refuses that value with `invalid_target`, and Railway's OAuth docs send none.
+- OAuth: create an OAuth app in your workspace's Developer settings (https://docs.railway.com/integrations/oauth/creating-an-app) and enter its client ID and secret on the connect page; add Tama's redirect URI to the app. Endpoints come from Railway's OIDC discovery document. Requests `offline_access` (with `prompt=consent`) for refresh tokens, plus `workspace:member` and `project:member`; the user picks which workspaces and projects to share. Sends no RFC 8707 `resource`: Railway's protected-resource metadata names `https://backboard.railway.com`, but its token endpoint refuses that value with `invalid_target`, and Railway's OAuth docs send none.
 
 Mutations require approval.
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/whatsapp",
+  "name": "@tama/whatsapp",
   "description": "WhatsApp Business Platform Cloud API: send messages and templates, media, phone numbers, business profiles, templates, QR codes and webhooks subscriptions.",
   "private": true,
   "type": "module",

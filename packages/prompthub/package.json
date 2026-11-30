@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/prompthub",
+  "name": "@tama/prompthub",
   "description": "List, fetch and run versioned prompts in PromptHub projects.",
   "private": true,
   "type": "module",

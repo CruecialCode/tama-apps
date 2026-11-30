@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/attio",
+  "name": "@tama/attio",
   "description": "Attio CRM: records, objects, lists, entries, notes, tasks, comments, meetings and workspace members.",
   "private": true,
   "type": "module",

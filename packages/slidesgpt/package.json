@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/slidesgpt",
+  "name": "@tama/slidesgpt",
   "description": "Generate PowerPoint presentations from a prompt with SlidesGPT, then fetch, download, embed or delete them.",
   "private": true,
   "type": "module",

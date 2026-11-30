@@ -10,7 +10,7 @@ Cold email and LinkedIn outreach in [Woodpecker](https://woodpecker.co): create,
 ## Auth
 
 - API key (`apiKey`): create a key in Woodpecker under Add-ons, API & Integrations, API keys, Create a key. It is sent in the `x-api-key` header. The REST API needs the API add-on on the subscription. The hosted MCP server does not accept API keys, so this method exposes only the REST tools. The "no API key" wording in Woodpecker's Claude docs applies to the MCP only.
-- OAuth 2.0 (`oauth`): discovered from the MCP server (`login.woodpecker.co`, scope `woodpecker.mcp`, PKCE S256). There is no user-created OAuth app. The authorization server advertises client ID metadata documents and no dynamic registration endpoint. Per Executor's docs, Executor uses a client ID metadata document when the host publishes one (Executor Cloud does; self-hosting only if the operator enables it); otherwise the connect page asks for a client ID and secret, which Woodpecker does not issue, so on such hosts use the API key. Redirect URI is Executor's standard callback.
+- OAuth 2.0 (`oauth`): discovered from the MCP server (`login.woodpecker.co`, scope `woodpecker.mcp`, PKCE S256). There is no user-created OAuth app. The authorization server advertises client ID metadata documents and no dynamic registration endpoint. Tama uses a client ID metadata document when the host publishes one (Tama Cloud does; a self-hosted server only if its operator enables it); otherwise the connect page asks for a client ID and secret, which Woodpecker does not issue, so on such hosts use the API key. Redirect URI is Tama's standard callback.
 
 ## Known gaps
 

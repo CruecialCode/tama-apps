@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/odoo",
+  "name": "@tama/odoo",
   "description": "Contacts, CRM leads, sales, purchases, invoices, products, projects, employees and any model of an Odoo database through the external JSON-2 API.",
   "private": true,
   "type": "module",

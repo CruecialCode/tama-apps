@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dadataru",
+  "name": "@tama/dadataru",
   "description": "DaData.ru: clean and standardize addresses, names, phones and more, suggest and look up addresses, companies, banks and other Russian reference data, and read account balance and statistics.",
   "private": true,
   "type": "module",

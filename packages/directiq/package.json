@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/directiq",
+  "name": "@tama/directiq",
   "description": "DirectIQ email marketing: contacts, contact lists, campaigns, templates, sender addresses and campaign reports.",
   "private": true,
   "type": "module",

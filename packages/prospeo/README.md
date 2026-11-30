@@ -7,7 +7,7 @@ B2B person and company search, single and bulk enrichment (verified emails, mobi
 **Auth**
 
 - API key (`apiKey`): create a key at https://app.prospeo.io/api (API Management). It is sent in the `X-KEY` header.
-- OAuth 2.0 (`oauth`): discovered from the server's metadata (dynamic client registration, PKCE S256). To use a manual client, create one in app.prospeo.io under Integration > MCP > Manage OAuth Clients, and register the redirect URI Executor displays when connecting.
+- OAuth 2.0 (`oauth`): discovered from the server's metadata (dynamic client registration, PKCE S256). To use a manual client, create one in app.prospeo.io under Integration > MCP > Manage OAuth Clients, and register the redirect URI Tama displays when connecting.
 
 **Known gaps**
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cambai",
+  "name": "@tama/cambai",
   "description": "Dub, transcribe, translate and synthesize speech with CAMB.AI: TTS, voices, dubbing, subtitles, stories and sound effects.",
   "private": true,
   "type": "module",

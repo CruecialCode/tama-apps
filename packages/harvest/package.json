@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/harvest",
+  "name": "@tama/harvest",
   "description": "Harvest time tracking and invoicing: clients, projects, tasks, time entries, expenses, invoices, estimates, users and reports.",
   "private": true,
   "type": "module",

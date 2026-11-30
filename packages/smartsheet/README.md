@@ -9,7 +9,7 @@ OpenAPI, from Smartsheet's official document: https://developers.smartsheet.com/
 ## Auth
 
 - **API token** (`token`): in Smartsheet go to Account > Personal Settings > API Access and generate a token. Sent as a Bearer token.
-- **OAuth 2.0** (`OAuth2`): create an app under Account > Developer Tools (a developer profile is required first), then Create New App. Smartsheet has no dynamic client registration, so the connect page asks for the app's client ID and secret. Set the app's redirect URL to the callback URL Executor shows on the connect page; Smartsheet requires HTTPS. Endpoints: `https://app.smartsheet.com/b/authorize` and `https://api.smartsheet.com/2.0/token`.
+- **OAuth 2.0** (`OAuth2`): create an app under Account > Developer Tools (a developer profile is required first), then Create New App. Smartsheet has no dynamic client registration, so the connect page asks for the app's client ID and secret. Set the app's redirect URL to the callback URL Tama shows on the connect page; Smartsheet requires HTTPS. Endpoints: `https://app.smartsheet.com/b/authorize` and `https://api.smartsheet.com/2.0/token`.
 
 Requested scopes: READ/WRITE/CREATE/DELETE/SHARE/ADMIN_SHEETS, READ/CREATE/DELETE/SHARE/ADMIN_SIGHTS, ADMIN_WORKSPACES, READ_CONTACTS, READ_USERS, ADMIN_USERS, READ_EVENTS, ADMIN_WEBHOOKS. This is all 17 scopes Smartsheet documents. ADMIN_USERS is only needed for the user and group administration tools; remove it if you do not want those.
 

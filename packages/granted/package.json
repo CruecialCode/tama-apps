@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/granted",
+  "name": "@tama/granted",
   "description": "Search grant opportunities and funders, with eligibility and deadline details, through Granted AI's official MCP server.",
   "private": true,
   "type": "module",

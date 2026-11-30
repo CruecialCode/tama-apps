@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/simplekpi",
+  "name": "@tama/simplekpi",
   "description": "SimpleKPI: KPIs, KPI entries, categories, units, users, groups and reports.",
   "private": true,
   "type": "module",

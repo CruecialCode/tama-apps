@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/getprospect",
+  "name": "@tama/getprospect",
   "description": "Find and verify business emails and enrich people and companies with GetProspect.",
   "private": true,
   "type": "module",

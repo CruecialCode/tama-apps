@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/e2b",
+  "name": "@tama/e2b",
   "description": "Manage E2B cloud sandboxes for AI agents: create, pause, resume and kill sandboxes, read logs and metrics, and manage templates and snapshots.",
   "private": true,
   "type": "module",

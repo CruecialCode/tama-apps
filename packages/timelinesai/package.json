@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/timelinesai",
+  "name": "@tama/timelinesai",
   "description": "Manage WhatsApp conversations with TimelinesAI: chats, messages, files, labels, notes, WhatsApp accounts and webhooks.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/synthesize-bio",
+  "name": "@tama/synthesize-bio",
   "description": "Resolve sample metadata and run bulk or single-cell gene expression analyses in Synthesize Bio, through its official MCP server.",
   "private": true,
   "type": "module",

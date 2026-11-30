@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/placekey",
+  "name": "@tama/placekey",
   "description": "Placekey: generate Placekey location identifiers for addresses, coordinates and points of interest, singly or in bulk.",
   "private": true,
   "type": "module",

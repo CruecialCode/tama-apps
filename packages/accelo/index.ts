@@ -55,7 +55,7 @@ const accelo = defineProvider({
   hosts: ["*.api.accelo.com"],
   auth: {
     // OAuth 2.0 authorization-code is not offered: Accelo's authorize and token URLs are per deployment
-    // (<deployment>.api.accelo.com/oauth2/v0/...) and Executor declares them as static strings.
+    // (<deployment>.api.accelo.com/oauth2/v0/...) and Tama declares them as static strings.
     // A service application (Configuration > API) signs in with client credentials instead.
     serviceApp: secrets({
       label: "Service application",

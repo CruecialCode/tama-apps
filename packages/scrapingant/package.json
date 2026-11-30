@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/scrapingant",
+  "name": "@tama/scrapingant",
   "description": "Scrape web pages through ScrapingAnt's headless Chrome and rotating proxies: raw HTML, LLM-ready markdown, AI data extraction, extended JSON responses and credit usage.",
   "private": true,
   "type": "module",

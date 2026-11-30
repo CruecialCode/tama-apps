@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cursor",
+  "name": "@tama/cursor",
   "description": "Cursor Cloud Agents: create agents, submit and stream runs, manage environments, secrets, artifacts and models.",
   "private": true,
   "type": "module",

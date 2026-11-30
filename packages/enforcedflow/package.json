@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/enforcedflow",
+  "name": "@tama/enforcedflow",
   "description": "Route work across teams with EnforcedFlow advanced round-robin groups: groups, fields, agents and next-agent selection.",
   "private": true,
   "type": "module",

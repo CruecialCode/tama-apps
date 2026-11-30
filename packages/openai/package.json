@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/openai",
+  "name": "@tama/openai",
   "description": "OpenAI API: responses, chat completions, embeddings, images, audio, files, vector stores, assistants, fine-tuning, batches, models and organization administration.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/companycam",
+  "name": "@tama/companycam",
   "description": "Projects, photos, videos, documents, checklists, users, groups, tags and webhooks in CompanyCam.",
   "private": true,
   "type": "module",

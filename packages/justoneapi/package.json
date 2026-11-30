@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/justoneapi",
+  "name": "@tama/justoneapi",
   "description": "Public social media, creator, entertainment and ecommerce data from Just One API: Xiaohongshu, Douyin, Weibo, Bilibili, Taobao, TikTok, YouTube and more.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/threads",
+  "name": "@tama/threads",
   "description": "Threads: publish posts, read profiles and posts, manage replies, search, mentions and insights through the Threads API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bolna",
+  "name": "@tama/bolna",
   "description": "Build and run Bolna voice AI agents, calls, batches, workflows, phone numbers and sub-accounts through Bolna's official MCP server.",
   "private": true,
   "type": "module",

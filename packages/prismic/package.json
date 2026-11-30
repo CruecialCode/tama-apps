@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/prismic",
+  "name": "@tama/prismic",
   "description": "Search and manage Prismic content, assets and releases, through Prismic's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/parsehub",
+  "name": "@tama/parsehub",
   "description": "Run ParseHub web scraping projects and fetch their extracted data.",
   "private": true,
   "type": "module",

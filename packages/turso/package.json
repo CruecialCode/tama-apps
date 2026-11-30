@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/turso",
+  "name": "@tama/turso",
   "description": "Manage Turso (libSQL) databases: organizations, groups, databases, locations, API and database tokens, members, invites, usage and audit logs.",
   "private": true,
   "type": "module",

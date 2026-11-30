@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sapariba",
+  "name": "@tama/sapariba",
   "description": "SAP Ariba open APIs (procurement, sourcing, reporting, supplier data) for one realm through the OAuth 2LO gateway.",
   "private": true,
   "type": "module",

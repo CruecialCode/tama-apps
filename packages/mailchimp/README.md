@@ -7,7 +7,7 @@ Interface: OpenAPI. Source is Mailchimp's official Swagger 2.0 description in th
 ## Auth
 
 - API key: create one under Account > Extras > API keys. Enter the key and the server prefix, which is the part after the dash in the key (`abc123-us6` means `us6`). Sent as HTTP Basic auth (any username, the key as password).
-- OAuth: register an app under Account > Extras > Registered apps and enter its client id and secret in Executor. Set the redirect URI to the one Executor's connect page shows. Mailchimp's OAuth guide does not state a token lifetime (community reports say tokens do not expire, which is unverified against vendor docs), and the grant carries no scopes; the data center is looked up from `https://login.mailchimp.com/oauth2/metadata`. Sent as a Bearer token.
+- OAuth: register an app under Account > Extras > Registered apps and enter its client id and secret in Tama. Set the redirect URI to the one Tama's connect page shows. Mailchimp's OAuth guide does not state a token lifetime (community reports say tokens do not expire, which is unverified against vendor docs), and the grant carries no scopes; the data center is looked up from `https://login.mailchimp.com/oauth2/metadata`. Sent as a Bearer token.
 
 ## Gaps
 

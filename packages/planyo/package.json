@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/planyo",
+  "name": "@tama/planyo",
   "description": "Planyo online reservation system: resources, reservations, availability, pricing, payments, vacations and additional products.",
   "private": true,
   "type": "module",

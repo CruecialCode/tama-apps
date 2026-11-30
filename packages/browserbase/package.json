@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/browserbase",
+  "name": "@tama/browserbase",
   "description": "Run and manage headless browser sessions with Browserbase: sessions, contexts, extensions, fetch, search, functions, secrets and webhooks.",
   "private": true,
   "type": "module",

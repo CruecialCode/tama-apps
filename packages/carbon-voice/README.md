@@ -10,9 +10,9 @@ remote MCP server at `https://mcp.carbonvoice.app`
 
 - **OAuth 2.1 with dynamic client registration.** The server advertises
   `https://api.carbonvoice.app` as its authorization server (scopes `mcp:read`,
-  `mcp:write`, PKCE S256), so Executor registers a client itself and the user
+  `mcp:write`, PKCE S256), so Tama registers a client itself and the user
   only logs in to their Carbon Voice account. No OAuth app has to be created by
-  hand. Allow Executor's redirect URI when asked.
+  hand. Allow Tama's redirect URI when asked.
 
 There is no API-key option on the hosted server. (The vendor's local stdio
 server takes a `CARBON_VOICE_API_KEY` that is issued on request by

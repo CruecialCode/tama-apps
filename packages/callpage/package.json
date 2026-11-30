@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/callpage",
+  "name": "@tama/callpage",
   "description": "Manage CallPage widgets, users, managers, voice and SMS settings, and place or review callbacks through the CallPage REST API.",
   "private": true,
   "type": "module",

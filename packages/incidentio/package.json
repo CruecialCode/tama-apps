@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/incidentio",
+  "name": "@tama/incidentio",
   "description": "Manage incident.io incidents, alerts, on-call schedules, escalations, catalog, workflows, status pages and follow-ups.",
   "private": true,
   "type": "module",

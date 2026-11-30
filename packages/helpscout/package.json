@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/helpscout",
+  "name": "@tama/helpscout",
   "description": "Help Scout inbox (conversations, customers, mailboxes, webhooks, reports) and Docs (articles, collections, categories).",
   "private": true,
   "type": "module",

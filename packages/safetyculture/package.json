@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/safetyculture",
+  "name": "@tama/safetyculture",
   "description": "SafetyCulture (now Mitti): inspections, templates, actions, issues, assets, sites, users, groups, training, documents and webhooks.",
   "private": true,
   "type": "module",

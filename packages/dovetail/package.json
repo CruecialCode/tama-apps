@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dovetail",
+  "name": "@tama/dovetail",
   "description": "Customer research in Dovetail: projects, docs, notes, insights, data, channels, contacts, folders, comments and fields.",
   "private": true,
   "type": "module",

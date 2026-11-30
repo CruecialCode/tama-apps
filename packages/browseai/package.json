@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/browseai",
+  "name": "@tama/browseai",
   "description": "Run and monitor Browse AI robots: tasks, monitors, bulk runs and webhooks.",
   "private": true,
   "type": "module",

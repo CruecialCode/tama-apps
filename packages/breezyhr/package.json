@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/breezyhr",
+  "name": "@tama/breezyhr",
   "description": "Recruiting and applicant tracking with Breezy HR: companies, positions, candidates, pipelines, questionnaires and webhooks.",
   "private": true,
   "type": "module",

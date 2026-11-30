@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/netlicensing",
+  "name": "@tama/netlicensing",
   "description": "Manage software licensing with NetLicensing: products, modules, license templates, licensees, licenses, bundles, tokens and transactions, plus licensee validation.",
   "private": true,
   "type": "module",

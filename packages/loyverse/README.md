@@ -9,7 +9,7 @@ OpenAPI, from Loyverse's official document at https://developer.loyverse.com/doc
 ## Auth
 
 - **Access token**: sign in at https://developer.loyverse.com, open Apps, and create an access token for your own account. It is sent as a bearer token.
-- **OAuth 2.0**: create a developer app at https://developer.loyverse.com/apps and enter its client ID and secret on the connect page. Add the redirect URI shown by Executor to the app's redirect URL list. Endpoints come from `https://api.loyverse.com/.well-known/openid-configuration`. Access tokens last 12 hours and are refreshed with the refresh token. Scopes requested cover reading and writing items, inventory, customers, receipts, POS devices, suppliers and taxes, plus read access to the merchant, employees, shifts, stores and payment types.
+- **OAuth 2.0**: create a developer app at https://developer.loyverse.com/apps and enter its client ID and secret on the connect page. Add the redirect URI shown by Tama to the app's redirect URL list. Endpoints come from `https://api.loyverse.com/.well-known/openid-configuration`. Access tokens last 12 hours and are refreshed with the refresh token. Scopes requested cover reading and writing items, inventory, customers, receipts, POS devices, suppliers and taxes, plus read access to the merchant, employees, shifts, stores and payment types.
 
 ## Known gaps
 

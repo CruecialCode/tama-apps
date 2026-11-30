@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/semble",
+  "name": "@tama/semble",
   "description": "Patients, bookings, availability and the rest of Semble's practice management GraphQL API.",
   "private": true,
   "type": "module",

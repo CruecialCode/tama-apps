@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gong",
+  "name": "@tama/gong",
   "description": "Calls and transcripts, users, activity stats, scorecards, library folders, CRM uploads, Engage flows and tasks from the Gong API.",
   "private": true,
   "type": "module",

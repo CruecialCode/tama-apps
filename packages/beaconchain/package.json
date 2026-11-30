@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/beaconchain",
+  "name": "@tama/beaconchain",
   "description": "Ethereum staking data from beaconcha.in: validators, rewards, performance, slots, epochs, queues, MEV timing and entities.",
   "private": true,
   "type": "module",

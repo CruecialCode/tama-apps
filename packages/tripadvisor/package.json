@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tripadvisor",
+  "name": "@tama/tripadvisor",
   "description": "Tripadvisor Terra Partner API: locations, geos, reviews, photos, nearby and text search, and recommendations.",
   "private": true,
   "type": "module",

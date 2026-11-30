@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/signnow",
+  "name": "@tama/signnow",
   "description": "Templates, documents, invites, embedded signing and signing status in SignNow, through SignNow's official MCP server.",
   "private": true,
   "type": "module",

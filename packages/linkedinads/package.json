@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/linkedinads",
+  "name": "@tama/linkedinads",
   "description": "LinkedIn Ads (Campaign Manager) ad accounts, campaign groups, campaigns, creatives, targeting and analytics through LinkedIn's Marketing API.",
   "private": true,
   "type": "module",

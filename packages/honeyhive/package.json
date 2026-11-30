@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/honeyhive",
+  "name": "@tama/honeyhive",
   "description": "HoneyHive AI observability and evaluation: events, sessions, datasets, datapoints, metrics, experiment runs, queues, configurations, plus projects, workspaces and alerts.",
   "private": true,
   "type": "module",

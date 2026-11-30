@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/filescom",
+  "name": "@tama/filescom",
   "description": "Files.com cloud file storage and managed file transfer: files and folders, share links, users, groups, permissions, automations and logs.",
   "private": true,
   "type": "module",

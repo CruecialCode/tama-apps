@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/workos",
+  "name": "@tama/workos",
   "description": "Manage WorkOS organizations, users, SSO connections, directory sync, authorization, audit logs and more.",
   "private": true,
   "type": "module",

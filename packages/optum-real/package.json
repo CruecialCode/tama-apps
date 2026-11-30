@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/optum-real",
+  "name": "@tama/optum-real",
   "description": "Optum Real payer-provider APIs: eligibility, benefit check, claims, prior authorization and referrals, document search, and dental claims and attachments.",
   "private": true,
   "type": "module",

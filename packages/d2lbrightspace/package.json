@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/d2lbrightspace",
+  "name": "@tama/d2lbrightspace",
   "description": "D2L Brightspace LMS: users, courses, enrollments, content, grades, announcements, discussions, assignments, quizzes and calendar.",
   "private": true,
   "type": "module",

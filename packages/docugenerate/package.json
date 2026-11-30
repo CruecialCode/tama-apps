@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docugenerate",
+  "name": "@tama/docugenerate",
   "description": "Generate PDF and Word documents from templates and JSON data with DocuGenerate: templates and documents.",
   "private": true,
   "type": "module",

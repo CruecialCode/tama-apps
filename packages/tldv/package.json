@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tldv",
+  "name": "@tama/tldv",
   "description": "tl;dv meeting recordings: list meetings, read transcripts, notes and highlights, get download links, and import or upload recordings.",
   "private": true,
   "type": "module",

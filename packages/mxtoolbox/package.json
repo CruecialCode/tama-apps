@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mxtoolbox",
+  "name": "@tama/mxtoolbox",
   "description": "DNS, email-authentication, blacklist and network diagnostics with MxToolbox, plus monitors and API usage.",
   "private": true,
   "type": "module",

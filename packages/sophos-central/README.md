@@ -10,7 +10,7 @@ Tenant credentials call their own tenant and data region automatically (resolved
 
 ## Authentication
 
-OAuth 2.0 client credentials (`https://id.sophos.com/api/v2/oauth2/token`, scope `token`). The user pastes a client ID and secret and Executor exchanges them for a one-hour bearer token; there is no redirect URI.
+OAuth 2.0 client credentials (`https://id.sophos.com/api/v2/oauth2/token`, scope `token`). The user pastes a client ID and secret and Tama exchanges them for a one-hour bearer token; there is no redirect URI.
 
 - Tenant: Sophos Central Admin > Global Settings > API Credentials Management > Add Credential.
 - Partner: Sophos Central Partner > Settings & Policies > API Credentials.

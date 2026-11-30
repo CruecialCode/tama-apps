@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/alltrails",
+  "name": "@tama/alltrails",
   "description": "Find hiking, biking and running trails with reviews, photos and route details, through AllTrails' official MCP server.",
   "private": true,
   "type": "module",

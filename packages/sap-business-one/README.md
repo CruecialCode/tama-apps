@@ -12,4 +12,4 @@ Business partners, items, warehouses, sales and purchasing documents, journal en
 
 The app logs in with `POST /Login`, sends the returned `B1SESSION` cookie on each call, and logs in again on a 401. There is no OAuth: the Service Layer only supports session login. The connect check logs in and out.
 
-**Known gaps:** no `$batch` and no attachment upload. Servers using self-signed certificates are not supported (the platform fetch verifies certificates), and the Service Layer must be reachable from Executor over the network. Credentials are not restricted to a declared host because the host is per customer. Not verified against a live Service Layer.
+**Known gaps:** no `$batch` and no attachment upload. Servers using self-signed certificates are not supported (the platform fetch verifies certificates), and the Service Layer must be reachable from Tama over the network. Credentials are not restricted to a declared host because the host is per customer. Not verified against a live Service Layer.

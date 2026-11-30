@@ -76,7 +76,7 @@ const posthog = defineProvider({
       fields: object({ token: string({ minLength: 1 }) }),
     }),
     // The server advertises dynamic client registration, S256 PKCE and the token endpoint auth
-    // methods none, client_secret_post and private_key_jwt, so Executor's client is a public PKCE client.
+    // methods none, client_secret_post and private_key_jwt, so Tama's client is a public PKCE client.
     oauth: oauth2({ discover: url, scopes, tokenEndpointAuthMethod: "none" }),
   },
   health: (check) => mcpHealth(check, { url, headers: headers(check.account) }),

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/theorg",
+  "name": "@tama/theorg",
   "description": "Company org charts, people and position search, managers, reports, open jobs and lead lists in The Org, through The Org's official MCP server.",
   "private": true,
   "type": "module",

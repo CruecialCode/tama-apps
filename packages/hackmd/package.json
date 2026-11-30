@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hackmd",
+  "name": "@tama/hackmd",
   "description": "Notes, folders, teams, versions, comments, trash and webhooks in HackMD collaborative Markdown workspaces.",
   "private": true,
   "type": "module",

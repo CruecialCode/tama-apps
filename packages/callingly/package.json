@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/callingly",
+  "name": "@tama/callingly",
   "description": "Callingly lead response: calls, leads, SMS, teams, agents, clients and webhooks.",
   "private": true,
   "type": "module",

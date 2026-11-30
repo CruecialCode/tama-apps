@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gitlab",
+  "name": "@tama/gitlab",
   "description": "Projects, merge requests, issues, pipelines, repositories, groups, users and the rest of the GitLab REST API.",
   "private": true,
   "type": "module",

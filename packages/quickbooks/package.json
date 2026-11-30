@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/quickbooks",
+  "name": "@tama/quickbooks",
   "description": "QuickBooks Online accounting: customers, vendors, invoices, bills, payments, items, accounts, journal entries, taxes, time tracking and financial reports.",
   "private": true,
   "type": "module",

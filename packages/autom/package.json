@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/autom",
+  "name": "@tama/autom",
   "description": "Autom SERP API: structured search results from Google (web, light, AI Mode, images, videos, news, shopping, jobs, maps, autocomplete), Bing and Brave, plus usage, platform stats and location/language/country finders.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/humanitix",
+  "name": "@tama/humanitix",
   "description": "Humanitix ticketing: events, orders, tickets, check-ins and tags.",
   "private": true,
   "type": "module",

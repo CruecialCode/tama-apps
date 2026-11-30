@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/honcho",
+  "name": "@tama/honcho",
   "description": "Memory and reasoning for stateful AI agents with Honcho: workspaces, peers, sessions, messages, conclusions, search and webhooks.",
   "private": true,
   "type": "module",

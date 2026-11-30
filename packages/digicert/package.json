@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/digicert",
+  "name": "@tama/digicert",
   "description": "Manage DigiCert CertCentral certificates: orders, reissues, revocation, domains and DCV, organizations, users, containers and products.",
   "private": true,
   "type": "module",

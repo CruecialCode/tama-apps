@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/smsalert",
+  "name": "@tama/smsalert",
   "description": "Send and schedule SMS, OTPs and group campaigns, and manage contacts, groups, templates and reports with SMS Alert.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/basin",
+  "name": "@tama/basin",
   "description": "Manage Basin form backends: forms, submissions, projects, domains, webhooks and mail templates.",
   "private": true,
   "type": "module",

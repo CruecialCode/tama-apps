@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kintone",
+  "name": "@tama/kintone",
   "description": "Kintone no-code business apps: records, app settings and forms, spaces, files, comments, statuses and bulk requests.",
   "private": true,
   "type": "module",

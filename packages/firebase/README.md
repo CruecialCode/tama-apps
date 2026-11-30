@@ -21,7 +21,7 @@ To refresh, download a document and run `node packages/firebase/discovery-to-ope
 
 ## Auth
 
-- OAuth 2.0 (admin tools): discovery from `https://accounts.google.com`, scopes `openid email profile`, `firebase`, `firebase.messaging` and `cloud-platform`, with `access_type=offline` and `prompt=consent` for a refresh token. Create a "Web application" OAuth client in Google Cloud Console (APIs & Services > Credentials), enable the Firebase Management, Hosting, Identity Toolkit, FCM, App Distribution, App Check, Realtime Database Management and Rules APIs on the project, and add Executor's redirect URI from the connect page as an authorized redirect URI. Not verified with a real account.
+- OAuth 2.0 (admin tools): discovery from `https://accounts.google.com`, scopes `openid email profile`, `firebase`, `firebase.messaging` and `cloud-platform`, with `access_type=offline` and `prompt=consent` for a refresh token. Create a "Web application" OAuth client in Google Cloud Console (APIs & Services > Credentials), enable the Firebase Management, Hosting, Identity Toolkit, FCM, App Distribution, App Check, Realtime Database Management and Rules APIs on the project, and add Tama's redirect URI from the connect page as an authorized redirect URI. Not verified with a real account.
 - Web API key (client tools only): the Web API key of a Firebase project (Project settings > General), sent as `x-goog-api-key`. It unlocks sign-up, sign-in with password, custom token or IdP, email-link and phone flows, password reset, OOB codes (verification and reset emails), and account lookup/update/delete with a user's ID token. Not verified with a real key.
 
 ## Known gaps
@@ -29,7 +29,7 @@ To refresh, download a document and run `node packages/firebase/discovery-to-ope
 - Secure Token refresh (`securetoken.googleapis.com/v1/token`) is not in Google's Discovery documents and is not included.
 - Cloud Firestore, Cloud Storage for Firebase, Data Connect, Remote Config and Crashlytics APIs are not included. Realtime Database data itself (REST on the instance host) is not included.
 - Hosting file upload to the upload URL and App Distribution binary upload (`media.upload`) are exposed only as the JSON methods.
-- No service account auth (Executor has no JWT-bearer method).
+- No service account auth (Tama has no JWT-bearer method).
 - Identity Toolkit v2 client endpoints (MFA, password policy, recaptcha config) are dropped.
 - Sign-in endpoints that are read-like (lookup, queryAccounts) run without approval; all other mutations need it.
 

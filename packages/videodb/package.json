@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/videodb",
+  "name": "@tama/videodb",
   "description": "Upload, index, search, edit and stream video, audio and images with VideoDB: collections, videos, transcripts, scenes, generation and timelines.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/popupsmart",
+  "name": "@tama/popupsmart",
   "description": "Export the leads collected by a Popupsmart popup campaign: form data, UTM metadata and trigger integrations.",
   "private": true,
   "type": "module",

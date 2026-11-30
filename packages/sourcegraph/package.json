@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sourcegraph",
+  "name": "@tama/sourcegraph",
   "description": "Code search, repositories, commits, symbols, batch changes and the rest of Sourcegraph's GraphQL API.",
   "private": true,
   "type": "module",

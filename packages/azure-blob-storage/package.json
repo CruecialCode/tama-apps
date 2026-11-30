@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/azure-blob-storage",
+  "name": "@tama/azure-blob-storage",
   "description": "List, read, upload, copy, tag, snapshot and delete blobs and containers in an Azure Storage account.",
   "private": true,
   "type": "module",

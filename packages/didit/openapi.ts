@@ -1,7 +1,7 @@
 import type { OpenapiToolNamesOptions } from "apps/openapi";
 
 // Network notes and reports require an `Authorization` header with a console user's access token ("Console user
-// access token in the form Bearer <token>."), which an application API key account does not hold, and Executor
+// access token in the form Bearer <token>."), which an application API key account does not hold, and Tama
 // drops a declared Authorization header from a tool's inputs, so they are removed.
 const network = "/v3/organization/{organization_id}/application/{application_id}/networks/{network_uuid}";
 const consoleUserOnly = [

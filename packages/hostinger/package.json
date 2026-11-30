@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hostinger",
+  "name": "@tama/hostinger",
   "description": "Manage Hostinger hosting, VPS, domains, DNS, billing and email marketing through the Hostinger API.",
   "private": true,
   "type": "module",

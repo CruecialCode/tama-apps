@@ -33,8 +33,8 @@ async function logIn(fetch: Fetch, fields: Credentials, signal: AbortSignal | un
     body: JSON.stringify({
       userName: fields.username,
       passwordHash: md5(fields.password),
-      appVersion: "Executor",
-      clientMachineName: "Executor",
+      appVersion: "Tama",
+      clientMachineName: "Tama",
     }),
   });
   const login = await decodeJson(response, LoginResponse);

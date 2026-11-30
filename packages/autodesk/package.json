@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/autodesk",
+  "name": "@tama/autodesk",
   "description": "Autodesk Platform Services: hubs, projects and folders (Data Management), Object Storage buckets and objects, Model Derivative translations, webhooks, and Autodesk Construction Cloud issues and account admin.",
   "private": true,
   "type": "module",

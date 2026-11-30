@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vastai",
+  "name": "@tama/vastai",
   "description": "Rent and manage GPU compute on Vast.ai: offers, instances, templates, volumes, serverless endpoints, billing and account settings.",
   "private": true,
   "type": "module",

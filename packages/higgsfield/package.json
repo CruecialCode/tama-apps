@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/higgsfield",
+  "name": "@tama/higgsfield",
   "description": "Generate images, videos, characters and audio, reuse past creations and check credits in Higgsfield, through Higgsfield's official MCP server.",
   "private": true,
   "type": "module",

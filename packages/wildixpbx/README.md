@@ -12,6 +12,6 @@ A Company API key (PBX 7.09 and later), sent as a bearer token. Create it in Wil
 
 ## Known gaps
 
-- OAuth is not offered. Wildix PBX OAuth 2.0 applications live on each tenant (`https://<domain>.wildixin.com/authorization/oauth2`), and an Executor OAuth method cannot take the tenant domain, so there is no static authorization URL to declare.
+- OAuth is not offered. Wildix PBX OAuth 2.0 applications live on each tenant (`https://<domain>.wildixin.com/authorization/oauth2`), and a Tama OAuth method cannot take the tenant domain, so there is no static authorization URL to declare.
 - Operations that Wildix restricts to s2s, PBX, bot or x-bees user tokens (not the Company API key) are left out: 3 in `conversations`, 1 in `users`, 1 in `voicebots` and 5 in `apiKeys`. The PBX info, notifications, STT, TTS, classound, CDS and WMS permissions APIs are not mounted.
 - The Kite, analytics and conversations APIs are cloud services shared across tenants; the key's company decides which data is visible.

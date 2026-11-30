@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/auth0",
+  "name": "@tama/auth0",
   "description": "Users, roles, organizations, applications, connections, actions, logs and the rest of the Auth0 Management API for an Auth0 tenant.",
   "private": true,
   "type": "module",

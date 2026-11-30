@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/softr",
+  "name": "@tama/softr",
   "description": "Manage Softr databases, tables, fields and records with the Softr Database API.",
   "private": true,
   "type": "module",

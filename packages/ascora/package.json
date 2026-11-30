@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ascora",
+  "name": "@tama/ascora",
   "description": "Ascora field service management: customers, contacts, jobs, quotes, enquiries, inventory, suppliers, supplier invoices and notes.",
   "private": true,
   "type": "module",

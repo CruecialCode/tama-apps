@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rippling",
+  "name": "@tama/rippling",
   "description": "Rippling workforce platform: workers, users, compensation, departments, teams, work locations, leave, time entries, schedules, recruiting and more through the v2 REST API.",
   "private": true,
   "type": "module",

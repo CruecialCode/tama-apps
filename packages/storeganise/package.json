@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/storeganise",
+  "name": "@tama/storeganise",
   "description": "Storeganise self-storage admin API: users, units, unit rentals, invoices, payments, sites, settings and add-ons.",
   "private": true,
   "type": "module",

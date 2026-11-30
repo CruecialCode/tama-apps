@@ -28,7 +28,7 @@ const api = (name: string) =>
     oauth: [],
   }) satisfies OpenapiToolNamesOptions;
 
-// Router key to spec file. The oauth spec (token exchange) is left out: Executor does that itself.
+// Router key to spec file. The oauth spec (token exchange) is left out: Tama does that itself.
 export const specs = {
   adManager: "ad-manager",
   affiliateManager: "affiliate-manager",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/siteleaf",
+  "name": "@tama/siteleaf",
   "description": "Siteleaf CMS: sites, pages, collections, documents, source files, jobs, users and roles.",
   "private": true,
   "type": "module",

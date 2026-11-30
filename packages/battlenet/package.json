@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/battlenet",
+  "name": "@tama/battlenet",
   "description": "Blizzard Battle.net APIs: World of Warcraft game data and character profiles, Diablo III, StarCraft II and Hearthstone.",
   "private": true,
   "type": "module",

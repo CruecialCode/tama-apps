@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/loomio",
+  "name": "@tama/loomio",
   "description": "Run group decisions in Loomio: groups, threads, comments, polls, memberships, reports and search.",
   "private": true,
   "type": "module",

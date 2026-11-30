@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/echtpost",
+  "name": "@tama/echtpost",
   "description": "Send real postcards with EchtPost: cards, contacts, groups, templates, motives and credits.",
   "private": true,
   "type": "module",

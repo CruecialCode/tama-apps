@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pendo",
+  "name": "@tama/pendo",
   "description": "Product analytics, guides and feedback in Pendo, through Pendo's official MCP server.",
   "private": true,
   "type": "module",

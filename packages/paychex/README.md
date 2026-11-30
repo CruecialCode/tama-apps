@@ -8,7 +8,7 @@ Hand-written tools (8, all read-only) over the Paychex REST API at `https://api.
 
 ## Auth
 
-- **API application (OAuth2 client credentials).** Register as a Paychex client or partner through https://developer.paychex.com/ to obtain a client id and client secret (sandbox credentials are available from the "Getting your sandbox" guide). Executor exchanges them at `https://api.paychex.com/auth/oauth/v2/token` (client_secret_post, form body; Paychex documents no scopes, so the scope list is empty) using the native client-credentials grant, and handles the one-hour token expiry and re-exchange. There is no authorization-code flow for API applications, so no redirect URI.
+- **API application (OAuth2 client credentials).** Register as a Paychex client or partner through https://developer.paychex.com/ to obtain a client id and client secret (sandbox credentials are available from the "Getting your sandbox" guide). Tama exchanges them at `https://api.paychex.com/auth/oauth/v2/token` (client_secret_post, form body; Paychex documents no scopes, so the scope list is empty) using the native client-credentials grant, and handles the one-hour token expiry and re-exchange. There is no authorization-code flow for API applications, so no redirect URI.
 
 ## Known gaps
 

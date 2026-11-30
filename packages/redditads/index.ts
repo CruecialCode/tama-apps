@@ -33,7 +33,7 @@ const redditAds = defineProvider({
       signal,
       headers: {
         Authorization: `Bearer ${account.fields.access_token}`,
-        "User-Agent": "Executor (Reddit Ads app)",
+        "User-Agent": "Tama (Reddit Ads app)",
       },
     });
     await decodeJson(response, Me);

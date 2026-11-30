@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/checkr",
+  "name": "@tama/checkr",
   "description": "Checkr background screening: candidates, reports, invitations, screenings, adverse actions, packages and accounts.",
   "private": true,
   "type": "module",

@@ -14,9 +14,9 @@ Every mutation requires approval.
 
 ## Auth
 
-App password. In Bluesky, open Settings, Privacy and security, App passwords (https://bsky.app/settings/app-passwords), create one, and give Executor your handle (for example `you.bsky.social`) plus that app password. Executor exchanges it for a short-lived access token with `com.atproto.server.createSession` and attaches it to each request. Tick "Allow access to your direct messages" on the app password if you want the `chat` tools to work.
+App password. In Bluesky, open Settings, Privacy and security, App passwords (https://bsky.app/settings/app-passwords), create one, and give Tama your handle (for example `you.bsky.social`) plus that app password. Tama exchanges it for a short-lived access token with `com.atproto.server.createSession` and attaches it to each request. Tick "Allow access to your direct messages" on the app password if you want the `chat` tools to work.
 
-AT Protocol OAuth is not offered: it requires DPoP-bound tokens and a client metadata document hosted at the client's own URL, which Executor's OAuth flow does not support.
+AT Protocol OAuth is not offered: it requires DPoP-bound tokens and a client metadata document hosted at the client's own URL, which Tama's OAuth flow does not support.
 
 ## Known gaps
 

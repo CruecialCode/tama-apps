@@ -18,7 +18,7 @@ const sellsy = defineProvider({
   name: "Sellsy",
   hosts: ["api.sellsy.com"],
   auth: {
-    // A private or public OAuth client created in Sellsy's developer portal (PKCE is required and handled by Executor).
+    // A private or public OAuth client created in Sellsy's developer portal (PKCE is required and handled by Tama).
     // Sellsy fixes the scopes on the client itself, so none are requested here.
     oauth: oauth2({
       authorizationUrl: "https://login.sellsy.com/oauth2/authorization",

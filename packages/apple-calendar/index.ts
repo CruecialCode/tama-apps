@@ -157,7 +157,7 @@ function buildEvent(input: {
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//executor.sh//apple-calendar//EN",
+    "PRODID:-//Tama//apple-calendar//EN",
     "BEGIN:VEVENT",
     `UID:${input.uid}`,
     `DTSTAMP:${icsDate(new Date().toISOString()).text}`,

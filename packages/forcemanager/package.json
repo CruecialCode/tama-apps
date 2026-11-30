@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/forcemanager",
+  "name": "@tama/forcemanager",
   "description": "Sage Sales Management (ForceManager) CRM: accounts, contacts, opportunities, activities, sales orders, products, users and more.",
   "private": true,
   "type": "module",

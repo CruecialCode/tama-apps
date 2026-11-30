@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/draftable",
+  "name": "@tama/draftable",
   "description": "Compare PDF, Word, PowerPoint and text documents with the Draftable Compare API: create, list, fetch and delete comparisons and export them to PDF.",
   "private": true,
   "type": "module",

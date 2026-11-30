@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pdfblocks",
+  "name": "@tama/pdfblocks",
   "description": "Merge, split, reorder, watermark and password-protect PDF documents with PDF Blocks.",
   "private": true,
   "type": "module",

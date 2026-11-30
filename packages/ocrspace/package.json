@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ocrspace",
+  "name": "@tama/ocrspace",
   "description": "OCR.space: extract text from images and PDFs by URL or base64, with word overlays, tables and searchable PDFs, plus usage statistics.",
   "private": true,
   "type": "module",

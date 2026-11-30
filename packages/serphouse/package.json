@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/serphouse",
+  "name": "@tama/serphouse",
   "description": "Real-time and batch SERP data from SERPHouse: Google, Bing and Yahoo search, news, images, shopping, local, jobs and videos, plus a page scraper.",
   "private": true,
   "type": "module",

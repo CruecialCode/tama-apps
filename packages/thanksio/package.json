@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/thanksio",
+  "name": "@tama/thanksio",
   "description": "Send postcards, letters, notecards and gift cards with thanks.io: recipients, mailing lists, orders, templates and webhooks.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/slab",
+  "name": "@tama/slab",
   "description": "Posts, topics, comments and search in Slab's GraphQL API.",
   "private": true,
   "type": "module",

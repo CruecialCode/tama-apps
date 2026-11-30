@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/handwrite",
+  "name": "@tama/handwrite",
   "description": "Handwrite.io: send robot-written handwritten cards and track orders, with handwriting and stationery lookups.",
   "private": true,
   "type": "module",

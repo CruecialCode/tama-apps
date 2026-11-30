@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/freepik",
+  "name": "@tama/freepik",
   "description": "Freepik (Magnific) API: search stock resources, icons and videos, download assets, and run AI image, video, audio and editing tools.",
   "private": true,
   "type": "module",

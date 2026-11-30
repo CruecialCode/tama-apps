@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zyteapi",
+  "name": "@tama/zyteapi",
   "description": "Zyte API: web scraping with ban handling, browser rendering, screenshots and AI extraction of products, articles, jobs, forum threads and search results.",
   "private": true,
   "type": "module",

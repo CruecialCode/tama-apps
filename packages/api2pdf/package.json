@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/api2pdf",
+  "name": "@tama/api2pdf",
   "description": "Generate PDFs and images from HTML, URLs and Office files, merge and secure PDFs, and generate barcodes with Api2Pdf.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tableau",
+  "name": "@tama/tableau",
   "description": "Workbooks, views, data sources, projects, users, groups, flows and jobs on Tableau Cloud or Server, plus the Metadata API.",
   "private": true,
   "type": "module",

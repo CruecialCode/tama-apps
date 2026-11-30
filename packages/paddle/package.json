@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/paddle",
+  "name": "@tama/paddle",
   "description": "Paddle Billing: products, prices, customers, subscriptions, transactions, discounts, adjustments, reports and notifications.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/stackai",
+  "name": "@tama/stackai",
   "description": "StackAI projects, workflows, connections, knowledge bases and runs, through StackAI's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tinyfish",
+  "name": "@tama/tinyfish",
   "description": "TinyFish web agents: browser automation runs, web search, page fetch and extraction, research, remote browser sessions, browser profiles and vault.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/stannp",
+  "name": "@tama/stannp",
   "description": "Send direct mail with Stannp: postcards, letters, SMS, recipients, groups, campaigns, address validation and reporting.",
   "private": true,
   "type": "module",

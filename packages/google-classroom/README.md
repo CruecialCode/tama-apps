@@ -11,7 +11,7 @@ https://api.apis.guru/v2/specs/googleapis.com/classroom/v1/openapi.json. Request
 
 **Auth:** OAuth 2.0 with your own Google OAuth client (Google has no dynamic client registration).
 In the Google Cloud console, enable the Google Classroom API, configure the OAuth consent screen, and
-create an OAuth client ID of type "Web application". Add the redirect URI shown on Executor's
+create an OAuth client ID of type "Web application". Add the redirect URI shown on Tama's
 connect page to the client's authorized redirect URIs, then paste the client ID and secret into the
 connect page. Scopes requested cover courses, rosters, coursework, materials, announcements, topics,
 submissions (read), guardian links, and profile emails and photos, plus `openid email profile`; the

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bluepillow",
+  "name": "@tama/bluepillow",
   "description": "Hotel and stay search, live offer comparison, recommendations, validation and tracked booking handoff with Blue Pillow's B2A API.",
   "private": true,
   "type": "module",

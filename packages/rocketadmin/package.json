@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rocketadmin",
+  "name": "@tama/rocketadmin",
   "description": "Manage Rocketadmin admin panels: connections, tables and rows, groups, permissions, dashboards, saved queries and logs.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zoom",
+  "name": "@tama/zoom",
   "description": "Zoom Meetings, Users, Phone, Team Chat, Rooms, Events, Contact Center, Calendar, Mail and the rest of the Zoom REST API.",
   "private": true,
   "type": "module",

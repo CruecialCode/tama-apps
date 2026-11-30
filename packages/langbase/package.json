@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/langbase",
+  "name": "@tama/langbase",
   "description": "Run and manage Langbase AI agents: pipes, memory, threads, tools, embeddings and traces.",
   "private": true,
   "type": "module",

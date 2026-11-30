@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bettercontact",
+  "name": "@tama/bettercontact",
   "description": "Waterfall email and phone enrichment, lead finder, company finder and profile lookups with BetterContact.",
   "private": true,
   "type": "module",

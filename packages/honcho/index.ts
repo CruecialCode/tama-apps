@@ -23,7 +23,7 @@ const honcho = defineProvider({
       label: "API key",
       fields: object({ token: string({ minLength: 1 }) }),
     }),
-    // Honcho publishes RFC 8414 metadata with a registration_endpoint, so Executor registers a public PKCE client itself.
+    // Honcho publishes RFC 8414 metadata with a registration_endpoint, so Tama registers a public PKCE client itself.
     oauth: oauth2({ discover: "https://api.honcho.dev" }),
   },
   async health({ account, fetch, signal }) {

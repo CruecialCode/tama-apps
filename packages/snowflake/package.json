@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/snowflake",
+  "name": "@tama/snowflake",
   "description": "Run SQL and manage databases, schemas, tables, warehouses, roles, grants, tasks, Cortex and the rest of Snowflake's REST APIs.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rocketreach",
+  "name": "@tama/rocketreach",
   "description": "Find and verify professional contact details with RocketReach: people and company search, lookups, bulk lookups, Universal Credits and email verification.",
   "private": true,
   "type": "module",

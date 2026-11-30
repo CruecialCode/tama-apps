@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/noloco",
+  "name": "@tama/noloco",
   "description": "Noloco apps: list tables and schemas and read, create, update and delete records.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/convertapi",
+  "name": "@tama/convertapi",
   "description": "Convert files between 200+ formats with ConvertAPI: documents, spreadsheets, images, PDF, web pages, barcodes and more.",
   "private": true,
   "type": "module",

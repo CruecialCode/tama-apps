@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/boloforms",
+  "name": "@tama/boloforms",
   "description": "Send BoloForms (BoloSign) eSignature templates and forms out for signing and list signature documents.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/veevavault",
+  "name": "@tama/veevavault",
   "description": "Veeva Vault content and data: documents, binders, object records, VQL queries, users, picklists and jobs, plus any other endpoint of the Vault REST API.",
   "private": true,
   "type": "module",

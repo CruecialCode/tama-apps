@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/finnhub",
+  "name": "@tama/finnhub",
   "description": "Finnhub market data: quotes, candles, company profiles and fundamentals, news, earnings, economic data and more.",
   "private": true,
   "type": "module",

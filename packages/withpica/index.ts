@@ -61,7 +61,7 @@ const withpica = defineProvider({
         params: {
           protocolVersion: "2025-03-26",
           capabilities: {},
-          clientInfo: { name: "executor", version: "0.0.1" },
+          clientInfo: { name: "tama", version: "0.0.1" },
         },
       }),
     });

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rollbar",
+  "name": "@tama/rollbar",
   "description": "Rollbar error tracking: items, occurrences, deploys, projects, teams, access tokens and RQL queries.",
   "private": true,
   "type": "module",

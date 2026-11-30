@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/accrediblecertificates",
+  "name": "@tama/accrediblecertificates",
   "description": "Issue and manage digital certificates and open badges with Accredible: credentials, groups, designs, collections, departments, evidence and analytics.",
   "private": true,
   "type": "module",

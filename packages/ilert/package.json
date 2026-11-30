@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ilert",
+  "name": "@tama/ilert",
   "description": "Manage iLert incident response: alerts, incidents, on-call schedules, escalation policies, alert sources, status pages and users.",
   "private": true,
   "type": "module",

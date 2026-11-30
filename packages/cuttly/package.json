@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cuttly",
+  "name": "@tama/cuttly",
   "description": "Shorten, edit, delete and analyze short links with Cutt.ly.",
   "private": true,
   "type": "module",

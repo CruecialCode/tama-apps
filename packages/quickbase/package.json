@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/quickbase",
+  "name": "@tama/quickbase",
   "description": "Quickbase: apps, tables, fields, records, reports, relationships, users, groups, formulas and solutions.",
   "private": true,
   "type": "module",

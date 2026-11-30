@@ -10,8 +10,8 @@ Plan requirement: per the vendor's welcome page (https://companycam.readme.io/do
 
 Auth, two methods, both sent as a Bearer token to `api.companycam.com`:
 - Access token: generate one in the CompanyCam app at https://app.companycam.com/access_tokens (the vendor's Getting Started page links there and gives no menu path) and paste it in.
-- OAuth 2.0 (authorization code): create an application at https://app.companycam.com/access-keys/applications, add Executor's redirect URI to it, and enter the client ID and secret on the connect page. Endpoints per https://companycam.readme.io/docs/oauth: authorize `https://app.companycam.com/oauth/authorize`, token `https://app.companycam.com/oauth/token` (form-encoded, client_secret_post). Scopes `read write destroy`, space-separated. Access tokens expire after 2 hours and refresh tokens rotate on every refresh. The vendor page is the authority, so this package offers OAuth anyway.
+- OAuth 2.0 (authorization code): create an application at https://app.companycam.com/access-keys/applications, add Tama's redirect URI to it, and enter the client ID and secret on the connect page. Endpoints per https://companycam.readme.io/docs/oauth: authorize `https://app.companycam.com/oauth/authorize`, token `https://app.companycam.com/oauth/token` (form-encoded, client_secret_post). Scopes `read write destroy`, space-separated. Access tokens expire after 2 hours and refresh tokens rotate on every refresh. The vendor page is the authority, so this package offers OAuth anyway.
 
 The health check calls `GET /v2/company`.
 
-Known gaps: Webhook delivery to Executor is not part of this package.
+Known gaps: Webhook delivery to Tama is not part of this package.

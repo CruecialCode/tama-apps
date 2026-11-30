@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tokenmetrics",
+  "name": "@tama/tokenmetrics",
   "description": "Crypto market data and AI analytics from Token Metrics: prices, OHLCV, trader and investor grades, trading signals, indices, sentiment and the TMAI agent.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/codacy",
+  "name": "@tama/codacy",
   "description": "Automated code quality and security: repositories, issues, pull requests, coverage, organizations, people and settings in Codacy.",
   "private": true,
   "type": "module",

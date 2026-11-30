@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/splice",
+  "name": "@tama/splice",
   "description": "Search Splice's sound catalog, build and share stacks, and download sounds with credits, through Splice's official MCP server.",
   "private": true,
   "type": "module",

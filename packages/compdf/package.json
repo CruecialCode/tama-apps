@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/compdf",
+  "name": "@tama/compdf",
   "description": "Convert, edit, secure and parse PDFs with the ComPDF cloud API: format conversion, page operations, watermark, encryption, compression and AI document parsing.",
   "private": true,
   "type": "module",

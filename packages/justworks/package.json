@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/justworks",
+  "name": "@tama/justworks",
   "description": "Justworks company, members, payroll, paystubs, deductions and time off through the Justworks partner API.",
   "private": true,
   "type": "module",

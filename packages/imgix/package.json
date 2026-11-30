@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/imgix",
+  "name": "@tama/imgix",
   "description": "Manage imgix Sources, assets, uploads, cache purges and usage reports through the imgix Management API.",
   "private": true,
   "type": "module",

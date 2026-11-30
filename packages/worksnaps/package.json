@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/worksnaps",
+  "name": "@tama/worksnaps",
   "description": "Time tracking in Worksnaps: projects, tasks, users, assignments, time entries and time reports.",
   "private": true,
   "type": "module",

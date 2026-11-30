@@ -9,7 +9,7 @@ OpenAPI 3.0.3, from HelpDesk's official API reference at [api.helpdesk.com/docs]
 ## Auth
 
 - Personal Access Token (`pat`): create one in the [Developer Console](https://platform.text.com/console/) under Tools, Personal Access Tokens, signing in with your HelpDesk.com credentials. Enter the account ID shown in the console and the token; they are sent as HTTP Basic. HelpDesk's docs suggest the `accounts--my:ro` scope; grant the HelpDesk scopes for whatever tools you want to call.
-- OAuth 2 (`oauth`): HelpDesk shares LiveChat's accounts service. Create an app in the Developer Console, add the HelpDesk blocks and scopes there, and enter its client ID and secret on the connect page. Add the Executor redirect URI shown on the connect page to the app's redirect URIs. Scopes are configured on the app, not on the authorization request, so none are declared here. Authorization is at `https://accounts.livechat.com/` and tokens at `https://accounts.livechat.com/v2/token`; this part follows the LiveChat authorization docs and has not been exercised against a real app.
+- OAuth 2 (`oauth`): HelpDesk shares LiveChat's accounts service. Create an app in the Developer Console, add the HelpDesk blocks and scopes there, and enter its client ID and secret on the connect page. Add the Tama redirect URI shown on the connect page to the app's redirect URIs. Scopes are configured on the app, not on the authorization request, so none are declared here. Authorization is at `https://accounts.livechat.com/` and tokens at `https://accounts.livechat.com/v2/token`; this part follows the LiveChat authorization docs and has not been exercised against a real app.
 
 ## Known gaps
 

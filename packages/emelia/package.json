@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/emelia",
+  "name": "@tama/emelia",
   "description": "Cold email campaigns, contact lists, mailbox providers, email verification and webhooks in Emelia, through its GraphQL API.",
   "private": true,
   "type": "module",

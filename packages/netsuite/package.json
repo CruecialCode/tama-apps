@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/netsuite",
+  "name": "@tama/netsuite",
   "description": "Customers, vendors, transactions, items, employees, SuiteQL and any record type of a NetSuite account.",
   "private": true,
   "type": "module",

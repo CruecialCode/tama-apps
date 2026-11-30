@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/loopreturns",
+  "name": "@tama/loopreturns",
   "description": "Loop Returns: returns, draft returns, orders, products, customers, inventory, labels, destinations and more.",
   "private": true,
   "type": "module",

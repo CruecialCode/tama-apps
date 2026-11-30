@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/recruitee",
+  "name": "@tama/recruitee",
   "description": "Recruitee applicant tracking: candidates, jobs, pipeline placements, tasks, interviews, notes, tags and company setup.",
   "private": true,
   "type": "module",

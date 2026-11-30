@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/idealpostcodes",
+  "name": "@tama/idealpostcodes",
   "description": "UK and international address search with Ideal Postcodes: postcode lookup, autocomplete, UDPRN/UMPRN lookup, address cleansing, places, email and phone validation, and API key management.",
   "private": true,
   "type": "module",

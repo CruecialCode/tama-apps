@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/prisma",
+  "name": "@tama/prisma",
   "description": "Manage Prisma Postgres and Prisma Data Platform: projects, databases, connections, backups, usage, apps, services and workspaces.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/linguinai",
+  "name": "@tama/linguinai",
   "description": "Linguin AI language detection and English profanity scoring, single and bulk, plus account quota and supported languages.",
   "private": true,
   "type": "module",

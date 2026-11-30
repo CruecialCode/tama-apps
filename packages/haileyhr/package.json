@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/haileyhr",
+  "name": "@tama/haileyhr",
   "description": "Hailey HR: employees, employments, salaries, time off, time reporting, competences, educations and company data.",
   "private": true,
   "type": "module",

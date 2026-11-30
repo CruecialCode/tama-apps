@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jam",
+  "name": "@tama/jam",
   "description": "Jam bug reports, recordings, logs and network requests, through Jam's official MCP server.",
   "private": true,
   "type": "module",

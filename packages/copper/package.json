@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/copper",
+  "name": "@tama/copper",
   "description": "Leads, people, companies, opportunities, projects, tasks, activities, custom fields, files and webhooks in Copper CRM.",
   "private": true,
   "type": "module",

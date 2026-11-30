@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/buildium",
+  "name": "@tama/buildium",
   "description": "Manage Buildium property management data: rentals, leases, tenants, owners, associations, work orders, accounting and files.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/writer",
+  "name": "@tama/writer",
   "description": "Writer AI platform: chat and text completions with Palmyra models, Knowledge Graphs, files, applications, web search, PDF parsing and vision.",
   "private": true,
   "type": "module",

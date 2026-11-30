@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zenrows",
+  "name": "@tama/zenrows",
   "description": "Scrape and extract data from any web page with ZenRows: JS rendering, proxies, anti-bot bypass and plan usage.",
   "private": true,
   "type": "module",

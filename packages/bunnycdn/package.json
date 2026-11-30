@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bunnycdn",
+  "name": "@tama/bunnycdn",
   "description": "Manage bunny.net (BunnyCDN): pull zones, storage zones, DNS, Shield WAF, Edge Scripting, Magic Containers, billing and statistics.",
   "private": true,
   "type": "module",

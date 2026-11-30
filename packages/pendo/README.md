@@ -12,15 +12,15 @@ recorded.
 Auth:
 
 - OAuth (`oauth`): the server publishes OAuth metadata (`mcp:tools`,
-  `mcp:resources`) and dynamic client registration, so Executor registers its own
-  client and sends the access token as a bearer token. Add Executor's redirect
+  `mcp:resources`) and dynamic client registration, so Tama registers its own
+  client and sends the access token as a bearer token. Add Tama's redirect
   URI if your Pendo subscription restricts client registration.
 
 - Service account (`serviceAccount`): OAuth 2.0 client credentials for headless
   use. Create it in Pendo under Settings > Integrations > Service accounts
   (needs subscription admin, the Pendo API package, and "Pendo MCP server
   (read-only tools)" turned on under Settings > Subscription settings > AI
-  access). Executor posts `grant_type=client_credentials`, `client_id`,
+  access). Tama posts `grant_type=client_credentials`, `client_id`,
   `client_secret` and `scope=read:me` as a form body (client_secret_post) to
   `https://app.pendo.io/oauth/v1/token`, per Pendo's service-account article.
   Tokens last 60 minutes with no refresh token, are scoped to one subscription,

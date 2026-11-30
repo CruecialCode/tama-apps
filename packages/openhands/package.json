@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/openhands",
+  "name": "@tama/openhands",
   "description": "Run and manage OpenHands Cloud coding agents: conversations, sandboxes, events, secrets, settings and git integrations.",
   "private": true,
   "type": "module",

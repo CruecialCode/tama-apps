@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/webex",
+  "name": "@tama/webex",
   "description": "Webex messaging, meetings, admin, devices and calling REST APIs: spaces, messages, people, meetings, recordings, transcripts, webhooks, workspaces and more.",
   "private": true,
   "type": "module",

@@ -16,7 +16,7 @@ Auth:
   https://go.postman.co/settings/me/api-keys and paste it; it is sent as
   `Authorization: Bearer <key>`.
 - OAuth (`oauth`): the server publishes OAuth metadata with dynamic client
-  registration (PKCE S256), so Executor registers its own client; no manual
+  registration (PKCE S256), so Tama registers its own client; no manual
   OAuth app is needed. The redirect URI is shown on the connect page.
 
 Approvals: every tool the server does not mark read-only asks for approval.

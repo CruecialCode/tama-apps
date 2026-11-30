@@ -9,6 +9,6 @@ https://raw.githubusercontent.com/frontapp/front-api-specs/main/core-api/core-ap
 Auth:
 
 - API token: in Front, Settings > Developers > API tokens, create a token with the scopes you need and paste it.
-- OAuth: create an app in Front under Settings > Developers > Apps, enable OAuth, and set the scopes on the app (Front does not take scopes in the authorize request). Enter the app's client ID and secret on the connect page and add Executor's redirect URI to the app's allowed redirect URLs. Authorizing requires a Front admin.
+- OAuth: create an app in Front under Settings > Developers > Apps, enable OAuth, and set the scopes on the app (Front does not take scopes in the authorize request). Enter the app's client ID and secret on the connect page and add Tama's redirect URI to the app's allowed redirect URLs. Authorizing requires a Front admin.
 
 Known gaps: the Channel API (partner channels, a separate spec) is not included. Front also has a beta MCP server at https://mcp.frontapp.com/mcp (OAuth, user-scoped); it is not mounted because the Core API covers more.

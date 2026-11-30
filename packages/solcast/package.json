@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/solcast",
+  "name": "@tama/solcast",
   "description": "Solar irradiance, weather, PV and wind power forecasts, live, historic and TMY data, soiling, and site resources from Solcast.",
   "private": true,
   "type": "module",

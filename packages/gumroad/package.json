@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gumroad",
+  "name": "@tama/gumroad",
   "description": "Products, variants, offer codes, sales, refunds, license keys, subscribers, payouts, emails and webhooks on Gumroad.",
   "private": true,
   "type": "module",

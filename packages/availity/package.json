@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/availity",
+  "name": "@tama/availity",
   "description": "Availity healthcare clearinghouse: eligibility and benefits, prior authorizations, claim status and the payer list.",
   "private": true,
   "type": "module",

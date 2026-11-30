@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tumblr",
+  "name": "@tama/tumblr",
   "description": "Read and publish Tumblr posts, manage blogs, followers, likes, queue, drafts and notifications through the Tumblr API v2.",
   "private": true,
   "type": "module",

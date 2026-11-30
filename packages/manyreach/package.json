@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/manyreach",
+  "name": "@tama/manyreach",
   "description": "Run cold email outreach with ManyReach: campaigns, prospects, lists, senders, messages, blacklists, tags and orders.",
   "private": true,
   "type": "module",

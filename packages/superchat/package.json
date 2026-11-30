@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/superchat",
+  "name": "@tama/superchat",
   "description": "Send and manage WhatsApp, Instagram, Messenger, Telegram, SMS and email conversations with Superchat: messages, contacts, conversations, labels, templates, files, notes and webhooks.",
   "private": true,
   "type": "module",

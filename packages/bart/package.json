@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bart",
+  "name": "@tama/bart",
   "description": "BART (Bay Area Rapid Transit) real-time departures, trip planning, fares, schedules, stations, routes and service advisories.",
   "private": true,
   "type": "module",

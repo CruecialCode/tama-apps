@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/amplitude",
+  "name": "@tama/amplitude",
   "description": "Amplitude product analytics (charts, events, users, dashboards, experiments), through Amplitude's official MCP server.",
   "private": true,
   "type": "module",

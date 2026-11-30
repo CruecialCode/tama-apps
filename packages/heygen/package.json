@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/heygen",
+  "name": "@tama/heygen",
   "description": "Create AI avatar videos with HeyGen: videos, avatars, voices, templates, translation, photo avatars, streaming avatars, folders, assets and webhooks.",
   "private": true,
   "type": "module",

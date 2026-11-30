@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/centralstationcrm",
+  "name": "@tama/centralstationcrm",
   "description": "Manage CentralStationCRM contacts, companies, deals, projects, tasks, notes, tags and calendar events.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/octagon",
+  "name": "@tama/octagon",
   "description": "Octagon market intelligence (SEC filings, earnings transcripts, financial metrics, stock data, deep research, prediction markets), through Octagon's official remote MCP server.",
   "private": true,
   "type": "module",

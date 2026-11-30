@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
-# Deploy packages to the Executor named by EXECUTOR_HOST (default: the throwaway local
+# Deploy packages to the Tama server named by EXECUTOR_HOST (default: the throwaway local
 # server in .local/env), creating each app on first use. Prints one line per package.
+# Needs the Tama server's command-line tool on PATH as `executor` (from the Tama server's
+# repository, where `bun run executor` runs it).
 # Usage: scripts/deploy.sh <package>...
 set -uo pipefail
 root="$(cd "$(dirname "$0")/.." && pwd)"

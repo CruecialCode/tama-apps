@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mintlify",
+  "name": "@tama/mintlify",
   "description": "Manage Mintlify documentation: deployments, previews, the docs agent, workflows, static exports and analytics.",
   "private": true,
   "type": "module",

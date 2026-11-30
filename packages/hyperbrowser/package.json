@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hyperbrowser",
+  "name": "@tama/hyperbrowser",
   "description": "Cloud browsers for AI agents: sessions, scrape, crawl, extract, browser agents, web search, sandboxes and profiles on Hyperbrowser.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/anthropic",
+  "name": "@tama/anthropic",
   "description": "Use the Claude API: Messages, token counting, models, message batches and files.",
   "private": true,
   "type": "module",

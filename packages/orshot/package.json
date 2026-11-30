@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/orshot",
+  "name": "@tama/orshot",
   "description": "Generate images, PDFs and videos from Orshot templates, and manage brand assets, approval flows and social publishing.",
   "private": true,
   "type": "module",

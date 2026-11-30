@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/giphy",
+  "name": "@tama/giphy",
   "description": "Search and fetch GIFs and stickers from GIPHY: search, trending, translate, random, lookups by id, categories, tag suggestions, channels and emoji.",
   "private": true,
   "type": "module",

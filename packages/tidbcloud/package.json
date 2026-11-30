@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tidbcloud",
+  "name": "@tama/tidbcloud",
   "description": "TiDB Cloud: Starter, Essential and Dedicated clusters, branches, backups, imports, exports, changefeeds, audit logs, private links and organization IAM.",
   "private": true,
   "type": "module",

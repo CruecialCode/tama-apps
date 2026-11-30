@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vincere",
+  "name": "@tama/vincere",
   "description": "Vincere recruitment CRM: candidates, contacts, companies, jobs, applications, placements, activities and documents.",
   "private": true,
   "type": "module",

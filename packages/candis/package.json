@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/candis",
+  "name": "@tama/candis",
   "description": "Candis accounts payable: exports and postings, core data imports, invoices, purchase requests and reimbursement items.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cyberimpact",
+  "name": "@tama/cyberimpact",
   "description": "Manage Cyberimpact email marketing: members, groups, mailings, templates, fields, bulk imports and exports.",
   "private": true,
   "type": "module",

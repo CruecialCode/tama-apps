@@ -7,7 +7,7 @@ Interface: OpenAPI, from Brevo's official document at https://api.brevo.com/v3/s
 ## Auth
 
 - API key: create one in Brevo under SMTP & API > API keys (https://app.brevo.com/settings/keys/api). Sent as the `api-key` header.
-- OAuth 2.0: create an OAuth app with the Brevo CLI (`brevo app create`, https://developers.brevo.com/docs/apps-getting-started) and enter its client ID and secret on the connect page. Register Executor's redirect URI on the app (`auth.redirect_uris`). Endpoints come from https://oauth.brevo.com/realms/partner (OIDC discovery). Brevo currently allows only private apps, usable by users in your own Brevo organization. `:write` scopes do not imply `:read`, so both are requested.
+- OAuth 2.0: create an OAuth app with the Brevo CLI (`brevo app create`, https://developers.brevo.com/docs/apps-getting-started) and enter its client ID and secret on the connect page. Register Tama's redirect URI on the app (`auth.redirect_uris`). Endpoints come from https://oauth.brevo.com/realms/partner (OIDC discovery). Brevo currently allows only private apps, usable by users in your own Brevo organization. `:write` scopes do not imply `:read`, so both are requested.
 
 Mutations require approval.
 

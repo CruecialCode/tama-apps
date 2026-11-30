@@ -6,7 +6,7 @@ Interface: Scorecard's official OpenAPI 3.1 document, `https://docs.scorecard.io
 
 Auth:
 - API key (`apiKey`): create one in the Scorecard app under Settings, API Keys. Keys start with `ak_` and are sent as `Authorization: Bearer ak_...`. The health check lists one project.
-- OAuth (MCP path): the MCP server publishes OAuth metadata (authorization server `https://clerk.scorecard.io`) and supports dynamic client registration, so no OAuth app is created by hand. The redirect URI is the one Executor shows on the connect page. The REST API does not accept these OAuth tokens in this package; OAuth accounts get the MCP tools.
+- OAuth (MCP path): the MCP server publishes OAuth metadata (authorization server `https://clerk.scorecard.io`) and supports dynamic client registration, so no OAuth app is created by hand. The redirect URI is the one Tama shows on the connect page. The REST API does not accept these OAuth tokens in this package; OAuth accounts get the MCP tools.
 
 Icon: Scorecard's official app icon (Webclip PNG from scorecard.io).
 

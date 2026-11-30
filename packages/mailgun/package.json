@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailgun",
+  "name": "@tama/mailgun",
   "description": "Send and manage email with Mailgun (Send, Validate, Inspect and Optimize APIs): messages, domains, routes, webhooks, templates, mailing lists, suppressions, events, stats, IPs, keys, subaccounts, email validation, previews and deliverability monitoring.",
   "private": true,
   "type": "module",

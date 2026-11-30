@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/snipeit",
+  "name": "@tama/snipeit",
   "description": "Manage IT assets in Snipe-IT: hardware, licenses, accessories, consumables, components, users, locations, categories and reports.",
   "private": true,
   "type": "module",

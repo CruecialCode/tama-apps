@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fanvue",
+  "name": "@tama/fanvue",
   "description": "Fanvue creator platform: profile, chats and messages, posts, media vault, subscribers, insights, tracking links, webhooks and agency management.",
   "private": true,
   "type": "module",

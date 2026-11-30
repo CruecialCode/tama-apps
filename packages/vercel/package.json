@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vercel",
+  "name": "@tama/vercel",
   "description": "Projects, deployments, domains, environment variables, teams and the rest of the Vercel API.",
   "private": true,
   "type": "module",

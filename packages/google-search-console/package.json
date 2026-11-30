@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-search-console",
+  "name": "@tama/google-search-console",
   "description": "Search performance analytics, URL inspection, sites and sitemaps in Google Search Console.",
   "private": true,
   "type": "module",

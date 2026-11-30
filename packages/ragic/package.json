@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ragic",
+  "name": "@tama/ragic",
   "description": "Read and write Ragic database sheets: list, search, create, update and delete records, plus sheet schema, comments, locks and mass operations.",
   "private": true,
   "type": "module",

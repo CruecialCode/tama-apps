@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pleo",
+  "name": "@tama/pleo",
   "description": "Find, update and prepare Pleo expenses with your existing Pleo permissions, through Pleo's official MCP server.",
   "private": true,
   "type": "module",

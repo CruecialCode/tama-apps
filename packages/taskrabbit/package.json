@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/taskrabbit",
+  "name": "@tama/taskrabbit",
   "description": "Find and book local Taskrabbit services for home repair, moving, cleaning and handyman tasks, through Taskrabbit's official MCP server.",
   "private": true,
   "type": "module",

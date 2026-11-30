@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dentally",
+  "name": "@tama/dentally",
   "description": "Dentally dental practice management: patients, appointments, practitioners, treatments, treatment plans, invoices, payments, sites and webhooks.",
   "private": true,
   "type": "module",

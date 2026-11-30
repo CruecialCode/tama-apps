@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/firmao",
+  "name": "@tama/firmao",
   "description": "Firmao CRM and ERP: customers, contacts, projects, tasks, products, invoices, offers, agreements, sales notes, warehouse documents and time entries.",
   "private": true,
   "type": "module",

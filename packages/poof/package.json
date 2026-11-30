@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/poof",
+  "name": "@tama/poof",
   "description": "Accept crypto and fiat payments with Poof: charges, invoices, checkouts, deposit addresses, payouts, ACH debits, prices and transactions.",
   "private": true,
   "type": "module",

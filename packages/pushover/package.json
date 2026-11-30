@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pushover",
+  "name": "@tama/pushover",
   "description": "Send push notifications with Pushover: messages, emergency receipts, delivery groups, Glances widgets, sounds and app limits.",
   "private": true,
   "type": "module",

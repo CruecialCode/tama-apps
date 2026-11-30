@@ -8,7 +8,7 @@ OpenAPI, vendored as `openapi.json` (Library, 12 tools, mounted as `library`) an
 
 ## Auth
 
-OAuth 2.0 only, with your own Google OAuth client (Google has no dynamic client registration). In Google Cloud Console enable the "Photos Library API" and "Photos Picker API", configure the consent screen (add test users while unverified) and create an OAuth client of type "Web application". Add the redirect URI shown on Executor's connect page to the client's authorized redirect URIs, then paste the client ID and secret into the connect page. Discovery is from `https://accounts.google.com`; `access_type=offline` and `prompt=consent` ensure a refresh token. Scopes: `photoslibrary.appendonly`, `photoslibrary.readonly.appcreateddata`, `photoslibrary.edit.appcreateddata`, `photospicker.mediaitems.readonly`. While the consent screen is in Testing status, refresh tokens expire after 7 days. Not verified with a real account.
+OAuth 2.0 only, with your own Google OAuth client (Google has no dynamic client registration). In Google Cloud Console enable the "Photos Library API" and "Photos Picker API", configure the consent screen (add test users while unverified) and create an OAuth client of type "Web application". Add the redirect URI shown on Tama's connect page to the client's authorized redirect URIs, then paste the client ID and secret into the connect page. Discovery is from `https://accounts.google.com`; `access_type=offline` and `prompt=consent` ensure a refresh token. Scopes: `photoslibrary.appendonly`, `photoslibrary.readonly.appcreateddata`, `photoslibrary.edit.appcreateddata`, `photospicker.mediaitems.readonly`. While the consent screen is in Testing status, refresh tokens expire after 7 days. Not verified with a real account.
 
 ## Known gaps
 

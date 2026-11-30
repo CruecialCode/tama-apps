@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dnsfilter",
+  "name": "@tama/dnsfilter",
   "description": "Manage DNSFilter DNS security and content filtering: organizations, networks, policies, roaming clients, block and allow lists, users and traffic reports.",
   "private": true,
   "type": "module",

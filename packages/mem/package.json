@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mem",
+  "name": "@tama/mem",
   "description": "Mem notes and collections: create, read, update, search and organize notes, find related notes and mem it.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dockcerts",
+  "name": "@tama/dockcerts",
   "description": "Issue, verify and revoke verifiable credentials with Dock Certs (now Truvera): DIDs, credentials, schemas, registries, proof requests, templates, profiles and webhooks.",
   "private": true,
   "type": "module",

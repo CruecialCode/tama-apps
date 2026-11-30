@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/greptile",
+  "name": "@tama/greptile",
   "description": "Greptile AI code review: search knowledge bases, read pull requests and reviews, manage custom context, through Greptile's official MCP server.",
   "private": true,
   "type": "module",

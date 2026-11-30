@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pennylane",
+  "name": "@tama/pennylane",
   "description": "Pennylane accounting: customer and supplier invoices, ledger entries, transactions, customers, suppliers, products and more via the Company API v2.",
   "private": true,
   "type": "module",

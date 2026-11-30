@@ -6,7 +6,7 @@ Products, variants, offer codes, custom fields, sales, refunds, license keys, su
 
 **Auth**
 - Access token: in Gumroad, open Settings > Advanced > Applications, create an application, and click "Generate access token". The token is sent as a bearer token.
-- OAuth: use the same Applications page to create an app and give its client ID and secret to the connect page. Set the app's redirect URI to the one Executor shows. Requested scopes: view_profile, edit_profile, edit_products, edit_emails, view_sales, edit_sales, mark_sales_as_shipped, view_payouts.
+- OAuth: use the same Applications page to create an app and give its client ID and secret to the connect page. Set the app's redirect URI to the one Tama shows. Requested scopes: view_profile, edit_profile, edit_products, edit_emails, view_sales, edit_sales, mark_sales_as_shipped, view_payouts.
 
 Every mutation requires approval.
 

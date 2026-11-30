@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/theswarm",
+  "name": "@tama/theswarm",
   "description": "Search and enrich professional profiles and companies, map relationships and track job changes with The Swarm.",
   "private": true,
   "type": "module",

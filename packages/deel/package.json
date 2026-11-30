@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/deel",
+  "name": "@tama/deel",
   "description": "Contracts, workers, payroll, invoices, time off, timesheets and organization data in Deel.",
   "private": true,
   "type": "module",

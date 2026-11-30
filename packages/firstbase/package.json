@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/firstbase",
+  "name": "@tama/firstbase",
   "description": "Manage Firstbase device lifecycle: catalog, inventory, orders, shipments, returns, replacements, offices, new joiners and SCIM users.",
   "private": true,
   "type": "module",

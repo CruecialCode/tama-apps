@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docmosis",
+  "name": "@tama/docmosis",
   "description": "Generate PDF and Word documents from templates with Docmosis Cloud: render, convert, and manage templates and images.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cults",
+  "name": "@tama/cults",
   "description": "Browse and manage 3D printing models, creators, categories and sales on the Cults marketplace through its GraphQL API.",
   "private": true,
   "type": "module",

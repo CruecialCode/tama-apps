@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/microsoftclarity",
+  "name": "@tama/microsoftclarity",
   "description": "Read Microsoft Clarity live insights: traffic, engagement, scroll depth and frustration signals broken down by dimension.",
   "private": true,
   "type": "module",

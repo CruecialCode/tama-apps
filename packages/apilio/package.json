@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apilio",
+  "name": "@tama/apilio",
   "description": "Smart home logic with Apilio: read and set boolean, numeric and string variables, inspect conditions, and evaluate or activate logicblocks.",
   "private": true,
   "type": "module",

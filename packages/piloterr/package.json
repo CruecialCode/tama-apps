@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/piloterr",
+  "name": "@tama/piloterr",
   "description": "Piloterr web scraping and data extraction: search engines, e-commerce, LinkedIn, company data, email finder and more, through Piloterr's official MCP server.",
   "private": true,
   "type": "module",

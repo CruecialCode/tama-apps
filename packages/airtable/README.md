@@ -16,9 +16,9 @@ Auth:
   `data.recordComments:read/write`, `workspacesAndBases:read`) and grant it
   access to the bases you want. Sent as a bearer token.
 - OAuth (`oauth`): the server publishes OAuth metadata and dynamic client
-  registration, so Executor registers its own client. If registration is
+  registration, so Tama registers its own client. If registration is
   refused, create an OAuth integration at https://airtable.com/create/oauth and
-  use Executor's redirect URI shown on the connect page as its redirect URL.
+  use Tama's redirect URI shown on the connect page as its redirect URL.
 
 Approvals: every tool the server does not mark read-only asks for approval.
 

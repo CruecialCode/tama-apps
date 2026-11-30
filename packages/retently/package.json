@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/retently",
+  "name": "@tama/retently",
   "description": "Customer experience surveys with Retently: customers, feedback, campaigns, scores, trends, outbox and suppressions.",
   "private": true,
   "type": "module",

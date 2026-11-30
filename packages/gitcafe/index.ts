@@ -64,7 +64,7 @@ const gitcafe = defineProvider({
         jsonrpc: "2.0",
         id: 1,
         method: "initialize",
-        params: { protocolVersion: "2025-11-25", capabilities: {}, clientInfo: { name: "executor-health", version: "1" } },
+        params: { protocolVersion: "2025-11-25", capabilities: {}, clientInfo: { name: "tama-health", version: "1" } },
       }),
     });
     await decodeJson(response, object({ result: object({ protocolVersion: string() }) }));

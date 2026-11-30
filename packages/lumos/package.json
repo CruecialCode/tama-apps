@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lumos",
+  "name": "@tama/lumos",
   "description": "Administer Lumos: apps, users, groups, accounts, access policies and reviews, AppStore requests, tasks and offboarding.",
   "private": true,
   "type": "module",

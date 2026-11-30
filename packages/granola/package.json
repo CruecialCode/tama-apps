@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/granola",
+  "name": "@tama/granola",
   "description": "Granola meeting notes, transcripts and folders, through Granola's official remote MCP server.",
   "private": true,
   "type": "module",

@@ -20,7 +20,7 @@ import { icons } from "./icon.js";
 
 // Veeva Vault is hosted per vault: every vault has its own DNS name (https://{vaultDNS}/api/{version}).
 // The provider declares `hosts: ["*.veevavault.com"]` so the password reaches app code only as a handle that
-// Executor substitutes on requests to Veeva hosts. Every request is built from the validated vault origin below.
+// Tama substitutes on requests to Veeva hosts. Every request is built from the validated vault origin below.
 function vaultOrigin(raw: string): string {
   const text = raw.trim();
   let url: URL;

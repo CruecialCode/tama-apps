@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kapso",
+  "name": "@tama/kapso",
   "description": "Kapso WhatsApp platform: send messages, manage conversations, templates, flows, customers, webhooks, workflows and Kapso Agent.",
   "private": true,
   "type": "module",

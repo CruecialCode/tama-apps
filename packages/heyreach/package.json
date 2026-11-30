@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/heyreach",
+  "name": "@tama/heyreach",
   "description": "Automate LinkedIn outreach with HeyReach: campaigns, lead lists, leads, LinkedIn accounts, inbox conversations, analytics, blacklists and webhooks.",
   "private": true,
   "type": "module",

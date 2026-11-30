@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tiktokads",
+  "name": "@tama/tiktokads",
   "description": "TikTok Ads: advertisers, campaigns, ad groups, ads, creatives, audiences, pixels, catalogs, Business Center assets, targeting and reports through the TikTok API for Business.",
   "private": true,
   "type": "module",

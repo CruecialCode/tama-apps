@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/firebase",
+  "name": "@tama/firebase",
   "description": "Firebase: projects and apps, Hosting, Authentication users and config, Cloud Messaging, App Distribution, App Check, Realtime Database instances and Security Rules.",
   "private": true,
   "type": "module",

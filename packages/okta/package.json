@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/okta",
+  "name": "@tama/okta",
   "description": "Users, groups, applications, policies, authorization servers, factors, logs and the rest of the Okta Admin Management API.",
   "private": true,
   "type": "module",

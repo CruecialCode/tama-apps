@@ -7,7 +7,7 @@ Time tracking and invoicing for Harvest: company settings, clients and contacts,
 **Auth**
 
 - Personal access token: create one at https://id.getharvest.com/developers. Enter the token and the account id shown beside it.
-- OAuth2: create an OAuth2 application at https://id.getharvest.com/developers and enter its client id and secret in the connect page. Register Executor's callback URL as the application's redirect URL. Harvest OAuth has no scopes. The account id is looked up from `https://id.getharvest.com/api/v2/accounts`; the login must have exactly one Harvest account (Forecast accounts are ignored), otherwise requests fail.
+- OAuth2: create an OAuth2 application at https://id.getharvest.com/developers and enter its client id and secret in the connect page. Register Tama's callback URL as the application's redirect URL. Harvest OAuth has no scopes. The account id is looked up from `https://id.getharvest.com/api/v2/accounts`; the login must have exactly one Harvest account (Forecast accounts are ignored), otherwise requests fail.
 
 Endpoints were checked against the Harvest API v2 reference (company, time entries, user billable and cost rates, project budget report). User rates are list/get/create only, as documented.
 

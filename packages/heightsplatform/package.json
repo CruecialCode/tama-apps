@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/heightsplatform",
+  "name": "@tama/heightsplatform",
   "description": "Heights Platform: courses, lessons, bundles, digital products, community, orders, students and student access.",
   "private": true,
   "type": "module",

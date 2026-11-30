@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/teamtailor",
+  "name": "@tama/teamtailor",
   "description": "Teamtailor applicant tracking: jobs, candidates, job applications, notes, stages, interviews, users and more.",
   "private": true,
   "type": "module",

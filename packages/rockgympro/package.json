@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rockgympro",
+  "name": "@tama/rockgympro",
   "description": "Manage climbing gym data in Rock Gym Pro: facilities, customers, bookings, check-ins, invoices, sales, staff, time clocks and event widgets.",
   "private": true,
   "type": "module",

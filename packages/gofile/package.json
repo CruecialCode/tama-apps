@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gofile",
+  "name": "@tama/gofile",
   "description": "Upload, organize and share files and folders on Gofile: folders, direct links, copy, move, search and account details.",
   "private": true,
   "type": "module",

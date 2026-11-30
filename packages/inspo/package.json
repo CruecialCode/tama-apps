@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/inspo",
+  "name": "@tama/inspo",
   "description": "Search real website screenshots, design systems, palettes, typography and reference components for design inspiration, through Inspo's official MCP server.",
   "private": true,
   "type": "module",

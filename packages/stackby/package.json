@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/stackby",
+  "name": "@tama/stackby",
   "description": "Read and write Stackby spreadsheet-database rows, tables, columns, views and stacks.",
   "private": true,
   "type": "module",

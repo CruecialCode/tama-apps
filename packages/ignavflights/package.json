@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ignavflights",
+  "name": "@tama/ignavflights",
   "description": "Search airports and flight fares with Ignav: one-way, round-trip and flexible itineraries, plus airline and travel-agency booking links.",
   "private": true,
   "type": "module",

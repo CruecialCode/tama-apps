@@ -6,4 +6,4 @@ Interface: OpenAPI, from NationBuilder's own V2 document at https://nationbuilde
 
 Auth: one method, `apiKey`. Enter the nation slug (the part before `.nationbuilder.com`) and an API token. Create the token in the nation's control panel under Settings > Developer > Your apps: register an app, then use "Create test token" on its page. Test tokens do not need a redirect URI.
 
-Known gaps: NationBuilder's OAuth endpoints are per nation (`https://<slug>.nationbuilder.com/oauth/authorize` and `/oauth/token`), and Executor's `oauth2` takes fixed URLs, so the OAuth flow is not offered. OAuth access tokens expire after 24 hours, so a token pasted in from another OAuth flow will stop working until replaced.
+Known gaps: NationBuilder's OAuth endpoints are per nation (`https://<slug>.nationbuilder.com/oauth/authorize` and `/oauth/token`), and Tama's `oauth2` takes fixed URLs, so the OAuth flow is not offered. OAuth access tokens expire after 24 hours, so a token pasted in from another OAuth flow will stop working until replaced.

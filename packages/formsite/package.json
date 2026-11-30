@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/formsite",
+  "name": "@tama/formsite",
   "description": "Formsite online forms: list forms, read form items and results, and manage result-completed webhooks.",
   "private": true,
   "type": "module",

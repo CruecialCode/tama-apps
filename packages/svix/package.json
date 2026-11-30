@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/svix",
+  "name": "@tama/svix",
   "description": "Send webhooks with Svix: applications, endpoints, messages, event types, delivery attempts, integrations, streams and ingest sources.",
   "private": true,
   "type": "module",

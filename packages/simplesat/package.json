@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/simplesat",
+  "name": "@tama/simplesat",
   "description": "Customer satisfaction surveys with Simplesat: surveys, questions, responses, answers, customers and team members.",
   "private": true,
   "type": "module",

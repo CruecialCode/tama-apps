@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/botstar",
+  "name": "@tama/botstar",
   "description": "Manage BotStar chatbots: bots, bot attributes, publishing, user attributes, CMS entities and items, and sending messages.",
   "private": true,
   "type": "module",

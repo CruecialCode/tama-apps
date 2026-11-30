@@ -1,6 +1,6 @@
 # Consensus
 
-Search peer-reviewed research papers and run the Consensus research agent from Executor. This package covers both the Consensus and Consensus MCP catalog targets.
+Search peer-reviewed research papers and run the Consensus research agent from Tama. This package covers both the Consensus and Consensus MCP catalog targets.
 
 **Interface:** Consensus's official remote MCP server, `https://mcp.consensus.app/mcp`. Tools are discovered live from the server. Tools without `readOnlyHint` require approval.
 

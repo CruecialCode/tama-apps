@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docusign",
+  "name": "@tama/docusign",
   "description": "DocuSign eSignature: envelopes, templates, recipients, documents, signing, folders, users, groups, brands and account settings.",
   "private": true,
   "type": "module",

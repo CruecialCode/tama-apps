@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/smugmug",
+  "name": "@tama/smugmug",
   "description": "Photo hosting on SmugMug: users, folders, albums, images, comments and share links.",
   "private": true,
   "type": "module",

@@ -9,6 +9,6 @@ Detect AI-generated and manipulated content with [TruthScan](https://truthscan.c
 **Auth:** API key. Create it in the TruthScan developer portal (https://truthscan.com/account). TruthScan has no OAuth.
 
 **Known gaps:**
-- Image, audio and PDF detection need the file uploaded to a presigned URL (a PUT to object storage). Tools return the URL, but uploading the bytes is not a tool; do it outside Executor.
+- Image, audio and PDF detection need the file uploaded to a presigned URL (a PUT to object storage). Tools return the URL, but uploading the bytes is not a tool; do it outside Tama.
 - Video file upload (`/detect-file`, multipart), image bulk upload, heatmap/preview, the sentence-level WebSocket and organization usage endpoints are not exposed. Video is submitted by URL.
 - Not exercised with a real key.

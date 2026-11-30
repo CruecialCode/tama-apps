@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/redirect-pizza",
+  "name": "@tama/redirect-pizza",
   "description": "Manage redirect.pizza redirects, email forwards, domains, analytics and team members, and test redirects or generate QR codes.",
   "private": true,
   "type": "module",

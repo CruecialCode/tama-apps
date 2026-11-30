@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docparser",
+  "name": "@tama/docparser",
   "description": "Upload documents to Docparser parsers and fetch the parsed data.",
   "private": true,
   "type": "module",

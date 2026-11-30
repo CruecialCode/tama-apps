@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/connecteam",
+  "name": "@tama/connecteam",
   "description": "Connecteam workforce management: users, schedulers, shifts, time clock, time off, forms, chat, tasks and company policies.",
   "private": true,
   "type": "module",

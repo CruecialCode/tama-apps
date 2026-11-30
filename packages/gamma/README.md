@@ -7,7 +7,7 @@ Generate presentations, documents, websites and social posts from text or a temp
 **Auth:**
 
 - API key (`apiKey`): sent as `X-API-KEY`. Create it in Gamma under Account settings > API keys (https://gamma.app/settings/api-keys). API access needs a Pro, Ultra, Teams or Business plan, and generations spend credits.
-- OAuth (`oauth`): authorization code with PKCE and dynamic client registration, discovered from `https://public-api.gamma.app` (authorization server `auth.gamma.app`). Executor registers its own client, so the redirect URI is registered automatically. Gamma requires the RFC 8707 `resource=https://public-api.gamma.app` parameter; it is set explicitly through the `resource` option of the OAuth config. Scope `generate` (full access). Tokens are bound to one user and workspace.
+- OAuth (`oauth`): authorization code with PKCE and dynamic client registration, discovered from `https://public-api.gamma.app` (authorization server `auth.gamma.app`). Tama registers its own client, so the redirect URI is registered automatically. Gamma requires the RFC 8707 `resource=https://public-api.gamma.app` parameter; it is set explicitly through the `resource` option of the OAuth config. Scope `generate` (full access). Tokens are bound to one user and workspace.
 
 **Approvals:** every mutation (generate, edit, export, archive, delete, image creation) asks for approval.
 

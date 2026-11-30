@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/microsoft-todo",
+  "name": "@tama/microsoft-todo",
   "description": "Microsoft To Do task lists, tasks, checklist items and linked resources through Microsoft Graph.",
   "private": true,
   "type": "module",

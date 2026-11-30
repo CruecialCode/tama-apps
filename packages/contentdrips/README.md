@@ -6,7 +6,7 @@ Interface: Contentdrips' official remote MCP server at `https://mcp.contentdrips
 
 Auth:
 - API token (`apiKey`): create one at https://app.contentdrips.com/api-management (Settings, API Tokens). Sent as a bearer token.
-- OAuth (`oauth`): the server publishes OAuth metadata with dynamic client registration (authorization code with PKCE). Executor discovers it; the Contentdrips consent screen asks you to paste your API token. No OAuth app needs to be created.
+- OAuth (`oauth`): the server publishes OAuth metadata with dynamic client registration (authorization code with PKCE). Tama discovers it; the Contentdrips consent screen asks you to paste your API token. No OAuth app needs to be created.
 
 OAuth scope: only `mcp` is requested. The authorization server also lists `offline_access` in `scopes_supported`, but the vendor docs describe OAuth only as a way to authorize your API key (the consent screen takes the pasted token), and say nothing about token expiry or refresh. The server supports the `refresh_token` grant, so refresh is not gated on `offline_access` in anything documented; it was left out to match the protected-resource metadata. If refresh problems appear, add `offline_access` to `scopes` in `index.ts`.
 

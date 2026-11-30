@@ -14,7 +14,7 @@ API key only (Skyfire has no OAuth for its API). Every request sends the `skyfir
 - Seller agent key: `tokens.charge`, `sellerServices.*`, plus introspect and charges.
 - Organization admin user key: `organization.*`.
 
-Create keys in the dashboard at https://app.skyfire.xyz (see [API Authentication](https://docs.skyfire.xyz/reference/api-authentication.md)). Skyfire itself needs no key for the directory tools, but they sit behind the account gate in Executor, so connect at least one account to browse the directory. Connect one account per key role.
+Create keys in the dashboard at https://app.skyfire.xyz (see [API Authentication](https://docs.skyfire.xyz/reference/api-authentication.md)). Skyfire itself needs no key for the directory tools, but they sit behind the account gate in Tama, so connect at least one account to browse the directory. Connect one account per key role.
 
 The account health check tries the agent wallet balance endpoint and, if that rejects the key (as it does for organization admin keys), falls back to listing one organization user; either success passes.
 

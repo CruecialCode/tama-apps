@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/eventbrite",
+  "name": "@tama/eventbrite",
   "description": "Manage Eventbrite events, ticket classes, orders, attendees, venues, discounts, webhooks and reports.",
   "private": true,
   "type": "module",

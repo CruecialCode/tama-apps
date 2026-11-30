@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gamma",
+  "name": "@tama/gamma",
   "description": "Generate, edit, export and analyze presentations, documents, websites and social posts in Gamma through its official REST API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/formbricks",
+  "name": "@tama/formbricks",
   "description": "Manage Formbricks surveys data: responses, contacts, attributes, webhooks, teams and users.",
   "private": true,
   "type": "module",

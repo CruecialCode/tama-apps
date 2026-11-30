@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/happyscribe",
+  "name": "@tama/happyscribe",
   "description": "Transcribe, subtitle and translate audio and video with Happy Scribe: orders, transcriptions, exports, meeting notetaker, glossaries, style guides and workspace members.",
   "private": true,
   "type": "module",

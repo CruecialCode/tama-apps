@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/peec-ai",
+  "name": "@tama/peec-ai",
   "description": "AI search analytics in Peec AI: brand visibility, sentiment, citations, sources, prompts, topics, competitors and project configuration, through Peec AI's Customer API.",
   "private": true,
   "type": "module",

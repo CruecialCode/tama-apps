@@ -6,8 +6,8 @@ Spend management with Spendesk: payables and settlements, suppliers, users, cost
 
 **Auth**
 
-- Public API credentials (`credentials`): create a client ID and secret under Settings > Developers in Spendesk (Spendesk calls this the customer flow). Executor exchanges them at `/v1/auth/token` with HTTP Basic and refreshes the token itself. The credential's own scopes apply.
-- OAuth app (`oauth`): for Spendesk partners, authorization code with PKCE at `/v1/oauth2/authorize` and `/v1/oauth2/token/create`. Register the OAuth app with Spendesk and add Executor's redirect URI to it. Only stable scopes are requested; experimental scopes (purchase orders, cards, invoices, webhooks and others) are enabled per app by Spendesk.
+- Public API credentials (`credentials`): create a client ID and secret under Settings > Developers in Spendesk (Spendesk calls this the customer flow). Tama exchanges them at `/v1/auth/token` with HTTP Basic and refreshes the token itself. The credential's own scopes apply.
+- OAuth app (`oauth`): for Spendesk partners, authorization code with PKCE at `/v1/oauth2/authorize` and `/v1/oauth2/token/create`. Register the OAuth app with Spendesk and add Tama's redirect URI to it. Only stable scopes are requested; experimental scopes (purchase orders, cards, invoices, webhooks and others) are enabled per app by Spendesk.
 
 **Known gaps**
 

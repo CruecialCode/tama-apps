@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/magnetic",
+  "name": "@tama/magnetic",
   "description": "Manage Magnetic professional services clients, contacts, projects, opportunities, tasks and comments.",
   "private": true,
   "type": "module",

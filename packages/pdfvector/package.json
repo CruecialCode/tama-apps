@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pdfvector",
+  "name": "@tama/pdfvector",
   "description": "Parse documents to markdown, extract structured data, ask questions, and search academic papers and grants with PDF Vector.",
   "private": true,
   "type": "module",

@@ -13,7 +13,7 @@ All operations live on `https://api.hellosign.com/v3`. Mutations require approva
 - **API key**: create one in Dropbox Sign under Settings > API (https://app.hellosign.com/home/myAccount#api).
   It is sent as the HTTP Basic username with an empty password.
 - **OAuth 2**: create an API app at https://app.hellosign.com/home/myAccount#api, then enter its client ID and
-  secret on the connect page. Add Executor's redirect URI shown on the connect page to the app's OAuth redirect
+  secret on the connect page. Add Tama's redirect URI shown on the connect page to the app's OAuth redirect
   URL. Create the API app with the "Charge users" (user pays)
   billing model and enable all five scopes requested: `account_access`, `signature_request_access`,
   `template_access`, `team_access`, `api_app_access`. The "Charge me" scopes (`basic_account_info`,

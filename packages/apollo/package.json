@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apollo",
+  "name": "@tama/apollo",
   "description": "Search and enrich people and companies, manage contacts, accounts, deals, sequences, tasks and calls in Apollo.io.",
   "private": true,
   "type": "module",

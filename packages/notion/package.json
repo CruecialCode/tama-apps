@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/notion",
+  "name": "@tama/notion",
   "description": "Pages, databases, blocks, comments and search in Notion, through Notion's MCP server or the REST API for internal integrations.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/contextdev",
+  "name": "@tama/contextdev",
   "description": "Scrape, crawl, search and monitor websites, and retrieve brand, people and news data with Context.dev.",
   "private": true,
   "type": "module",

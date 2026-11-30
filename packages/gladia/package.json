@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gladia",
+  "name": "@tama/gladia",
   "description": "Gladia speech-to-text: upload audio, run pre-recorded and live transcriptions, and fetch results.",
   "private": true,
   "type": "module",

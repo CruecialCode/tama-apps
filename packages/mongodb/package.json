@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mongodb",
+  "name": "@tama/mongodb",
   "description": "MongoDB Atlas clusters, projects, database users, network access, backups, alerts, search indexes and the rest of the Atlas Administration API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dockerhub",
+  "name": "@tama/dockerhub",
   "description": "Docker Hub: repositories, tags, organizations, teams, members, personal and organization access tokens, audit logs and image scans.",
   "private": true,
   "type": "module",

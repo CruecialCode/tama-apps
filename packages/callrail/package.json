@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/callrail",
+  "name": "@tama/callrail",
   "description": "Call tracking in CallRail: calls, text messages, form submissions, trackers, companies, tags, users, integrations and reporting.",
   "private": true,
   "type": "module",

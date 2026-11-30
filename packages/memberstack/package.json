@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/memberstack",
+  "name": "@tama/memberstack",
   "description": "Members, plans, data tables and gated content in Memberstack, through Memberstack's official MCP server.",
   "private": true,
   "type": "module",

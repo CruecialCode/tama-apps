@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/exceptionless",
+  "name": "@tama/exceptionless",
   "description": "Exceptionless error and event tracking: events, stacks, projects, organizations, users, tokens and webhooks.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fireberry",
+  "name": "@tama/fireberry",
   "description": "Fireberry CRM: query, create, update and delete records in any standard or custom object, plus object and field metadata.",
   "private": true,
   "type": "module",

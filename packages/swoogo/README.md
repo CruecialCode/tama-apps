@@ -12,6 +12,6 @@ Host: `api.swoogo.com`.
 
 ## Known gaps
 
-- The token endpoint itself is skipped (Executor performs that exchange).
+- The token endpoint itself is skipped (Tama performs that exchange).
 - Connections skip a live health call; the credential exchange proves the key and secret.
 - Rate limit is 2,000 credits per 10 minutes per credential; list calls cost 10.

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sapconcur",
+  "name": "@tama/sapconcur",
   "description": "SAP Concur expense reports and entries, travel requests and trips, invoices, vendors, lists, users and any REST endpoint.",
   "private": true,
   "type": "module",

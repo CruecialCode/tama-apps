@@ -50,7 +50,7 @@ const ip2locationTools = (account: Account, signal: AbortSignal) =>
     lookup: query(
       {
         description:
-          "Geolocate one IPv4 or IPv6 address. Omit ip to look up the requesting server's own address (the Executor host's egress address). Returns country, region, city, coordinates, zip code, time zone, ASN and proxy flag; higher plans add ISP, domain, usage type, fraud score and detailed proxy and AS data. lang (Plus and Security plans only) is one language code from ar, cs, da, de, en, es, et, fi, fr, ga, it, ja, ko, ms, nl, pt, ru, sv, tr, vi, zh-cn, zh-tw and translates continent, country, region and city names.",
+          "Geolocate one IPv4 or IPv6 address. Omit ip to look up the requesting server's own address (the Tama host's egress address). Returns country, region, city, coordinates, zip code, time zone, ASN and proxy flag; higher plans add ISP, domain, usage type, fraud score and detailed proxy and AS data. lang (Plus and Security plans only) is one language code from ar, cs, da, de, en, es, et, fi, fr, ga, it, ja, ko, ms, nl, pt, ru, sv, tr, vi, zh-cn, zh-tw and translates continent, country, region and city names.",
         input: object({ ip: string().optional(), lang: string().optional() }),
       },
       async ({ fetch }, input) =>

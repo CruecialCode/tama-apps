@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sendbird",
+  "name": "@tama/sendbird",
   "description": "Manage Sendbird Chat: users, group and open channels, messages, moderation, announcements, bots, metadata and statistics.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/spotify",
+  "name": "@tama/spotify",
   "description": "Search the catalog, read and edit playlists and the saved library, and control playback through the Spotify Web API.",
   "private": true,
   "type": "module",

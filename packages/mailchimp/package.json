@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailchimp",
+  "name": "@tama/mailchimp",
   "description": "Audiences, members, campaigns, templates, automations, reports, ecommerce stores and the rest of the Mailchimp Marketing API.",
   "private": true,
   "type": "module",

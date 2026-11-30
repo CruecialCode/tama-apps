@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/iqairairvisual",
+  "name": "@tama/iqairairvisual",
   "description": "IQAir AirVisual: real-time air quality and weather for cities and stations worldwide.",
   "private": true,
   "type": "module",

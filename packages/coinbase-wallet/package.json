@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/coinbase-wallet",
+  "name": "@tama/coinbase-wallet",
   "description": "Coinbase Wallet: balances, transfers, swaps, signing, x402 payments and transaction history, through Coinbase's official wallet MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/triggercmd",
+  "name": "@tama/triggercmd",
   "description": "List and run commands on your computers and panel buttons with TRIGGERcmd.",
   "private": true,
   "type": "module",

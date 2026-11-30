@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/stay-ai",
+  "name": "@tama/stay-ai",
   "description": "Manage subscriptions, customers, orders, catalog, selling plans and webhooks in Stay AI.",
   "private": true,
   "type": "module",

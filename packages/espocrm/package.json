@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/espocrm",
+  "name": "@tama/espocrm",
   "description": "EspoCRM accounts, contacts, leads, opportunities, cases, tasks, meetings, calls, documents, campaigns and any other entity through the EspoCRM REST API.",
   "private": true,
   "type": "module",

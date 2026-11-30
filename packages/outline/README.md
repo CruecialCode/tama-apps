@@ -9,7 +9,7 @@ OpenAPI, from Outline's official document: https://raw.githubusercontent.com/out
 ## Auth
 
 - API key: create one under Settings > API in Outline (https://app.getoutline.com/settings/api-and-apps). Sent as a bearer token.
-- OAuth 2: create an OAuth app under Settings > Applications in Outline and enter its client ID and secret on the connect page. Add the redirect URI Executor shows to the app. Scopes: `read write`.
+- OAuth 2: create an OAuth app under Settings > Applications in Outline and enter its client ID and secret on the connect page. Add the redirect URI Tama shows to the app. Scopes: `read write`.
 
 ## Known gaps
 

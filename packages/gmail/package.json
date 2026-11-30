@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gmail",
+  "name": "@tama/gmail",
   "description": "Read, search, send and organize Gmail messages, threads, drafts, labels, filters and settings through the Gmail API.",
   "private": true,
   "type": "module",

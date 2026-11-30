@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/anarlog",
+  "name": "@tama/anarlog",
   "description": "Search and read your Anarlog meetings, notes and transcripts, through Anarlog's official MCP server.",
   "private": true,
   "type": "module",

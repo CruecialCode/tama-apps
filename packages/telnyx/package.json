@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/telnyx",
+  "name": "@tama/telnyx",
   "description": "Telnyx communications platform: voice, messaging, phone numbers, SIP, wireless, fax, verify, storage and AI.",
   "private": true,
   "type": "module",

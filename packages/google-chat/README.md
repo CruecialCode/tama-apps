@@ -14,7 +14,7 @@ could not be verified from a vendor page, so it is not used. Mutations require a
 
 **Auth:** OAuth 2.0 with your own Google OAuth client (Google has no dynamic client registration).
 In the Google Cloud console, enable the Google Chat API, configure the OAuth consent screen, and
-create an OAuth client ID of type "Web application". Add the redirect URI shown on Executor's connect
+create an OAuth client ID of type "Web application". Add the redirect URI shown on Tama's connect
 page to the client's authorized redirect URIs, then paste the client ID and secret into the connect
 page. The app asks for offline access so it receives a refresh token. Scopes requested are the
 user-level `chat.spaces`, `chat.messages`, `chat.memberships`, `chat.messages.reactions`,

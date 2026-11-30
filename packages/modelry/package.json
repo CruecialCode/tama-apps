@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/modelry",
+  "name": "@tama/modelry",
   "description": "Products, modeling requests, embeds and assets in Modelry, CGTrader's 3D product visualization platform.",
   "private": true,
   "type": "module",

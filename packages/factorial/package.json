@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/factorial",
+  "name": "@tama/factorial",
   "description": "Employees, time off, time tracking, contracts, payroll, recruiting and the rest of the Factorial HR API.",
   "private": true,
   "type": "module",

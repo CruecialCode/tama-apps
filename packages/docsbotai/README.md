@@ -1,6 +1,6 @@
 # DocsBot AI
 
-Administer DocsBot AI from Executor: teams, team members, bots, training sources, question and conversation history, leads, webhooks, research jobs and statistics. Two interfaces are mounted, chosen by the auth method of the connected account.
+Administer DocsBot AI from Tama: teams, team members, bots, training sources, question and conversation history, leads, webhooks, research jobs and statistics. Two interfaces are mounted, chosen by the auth method of the connected account.
 
 **Interfaces:**
 - API-key accounts use hand-written tools (`operations.ts`, 44 operations) over the documented Admin REST API at `https://docsbot.ai/api` (docs: https://docsbot.ai/documentation/developer/admin-api-overview). DocsBot publishes no OpenAPI document, so the tools take path ids (`teamId`, `botId`...) as strings, query parameters in `query` and JSON request bodies in `body`.
@@ -8,7 +8,7 @@ Administer DocsBot AI from Executor: teams, team members, bots, training sources
 
 **Auth:**
 - API key (`apiKey`): a user API key created at https://docsbot.ai/app/api (shown once; it carries the user's permissions across all teams), sent as `Authorization: Bearer <key>`.
-- OAuth (`oauth`): the Admin MCP server publishes OAuth metadata and dynamic client registration (scope `admin`), so no OAuth app is created by hand. Authorized clients can be reviewed and revoked in the DocsBot dashboard. The redirect URI is Executor's standard OAuth callback and is registered automatically.
+- OAuth (`oauth`): the Admin MCP server publishes OAuth metadata and dynamic client registration (scope `admin`), so no OAuth app is created by hand. Authorized clients can be reviewed and revoked in the DocsBot dashboard. The redirect URI is Tama's standard OAuth callback and is registered automatically.
 
 Hosts: `mcp.docsbot.ai` (MCP, authorize, token and register endpoints) and `docsbot.ai` (Admin REST API).
 

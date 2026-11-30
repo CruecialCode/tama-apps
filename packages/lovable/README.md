@@ -16,7 +16,7 @@ Auth:
   with PKCE), and the user signs in with their Lovable account. Scopes:
   `offline`, `projects:read`, `projects:write`, `workspaces:read`,
   `workspaces:write`. Lovable states that hosted (non-localhost) clients need
-  their redirect URI approved through Lovable support; give them Executor's
+  their redirect URI approved through Lovable support; give them Tama's
   redirect URI shown on the connect page if registration is refused. Enterprise
   workspaces must enable "Third-party MCP clients" under Workspace settings.
 

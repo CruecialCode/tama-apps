@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/penpot",
+  "name": "@tama/penpot",
   "description": "Work with Penpot design files, projects, teams, comments, libraries and exports through its RPC API.",
   "private": true,
   "type": "module",

@@ -9,7 +9,7 @@ Tomba's official remote MCP server, `https://mcp.tomba.io/mcp` (28 tools, Stream
 ## Auth
 
 - API key and secret (`apiKey`): create a key and copy the account secret at https://app.tomba.io/api. Keys start `ta_`, the secret starts `ts_`. They are sent as the `X-Tomba-Key` and `X-Tomba-Secret` headers. Keys expire after at most 365 days.
-- OAuth 2.0 (`oauth`): discovered from the MCP server's metadata (`https://api.tomba.io/.well-known/oauth-authorization-server`), with dynamic client registration and PKCE, so no OAuth app needs to be created. Scopes come from the server's metadata. Redirect URI: Executor's own `/api/oauth/callback`.
+- OAuth 2.0 (`oauth`): discovered from the MCP server's metadata (`https://api.tomba.io/.well-known/oauth-authorization-server`), with dynamic client registration and PKCE, so no OAuth app needs to be created. Scopes come from the server's metadata. Redirect URI: Tama's own `/api/oauth/callback`.
 
 ## Known gaps
 

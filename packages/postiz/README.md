@@ -6,7 +6,7 @@ Schedule and publish social media posts through Postiz: list channels, create, s
 
 **Auth**
 - API key: in Postiz open Settings, Developers and copy the key. It is sent as the raw `Authorization` header value.
-- OAuth: create an OAuth app in Settings, Developers, Apps (name and redirect URL; client id starts `pca_`, secret `pcs_`) and enter that client on the connect page. Use the redirect URI Executor shows when registering the app. Postiz OAuth has no scopes and tokens (`pos_...`) do not expire.
+- OAuth: create an OAuth app in Settings, Developers, Apps (name and redirect URL; client id starts `pca_`, secret `pcs_`) and enter that client on the connect page. Use the redirect URI Tama shows when registering the app. Postiz OAuth has no scopes and tokens (`pos_...`) do not expire.
 
 **Known gaps**
 - Postiz Cloud only (`api.postiz.com`). Self-hosted instances use their own domain and are not supported.

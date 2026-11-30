@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/deepgram",
+  "name": "@tama/deepgram",
   "description": "Deepgram speech-to-text, text-to-speech, text intelligence, models, projects, API keys, members, usage and billing.",
   "private": true,
   "type": "module",

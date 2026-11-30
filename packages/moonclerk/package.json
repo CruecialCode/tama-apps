@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/moonclerk",
+  "name": "@tama/moonclerk",
   "description": "Read MoonClerk recurring and one-time payment data: forms, customers (plans) and payments.",
   "private": true,
   "type": "module",

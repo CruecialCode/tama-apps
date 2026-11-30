@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/onedesk",
+  "name": "@tama/onedesk",
   "description": "OneDesk help desk and project management: items, projects, customers, users, teams, timesheets, conversations, invoices and quotes.",
   "private": true,
   "type": "module",

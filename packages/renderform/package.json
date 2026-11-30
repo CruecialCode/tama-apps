@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/renderform",
+  "name": "@tama/renderform",
   "description": "Generate images, PDFs and screenshots from RenderForm templates, and manage templates, results and fonts.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kandji",
+  "name": "@tama/kandji",
   "description": "Manage Apple devices in Kandji (now Iru Endpoint Management): devices, blueprints, library items, ADE, users, tags, vulnerabilities and audit events.",
   "private": true,
   "type": "module",

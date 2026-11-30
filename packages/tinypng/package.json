@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tinypng",
+  "name": "@tama/tinypng",
   "description": "TinyPNG (Tinify): compress, resize and convert WebP, JPEG, PNG and AVIF images from a URL, and store results in S3 or Google Cloud Storage.",
   "private": true,
   "type": "module",

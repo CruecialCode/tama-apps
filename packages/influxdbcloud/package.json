@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/influxdbcloud",
+  "name": "@tama/influxdbcloud",
   "description": "Query, write and manage time series data in InfluxDB Cloud: buckets, organizations, tasks, checks, notification rules, dashboards, tokens and more.",
   "private": true,
   "type": "module",

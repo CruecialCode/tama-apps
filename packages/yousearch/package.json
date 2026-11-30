@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/yousearch",
+  "name": "@tama/yousearch",
   "description": "Web search, page contents, cited answers and deep research with the You.com API.",
   "private": true,
   "type": "module",

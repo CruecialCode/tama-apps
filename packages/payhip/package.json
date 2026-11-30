@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/payhip",
+  "name": "@tama/payhip",
   "description": "Manage Payhip discount coupons and verify, enable, disable and meter software license keys.",
   "private": true,
   "type": "module",

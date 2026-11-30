@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/procfu",
+  "name": "@tama/procfu",
   "description": "ProcFu's Functions API: hosted functions for Podio, Podio Workflow Automation, Notion, Google, storage and data utilities.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/store-census",
+  "name": "@tama/store-census",
   "description": "Look up Shopify and WooCommerce stores, filter store lists, browse the Shopify app directory and enrich leads with contacts in StoreCensus.",
   "private": true,
   "type": "module",

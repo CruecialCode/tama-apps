@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/onelogin",
+  "name": "@tama/onelogin",
   "description": "Users, roles, groups, apps, app rules, MFA, privileges, events, branding, SAML, smart hooks and the rest of the OneLogin API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jobadder",
+  "name": "@tama/jobadder",
   "description": "Candidates, jobs, companies, contacts, applications, placements, notes and more in the JobAdder recruitment platform.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apiverve",
+  "name": "@tama/apiverve",
   "description": "Call APIVerve's catalog of 370+ lookup and utility APIs (validation, geo, weather, finance, text, images and more) through its official hosted MCP server.",
   "private": true,
   "type": "module",

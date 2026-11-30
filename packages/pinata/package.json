@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pinata",
+  "name": "@tama/pinata",
   "description": "Pinata IPFS: files, groups, gateways, signed upload URLs, API keys and x402 payment instructions.",
   "private": true,
   "type": "module",

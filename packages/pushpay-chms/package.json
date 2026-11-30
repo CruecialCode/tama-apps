@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pushpay-chms",
+  "name": "@tama/pushpay-chms",
   "description": "Pushpay ChMS (Church Community Builder) v2 API: individuals, families, groups, events, scheduling, forms, processes, notes and church settings.",
   "private": true,
   "type": "module",

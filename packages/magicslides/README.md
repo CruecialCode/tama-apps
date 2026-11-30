@@ -8,7 +8,7 @@ MagicSlides' official remote MCP server (Streamable HTTP): `https://www.magicsli
 
 ## Auth
 
-OAuth 2.1 only, discovered from `/.well-known/oauth-protected-resource` with dynamic client registration; no OAuth app needs to be created by hand. The redirect URI is the one Executor shows when connecting. Tools without `readOnlyHint` (everything that creates or edits content, and may spend credits) always ask for approval.
+OAuth 2.1 only, discovered from `/.well-known/oauth-protected-resource` with dynamic client registration; no OAuth app needs to be created by hand. The redirect URI is the one Tama shows when connecting. Tools without `readOnlyHint` (everything that creates or edits content, and may spend credits) always ask for approval.
 
 ## Known gaps
 

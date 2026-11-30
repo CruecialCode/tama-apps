@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/contactsplus",
+  "name": "@tama/contactsplus",
   "description": "Contacts, tags, teams and webhooks in Contacts+.",
   "private": true,
   "type": "module",

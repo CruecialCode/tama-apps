@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/certn",
+  "name": "@tama/certn",
   "description": "Order and track background checks with Certn: cases, checks, groups, packages, templates, users, files and invoices.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hive",
+  "name": "@tama/hive",
   "description": "Projects, actions, comments, timesheets and the rest of Hive's GraphQL API.",
   "private": true,
   "type": "module",

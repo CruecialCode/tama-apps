@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/motion",
+  "name": "@tama/motion",
   "description": "Motion AI calendar and project management: tasks, recurring tasks, projects, comments, custom fields, schedules and workspaces.",
   "private": true,
   "type": "module",

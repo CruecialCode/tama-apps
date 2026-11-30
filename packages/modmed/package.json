@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/modmed",
+  "name": "@tama/modmed",
   "description": "ModMed EMA (dermatology, ophthalmology, plastic surgery and other specialties) FHIR R4 API: patients, appointments, slots, encounters, coverage, clinical records, documents, tasks and charges.",
   "private": true,
   "type": "module",

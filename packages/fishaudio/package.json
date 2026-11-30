@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fishaudio",
+  "name": "@tama/fishaudio",
   "description": "Text-to-speech, speech-to-text, voice models, voice design and voice agents with Fish Audio.",
   "private": true,
   "type": "module",

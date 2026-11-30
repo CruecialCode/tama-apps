@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/discord",
+  "name": "@tama/discord",
   "description": "Guilds, channels, messages, members, roles, threads, webhooks, application commands and the rest of the Discord REST API.",
   "private": true,
   "type": "module",

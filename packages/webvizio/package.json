@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/webvizio",
+  "name": "@tama/webvizio",
   "description": "Webvizio projects and feedback tasks: task prompts, descriptions, screenshots, console, network, error and action logs, and closing tasks.",
   "private": true,
   "type": "module",

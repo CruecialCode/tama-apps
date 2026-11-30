@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/looker",
+  "name": "@tama/looker",
   "description": "Looks, dashboards, queries, LookML models, users, groups, scheduled plans and the rest of the Looker API 4.0.",
   "private": true,
   "type": "module",

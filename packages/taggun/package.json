@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/taggun",
+  "name": "@tama/taggun",
   "description": "Receipt and invoice OCR with Taggun: simple and verbose extraction, receipt validation, campaigns and data enrichment.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bliro",
+  "name": "@tama/bliro",
   "description": "Bliro AI sales assistant: list the call recordings and summaries of your organization.",
   "private": true,
   "type": "module",

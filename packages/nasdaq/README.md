@@ -10,7 +10,7 @@ Tools: `databases.list`, `databases.get`, `datasets.search`, `datasets.metadata`
 
 ## Auth
 
-API key. Create a free account at data.nasdaq.com, then copy the key from Account Settings. Executor sends it in the `x-api-token` header. Premium databases and datatables return data only if the account is subscribed to them. There is no OAuth.
+API key. Create a free account at data.nasdaq.com, then copy the key from Account Settings. Tama sends it in the `x-api-token` header. Premium databases and datatables return data only if the account is subscribed to them. There is no OAuth.
 
 ## Known gaps
 

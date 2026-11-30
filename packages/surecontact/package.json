@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/surecontact",
+  "name": "@tama/surecontact",
   "description": "SureContact contacts, lists, tags, campaigns, sequences, forms and reports, through SureContact's official MCP server.",
   "private": true,
   "type": "module",

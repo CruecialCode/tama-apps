@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/marketo",
+  "name": "@tama/marketo",
   "description": "Adobe Marketo Engage: leads, lists, programs, campaigns, bulk exports and imports, assets (emails, forms, landing pages, files) and user management.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/astronomer",
+  "name": "@tama/astronomer",
   "description": "Manage Apache Airflow deployments and DAGs on Astro, Astronomer's managed Airflow platform, through Astronomer's official MCP server.",
   "private": true,
   "type": "module",

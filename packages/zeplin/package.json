@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zeplin",
+  "name": "@tama/zeplin",
   "description": "Zeplin projects, screens, components, styleguides, design tokens, notes, members and webhooks through the Zeplin REST API.",
   "private": true,
   "type": "module",

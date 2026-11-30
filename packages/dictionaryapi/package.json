@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dictionaryapi",
+  "name": "@tama/dictionaryapi",
   "description": "Merriam-Webster Dictionary API: definitions, pronunciations, etymologies, synonyms and antonyms from the Collegiate, Learner's, Medical, Spanish-English and school references.",
   "private": true,
   "type": "module",

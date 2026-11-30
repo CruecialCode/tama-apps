@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/engage",
+  "name": "@tama/engage",
   "description": "Customer messaging platform: manage users, accounts, events and lists in Engage.",
   "private": true,
   "type": "module",

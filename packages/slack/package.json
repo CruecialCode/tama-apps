@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/slack",
+  "name": "@tama/slack",
   "description": "Channels, messages, threads, users, files, reactions, search and the rest of the Slack Web API.",
   "private": true,
   "type": "module",

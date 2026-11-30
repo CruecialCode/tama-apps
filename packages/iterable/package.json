@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/iterable",
+  "name": "@tama/iterable",
   "description": "Manage Iterable users, lists, campaigns, templates, catalogs, journeys, events and exports.",
   "private": true,
   "type": "module",

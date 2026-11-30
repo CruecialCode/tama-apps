@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/abyssale",
+  "name": "@tama/abyssale",
   "description": "Generate images, videos, GIFs, HTML5 banners and print PDFs with Abyssale: designs, projects, templates, imports, fonts and credits.",
   "private": true,
   "type": "module",

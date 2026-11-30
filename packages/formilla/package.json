@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/formilla",
+  "name": "@tama/formilla",
   "description": "Create or update customer contacts in Formilla live chat and marketing automation through its Secure Token REST API.",
   "private": true,
   "type": "module",

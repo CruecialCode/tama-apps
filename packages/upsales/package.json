@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/upsales",
+  "name": "@tama/upsales",
   "description": "Upsales CRM: companies, contacts, users, opportunities, orders, agreements, activities, appointments, products and projects.",
   "private": true,
   "type": "module",

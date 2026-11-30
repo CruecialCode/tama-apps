@@ -10,7 +10,7 @@ Why not the REST API: Braze publishes only one OpenAPI file per endpoint (no sin
 
 ## Auth
 
-OAuth 2.0 with dynamic client registration, discovered from the server (authorization server `dashboard.braze.com`, scopes `mcp:tools`, `mcp:resources`). Sign in with your Braze dashboard user (SSO works); access follows that user's dashboard permissions, so no API key or OAuth app is needed. The redirect URI is the one Executor shows when connecting.
+OAuth 2.0 with dynamic client registration, discovered from the server (authorization server `dashboard.braze.com`, scopes `mcp:tools`, `mcp:resources`). Sign in with your Braze dashboard user (SSO works); access follows that user's dashboard permissions, so no API key or OAuth app is needed. The redirect URI is the one Tama shows when connecting.
 
 ## Known gaps
 

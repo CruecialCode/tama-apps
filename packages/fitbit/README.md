@@ -8,7 +8,7 @@ Hand-written tools over the Google Health API (`https://health.googleapis.com/v4
 
 ## Auth
 
-OAuth 2.0 with Google (`discover: https://accounts.google.com`, offline access). Create an OAuth client in the Google Cloud console, enable the Google Health API, and register this Executor's callback as an authorized redirect URI (the connect page shows it). Users sign in with the Google account linked to their Fitbit. Existing Fitbit OAuth tokens do not carry over. Scopes: activity_and_fitness, health_metrics_and_measurements, sleep, profile and settings (read and write) plus nutrition write.
+OAuth 2.0 with Google (`discover: https://accounts.google.com`, offline access). Create an OAuth client in the Google Cloud console, enable the Google Health API, and register this Tama server's callback as an authorized redirect URI (the connect page shows it). Users sign in with the Google account linked to their Fitbit. Existing Fitbit OAuth tokens do not carry over. Scopes: activity_and_fitness, health_metrics_and_measurements, sleep, profile and settings (read and write) plus nutrition write.
 
 ## Known gaps
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/medallia",
+  "name": "@tama/medallia",
   "description": "Medallia Experience Cloud: manage users and roles, run Query API (GraphQL) requests over feedback data, and import survey and CX records.",
   "private": true,
   "type": "module",

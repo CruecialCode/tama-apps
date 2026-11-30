@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ashby",
+  "name": "@tama/ashby",
   "description": "Recruiting and applicant tracking with Ashby: candidates, applications, jobs, interviews, offers, openings and reports.",
   "private": true,
   "type": "module",

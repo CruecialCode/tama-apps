@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bigcommerce",
+  "name": "@tama/bigcommerce",
   "description": "BigCommerce store management: products, orders, customers, carts, checkouts, pricing, content, shipping, tax, webhooks and the rest of the BigCommerce REST API.",
   "private": true,
   "type": "module",

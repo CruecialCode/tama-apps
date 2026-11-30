@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/linktwin",
+  "name": "@tama/linktwin",
   "description": "Create and manage LinkTwin deep links, branded domains, pixels, QR codes and collections.",
   "private": true,
   "type": "module",

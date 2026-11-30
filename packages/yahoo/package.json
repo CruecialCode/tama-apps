@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/yahoo",
+  "name": "@tama/yahoo",
   "description": "Yahoo Fantasy Sports leagues, teams, rosters, players, standings and transactions.",
   "private": true,
   "type": "module",

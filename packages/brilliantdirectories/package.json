@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/brilliantdirectories",
+  "name": "@tama/brilliantdirectories",
   "description": "Members, posts, leads, reviews, categories, pages, menus, forms and more on a Brilliant Directories site, through its official REST API.",
   "private": true,
   "type": "module",

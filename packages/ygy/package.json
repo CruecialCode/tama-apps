@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ygy",
+  "name": "@tama/ygy",
   "description": "Create, update and manage y.gy short links, QR codes and tags.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/statsig",
+  "name": "@tama/statsig",
   "description": "Manage Statsig feature gates, experiments, dynamic configs, layers, metrics, segments and project settings through the Console API.",
   "private": true,
   "type": "module",

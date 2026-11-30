@@ -10,7 +10,7 @@ Hand-written tools over Exact Online's REST API v1 (OData v3), documented at htt
 
 OAuth 2.0 authorization code, one sign-in method per Exact Online country site (.nl, .com, .be, .de, .fr, .co.uk, .es), because each site has its own sign-in and API host. Pick the method that matches the site where your Exact Online account lives.
 
-Register an app in the Exact Online App Center (https://apps.exactonline.com, "Register API keys") on the same country site. Set the redirect URI to the one Executor shows on the connect page, then give Executor the app's client ID and client secret. Exact has no OAuth scopes: the rights of the signed-in user apply.
+Register an app in the Exact Online App Center (https://apps.exactonline.com, "Register API keys") on the same country site. Set the redirect URI to the one Tama shows on the connect page, then give Tama the app's client ID and client secret. Exact has no OAuth scopes: the rights of the signed-in user apply.
 
 ## Known gaps
 

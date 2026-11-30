@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vapi",
+  "name": "@tama/vapi",
   "description": "Build and run voice AI agents with Vapi: assistants, calls, phone numbers, tools, squads, files, knowledge bases and analytics.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/trello",
+  "name": "@tama/trello",
   "description": "Boards, lists, cards, checklists, labels, members, workspaces and webhooks from the Trello REST API.",
   "private": true,
   "type": "module",

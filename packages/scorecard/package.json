@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/scorecard",
+  "name": "@tama/scorecard",
   "description": "Scorecard evaluation projects, testsets, testcases, systems, metrics, runs and records, through Scorecard's REST API (OpenAPI) or its official remote MCP server.",
   "private": true,
   "type": "module",

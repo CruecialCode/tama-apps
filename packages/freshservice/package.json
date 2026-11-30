@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/freshservice",
+  "name": "@tama/freshservice",
   "description": "Freshservice ITSM: tickets, problems, changes, releases, requesters, agents, groups, assets, software, vendors, departments, knowledge base and service catalog.",
   "private": true,
   "type": "module",

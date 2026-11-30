@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/suitedash",
+  "name": "@tama/suitedash",
   "description": "Manage SuiteDash clients, companies, projects and marketing audiences through the Secure API.",
   "private": true,
   "type": "module",

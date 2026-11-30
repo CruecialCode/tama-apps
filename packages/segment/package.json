@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/segment",
+  "name": "@tama/segment",
   "description": "Twilio Segment workspace management: sources, destinations, warehouses, tracking plans, functions, transformations, audiences, users and more.",
   "private": true,
   "type": "module",

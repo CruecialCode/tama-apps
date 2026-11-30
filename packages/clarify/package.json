@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clarify",
+  "name": "@tama/clarify",
   "description": "Clarify CRM: workspaces, records, lists, schemas, meetings, workflows and users, through Clarify's public REST API.",
   "private": true,
   "type": "module",

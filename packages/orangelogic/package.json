@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/orangelogic",
+  "name": "@tama/orangelogic",
   "description": "OrangeDAM digital asset management: search assets, read and edit metadata, public and presigned links, share links, uploads, batch edits, reports and webhooks.",
   "private": true,
   "type": "module",

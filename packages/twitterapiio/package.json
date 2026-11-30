@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/twitterapiio",
+  "name": "@tama/twitterapiio",
   "description": "Read X (Twitter) data through twitterapi.io: users, tweets, search, lists, communities, trends, and post actions.",
   "private": true,
   "type": "module",

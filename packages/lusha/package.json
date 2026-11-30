@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lusha",
+  "name": "@tama/lusha",
   "description": "B2B contact and company enrichment, prospecting, signals and tables with Lusha.",
   "private": true,
   "type": "module",

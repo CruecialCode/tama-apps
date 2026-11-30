@@ -6,12 +6,12 @@ Product analytics, HogQL/SQL queries, insights, dashboards, feature flags, exper
 
 PostHog's official remote MCP server, `https://mcp.posthog.com/mcp` ([docs](https://posthog.com/docs/model-context-protocol), [source](https://github.com/PostHog/posthog/tree/master/services/mcp)). One endpoint serves US and EU Cloud: PostHog routes each account to its own region.
 
-PostHog's full REST OpenAPI document (2,337 tools) was used before, but its tool listing is 35.7 MB and fails on hosted Executor (see `catalog/cloudflare-large-specs.md`). No subset of it is mounted alongside the MCP server: the MCP server already covers the same products, and a hand-picked OpenAPI subset would duplicate it.
+PostHog's full REST OpenAPI document (2,337 tools) was used before, but its tool listing is 35.7 MB and fails on hosted Tama (see `catalog/cloudflare-large-specs.md`). No subset of it is mounted alongside the MCP server: the MCP server already covers the same products, and a hand-picked OpenAPI subset would duplicate it.
 
 ## Auth
 
 - **Personal API key** (`apiKey`): create a key with the **MCP Server** preset at https://app.posthog.com/settings/user-api-keys?preset=mcp_server (EU: https://eu.posthog.com/settings/user-api-keys?preset=mcp_server). The preset scopes the key to one project. Sent as `Authorization: Bearer`, as PostHog's MCP docs describe.
-- **OAuth** (`oauth`): discovered from the MCP server's protected-resource metadata (authorization server `https://oauth.posthog.com`, which routes to US or EU). Executor registers a public PKCE client through dynamic client registration (`tokenEndpointAuthMethod: none`; the server advertises none, client_secret_post and private_key_jwt). If you register an OAuth app by hand (Settings > User > OAuth applications), add the redirect URI Executor shows on the connect page. 153 scopes are requested: the server's `scopes_supported` minus `introspection`, `organization:write`, `user:write` and `access_control:write`.
+- **OAuth** (`oauth`): discovered from the MCP server's protected-resource metadata (authorization server `https://oauth.posthog.com`, which routes to US or EU). Tama registers a public PKCE client through dynamic client registration (`tokenEndpointAuthMethod: none`; the server advertises none, client_secret_post and private_key_jwt). If you register an OAuth app by hand (Settings > User > OAuth applications), add the redirect URI Tama shows on the connect page. 153 scopes are requested: the server's `scopes_supported` minus `introspection`, `organization:write`, `user:write` and `access_control:write`.
 
 Health check: `mcpHealth` (initialize and list tools with the account's credentials).
 

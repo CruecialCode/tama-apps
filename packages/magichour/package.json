@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/magichour",
+  "name": "@tama/magichour",
   "description": "Generate and edit AI video, images and audio with Magic Hour: face swap, lip sync, text and image to video, upscaling, voice generation and project status.",
   "private": true,
   "type": "module",

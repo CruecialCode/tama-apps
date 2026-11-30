@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/judgeme",
+  "name": "@tama/judgeme",
   "description": "Judge.me product reviews: reviews, reviewers, replies, widgets, webhooks, shop settings.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/picnie",
+  "name": "@tama/picnie",
   "description": "Generate images and PDFs from Picnie templates, process images (resize, crop, compress, convert, filter, watermark, background removal, OCR) and manage projects and assets.",
   "private": true,
   "type": "module",

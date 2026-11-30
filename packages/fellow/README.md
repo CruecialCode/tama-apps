@@ -14,11 +14,11 @@ OpenAPI document and per-workspace subdomains do not fit a mounted spec.
 Auth:
 
 - OAuth (`oauth`): the only method offered. The server publishes OAuth metadata
-  and dynamic client registration (authorization code with PKCE), so Executor
+  and dynamic client registration (authorization code with PKCE), so Tama
   registers its own client and the user signs in with their Fellow account in the
   browser. Scopes: `read_meeting_content`, `read_action_items`, `read_channels`
   (meeting, action item and channel reads) and `write_meeting_agenda` (agenda and
-  template writes). If registration is refused, use Executor's redirect URI shown
+  template writes). If registration is refused, use Tama's redirect URI shown
   on the connect page.
 - Admin step: a Fellow workspace admin must first enable Workspace Settings >
   Security > "Allow users to create MCP connections". Some clients (Claude,

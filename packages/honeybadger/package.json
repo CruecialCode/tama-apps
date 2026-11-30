@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/honeybadger",
+  "name": "@tama/honeybadger",
   "description": "Errors, insights, dashboards, alarms and projects in Honeybadger, through Honeybadger's official MCP server.",
   "private": true,
   "type": "module",

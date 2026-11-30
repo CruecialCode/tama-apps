@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/templated",
+  "name": "@tama/templated",
   "description": "Generate images and PDFs from templates with Templated: templates, renders, folders, fonts and uploads.",
   "private": true,
   "type": "module",

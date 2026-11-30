@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/highergov",
+  "name": "@tama/highergov",
   "description": "Search US federal, state and local government contract and grant opportunities, awards, awardees, agencies and people with HigherGov.",
   "private": true,
   "type": "module",

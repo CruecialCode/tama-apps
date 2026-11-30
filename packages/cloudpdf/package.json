@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cloudpdf",
+  "name": "@tama/cloudpdf",
   "description": "CloudPDF documents, file versions, webhooks and account usage through CloudPDF's Server API 2.0.",
   "private": true,
   "type": "module",

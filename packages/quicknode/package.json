@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/quicknode",
+  "name": "@tama/quicknode",
   "description": "Quicknode blockchain infrastructure: endpoints, chains, security, rate limits, usage, billing, Streams and Webhooks.",
   "private": true,
   "type": "module",

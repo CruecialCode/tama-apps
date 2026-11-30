@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/activemerge",
+  "name": "@tama/activemerge",
   "description": "Generate documents and images from templates, merge documents, send e-signature requests and manage files with ActiveMerge.",
   "private": true,
   "type": "module",

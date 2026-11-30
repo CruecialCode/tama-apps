@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/carsxe",
+  "name": "@tama/carsxe",
   "description": "Vehicle data with CarsXE: VIN decoding, specifications, recalls, market value, history, plate decoding, images, recognition and OBD codes.",
   "private": true,
   "type": "module",

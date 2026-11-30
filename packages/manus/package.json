@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/manus",
+  "name": "@tama/manus",
   "description": "Run and manage Manus AI agent tasks, projects, files, webhooks and websites.",
   "private": true,
   "type": "module",

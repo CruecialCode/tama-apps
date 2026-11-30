@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-maps",
+  "name": "@tama/google-maps",
   "description": "Search places, geocode addresses, compute routes, and look up weather, air quality, pollen, solar, elevation and time zones with Google Maps Platform.",
   "private": true,
   "type": "module",

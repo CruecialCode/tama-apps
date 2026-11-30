@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/procore",
+  "name": "@tama/procore",
   "description": "Procore construction management: companies, projects, users, vendors, RFIs, submittals, observations, punch items, meetings, documents and commitments, plus a raw request tool for any Procore REST endpoint.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/coingecko",
+  "name": "@tama/coingecko",
   "description": "Cryptocurrency prices, market data, exchanges, NFTs and onchain DEX data from CoinGecko, for Demo and Pro API keys.",
   "private": true,
   "type": "module",

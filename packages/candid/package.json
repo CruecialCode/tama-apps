@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/candid",
+  "name": "@tama/candid",
   "description": "Research nonprofits, funders, funding opportunities, social-sector knowledge and news with Candid data, through Candid's official MCP server.",
   "private": true,
   "type": "module",

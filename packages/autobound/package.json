@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/autobound",
+  "name": "@tama/autobound",
   "description": "Autobound sales signals, prospect and company insights and AI-personalized outreach content, through Autobound's official MCP server.",
   "private": true,
   "type": "module",

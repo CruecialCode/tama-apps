@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mx-technologies",
+  "name": "@tama/mx-technologies",
   "description": "Aggregate and enhance financial data with the MX Platform API: users, members, institutions, accounts, transactions, categories, budgets, goals, holdings and ACH data.",
   "private": true,
   "type": "module",

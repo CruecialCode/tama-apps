@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cashfree",
+  "name": "@tama/cashfree",
   "description": "Cashfree Payments: the Payment Gateway REST API plus the dashboard, settlement and report tools of Cashfrees MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/magicslides",
+  "name": "@tama/magicslides",
   "description": "MagicSlides presentations, docs, sheets and meeting notes, through MagicSlides' official remote MCP server.",
   "private": true,
   "type": "module",

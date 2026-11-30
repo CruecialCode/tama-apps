@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/parsioio",
+  "name": "@tama/parsioio",
   "description": "Extract data from emails, PDFs and documents with Parsio: mailboxes, documents, templates, webhooks and parsed data.",
   "private": true,
   "type": "module",

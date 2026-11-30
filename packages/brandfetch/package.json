@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/brandfetch",
+  "name": "@tama/brandfetch",
   "description": "Look up brand data with Brandfetch: logos, colors, fonts, images and company details by domain, ticker, ISIN or crypto symbol, plus brand search.",
   "private": true,
   "type": "module",

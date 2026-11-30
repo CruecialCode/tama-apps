@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/outreach",
+  "name": "@tama/outreach",
   "description": "Prospects, accounts, opportunities, sequences, mailings, calls, tasks and templates in the Outreach sales engagement platform.",
   "private": true,
   "type": "module",

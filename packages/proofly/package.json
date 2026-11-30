@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/proofly",
+  "name": "@tama/proofly",
   "description": "Read Proofly social proof campaigns, notifications, leads and activity, and toggle campaigns on or off.",
   "private": true,
   "type": "module",

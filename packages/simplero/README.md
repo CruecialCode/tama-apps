@@ -6,4 +6,4 @@ Covers the Simplero marketing platform for course creators and coaches: customer
 
 **Auth:** API key. Create one in Simplero under Settings > Integrations > "Create new API key". It is sent in the `X-API-Key` header. Simplero's spec also accepts HTTP Basic auth (API key as username, blank password); this package offers only `X-API-Key`.
 
-**Known gaps:** Simplero rejects requests without a `User-Agent` (400 `Incorrect User-Agent`, checked before auth). Every request, including tool calls, is sent with `User-Agent: Executor (support@executor.sh)`. No OAuth is offered by Simplero.
+**Known gaps:** Simplero rejects requests without a `User-Agent` (400 `Incorrect User-Agent`, checked before auth). Every request, including tool calls, is sent with `User-Agent: Tama`. It carries no contact address yet, since none is on record for Tama; whether Simplero accepts it without one was not tested. No OAuth is offered by Simplero.

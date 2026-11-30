@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mercury",
+  "name": "@tama/mercury",
   "description": "Read-only access to Mercury business banking: accounts, balances, transactions, cards, recipients, statements and treasury, through Mercury's official MCP server.",
   "private": true,
   "type": "module",

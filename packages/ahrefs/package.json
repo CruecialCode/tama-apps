@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ahrefs",
+  "name": "@tama/ahrefs",
   "description": "Ahrefs SEO data: Site Explorer, Keywords Explorer, SERP overview, Rank Tracker, Site Audit, Brand Radar and Web Analytics.",
   "private": true,
   "type": "module",

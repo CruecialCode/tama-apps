@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/felt",
+  "name": "@tama/felt",
   "description": "Create and manage Felt maps: maps, layers, elements, projects, data sources, exports and comments.",
   "private": true,
   "type": "module",

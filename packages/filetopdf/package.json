@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/filetopdf",
+  "name": "@tama/filetopdf",
   "description": "Convert files, HTML and Markdown to PDF and check credits with FileToPDF.dev, through its official MCP server.",
   "private": true,
   "type": "module",

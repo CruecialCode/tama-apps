@@ -10,6 +10,6 @@ ConnectSecure (formerly CyberCNS) vulnerability, patch and compliance management
 - Tenant: the name you use to log in to the portal.
 - Client ID and client secret: Global > Settings > Users, the three-dot menu on a user, API Key. The secret is shown once.
 
-Executor sends `POST /w/authorize` with the `Client-Auth-Token` header (base64 of `tenant+clientId:clientSecret`), receives a bearer token and user id (valid up to two hours), and sends them as `Authorization` and `X-USER-ID` on every call; it re-authorizes automatically on a 401. Rate limits are 300 requests per minute, 2,000 per hour and 30,000 per day.
+Tama sends `POST /w/authorize` with the `Client-Auth-Token` header (base64 of `tenant+clientId:clientSecret`), receives a bearer token and user id (valid up to two hours), and sends them as `Authorization` and `X-USER-ID` on every call; it re-authorizes automatically on a 401. Rate limits are 300 requests per minute, 2,000 per hour and 30,000 per day.
 
 **Known gaps:** no typed request bodies or response schemas (pass `body` and `query` as JSON); endpoints added to ConnectSecure after the Swagger copy was taken are missing.

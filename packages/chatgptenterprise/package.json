@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chatgptenterprise",
+  "name": "@tama/chatgptenterprise",
   "description": "Provision and manage ChatGPT Enterprise and Edu workspace users and groups through the SCIM 2.0 API.",
   "private": true,
   "type": "module",

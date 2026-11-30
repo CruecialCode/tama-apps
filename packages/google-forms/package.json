@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-forms",
+  "name": "@tama/google-forms",
   "description": "Create and edit Google Forms and quizzes, and read their responses.",
   "private": true,
   "type": "module",

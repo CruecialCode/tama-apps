@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/supabase",
+  "name": "@tama/supabase",
   "description": "Supabase Management API: projects, organizations, databases, branches, auth config, edge functions, secrets, storage and more.",
   "private": true,
   "type": "module",

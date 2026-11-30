@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-apps-script",
+  "name": "@tama/google-apps-script",
   "description": "Manage Apps Script projects, source, versions and deployments; read processes and metrics.",
   "private": true,
   "type": "module",

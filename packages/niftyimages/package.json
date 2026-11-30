@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/niftyimages",
+  "name": "@tama/niftyimages",
   "description": "Manage NiftyImages dynamic email images: images, timers, maps, fonts, and data stores and records.",
   "private": true,
   "type": "module",

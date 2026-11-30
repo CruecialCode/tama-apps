@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/retable",
+  "name": "@tama/retable",
   "description": "Manage Retable workspaces, projects, tables, columns and rows, and search table data.",
   "private": true,
   "type": "module",

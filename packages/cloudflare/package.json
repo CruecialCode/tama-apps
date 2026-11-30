@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cloudflare",
+  "name": "@tama/cloudflare",
   "description": "Zones, DNS, Workers, R2, Zero Trust and the rest of Cloudflare, through Cloudflare's MCP server and REST API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/virustotal",
+  "name": "@tama/virustotal",
   "description": "Look up and scan files, URLs, domains and IP addresses with the VirusTotal v3 API.",
   "private": true,
   "type": "module",

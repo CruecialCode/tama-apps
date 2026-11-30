@@ -1,6 +1,6 @@
 # Control D
 
-Manage Control D DNS filtering from Executor: profiles (create, modify, delete, options), custom rules and rule folders, native and third-party filters, services, default rule, restrictions, endpoints (devices), learned IPs (access), organizations and sub-organizations, billing summaries, analytics settings and network stats.
+Manage Control D DNS filtering from Tama: profiles (create, modify, delete, options), custom rules and rule folders, native and third-party filters, services, default rule, restrictions, endpoints (devices), learned IPs (access), organizations and sub-organizations, billing summaries, analytics settings and network stats.
 
 **Interface:** OpenAPI. The ReadMe-hosted docs publish one OpenAPI definition per endpoint page under <https://docs.controld.com/reference/> (no single document exists, and `llms.txt`/`sitemap.xml` list only some pages). `openapi.json` merges the official per-endpoint definitions (46 operations) against `https://api.controld.com`; `openapi.ts` loads it.
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/holded",
+  "name": "@tama/holded",
   "description": "Manage Holded business data: contacts, invoices, credit notes, quotes, orders, purchases, products, stock, treasuries, accounting, projects, bookings and team.",
   "private": true,
   "type": "module",

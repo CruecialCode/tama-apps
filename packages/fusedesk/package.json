@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fusedesk",
+  "name": "@tama/fusedesk",
   "description": "FuseDesk help desk: cases, case notes and email replies, contacts, departments, reps, case tags, chats, unassigned emails and webhooks.",
   "private": true,
   "type": "module",

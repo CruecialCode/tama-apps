@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/smartrecruiters-api-key",
+  "name": "@tama/smartrecruiters-api-key",
   "description": "SmartRecruiters recruiting platform: jobs, postings, candidates, applications, interviews, offers, users, configuration and webhooks.",
   "private": true,
   "type": "module",

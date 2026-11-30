@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sslmate-cert-spotter",
+  "name": "@tama/sslmate-cert-spotter",
   "description": "Search Certificate Transparency logs and manage Cert Spotter monitored domains and authorized keys and certificates with SSLMate.",
   "private": true,
   "type": "module",

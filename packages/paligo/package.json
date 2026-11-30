@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/paligo",
+  "name": "@tama/paligo",
   "description": "Paligo: documents, folders, forks, taxonomies, search, productions, translations, variables, assignments, groups and users.",
   "private": true,
   "type": "module",

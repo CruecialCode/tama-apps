@@ -23,7 +23,7 @@ type Fetch = typeof fetch;
 type Fields = { hostname: string; clientId: string; clientSecret: string; tenant?: string | undefined };
 type Account = { fields: Fields };
 
-// Every Halo instance has its own host under a Halo-hosted domain (example.halopsa.com). Executor only releases the client secret to the declared `hosts`.
+// Every Halo instance has its own host under a Halo-hosted domain (example.halopsa.com). Tama only releases the client secret to the declared `hosts`.
 function originOf(raw: string): string {
   const text = raw.trim();
   let url: URL;
@@ -62,7 +62,7 @@ const halopsa = defineProvider({
   hosts: ["*.halopsa.com", "*.haloitsm.com", "*.haloservicedesk.com"],
   auth: {
     // Configuration > Integrations > Halo API > View Applications > New, with "Client ID and Secret (Services)".
-    // The secret stays a handle (not raw): Executor substitutes it in the form body only on the declared hosts.
+    // The secret stays a handle (not raw): Tama substitutes it in the form body only on the declared hosts.
     clientCredentials: secrets({
       label: "API application (client credentials)",
       fields: object({

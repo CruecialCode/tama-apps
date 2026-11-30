@@ -13,9 +13,9 @@ Auth:
 
 - OAuth (`oauth`): the only method; the server accepts no API key. It publishes
   OAuth metadata and dynamic client registration (authorization code with PKCE),
-  so Executor registers its own client and the user signs in with their Splice
+  so Tama registers its own client and the user signs in with their Splice
   account in the browser. Scopes: `openid`, `profile`, `email`, `offline_access`.
-  If registration is refused, use the redirect URI shown on Executor's connect page.
+  If registration is refused, use the redirect URI shown on Tama's connect page.
 
 Approvals: every tool the server does not mark read-only asks for approval
 (downloads spend credits).

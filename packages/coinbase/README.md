@@ -8,7 +8,7 @@ converted to JSON in `document.json` with the duplicate `text/event-stream` resp
 removed (a tool cannot return a stream). Calls go to `https://api.coinbase.com`.
 
 **Auth:** OAuth 2.0 (Coinbase App OAuth2). Register an OAuth application at
-https://portal.cdp.coinbase.com/oauth and set its redirect URI to the one Executor's connect page
+https://portal.cdp.coinbase.com/oauth and set its redirect URI to the one Tama's connect page
 shows. Enter the client ID and secret there. Authorization is at `login.coinbase.com/oauth2/auth`
 (scopes comma separated, `offline_access` for a refresh token) and the token endpoint is
 `login.coinbase.com/oauth2/token`. Requested scopes: `wallet:user:read`, `wallet:accounts:read`,

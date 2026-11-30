@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tremendous",
+  "name": "@tama/tremendous",
   "description": "Send rewards and payouts with Tremendous: orders, rewards, products, campaigns, funding sources, invoices, topups, webhooks and fraud controls.",
   "private": true,
   "type": "module",

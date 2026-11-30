@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cincopa",
+  "name": "@tama/cincopa",
   "description": "Manage Cincopa media: galleries, assets, uploads, portals, webhooks and live streams.",
   "private": true,
   "type": "module",

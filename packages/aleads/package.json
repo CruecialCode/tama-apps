@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/aleads",
+  "name": "@tama/aleads",
   "description": "Search B2B people and companies, find and verify emails and phone numbers, and run bulk searches with A-Leads.",
   "private": true,
   "type": "module",

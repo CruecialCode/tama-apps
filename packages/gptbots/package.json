@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gptbots",
+  "name": "@tama/gptbots",
   "description": "GPTBots enterprise AI agents: chat with the agent, conversations and messages, knowledge bases and search, database tables, user attributes, workflows and credit analytics.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/blazemeter",
+  "name": "@tama/blazemeter",
   "description": "Run and analyze performance tests with BlazeMeter: tests, test runs (masters), projects, workspaces, schedules, locations, reports and users.",
   "private": true,
   "type": "module",

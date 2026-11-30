@@ -60,7 +60,7 @@ const dynamicmockups = defineProvider({
       params: {
         protocolVersion: "2025-03-26",
         capabilities: {},
-        clientInfo: { name: "executor", version: "1" },
+        clientInfo: { name: "tama", version: "1" },
       },
     });
     const called = await send(

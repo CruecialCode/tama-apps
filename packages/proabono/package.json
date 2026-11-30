@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/proabono",
+  "name": "@tama/proabono",
   "description": "ProAbono subscription management: customers, offers, features, subscriptions, usages, pricing, balance lines and invoices.",
   "private": true,
   "type": "module",

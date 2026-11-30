@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/convex",
+  "name": "@tama/convex",
   "description": "Manage Convex teams, projects, deployments, deploy keys, custom domains and environment variables.",
   "private": true,
   "type": "module",

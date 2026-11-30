@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/whoisfreaks",
+  "name": "@tama/whoisfreaks",
   "description": "Domain and IP intelligence with WhoisFreaks: WHOIS, DNS, SSL, availability, subdomains, geolocation and reputation lookups.",
   "private": true,
   "type": "module",

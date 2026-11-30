@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/grain",
+  "name": "@tama/grain",
   "description": "Meeting recordings, transcripts, notes and workspace data in Grain, through Grain's official MCP server.",
   "private": true,
   "type": "module",

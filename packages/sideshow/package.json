@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sideshow",
+  "name": "@tama/sideshow",
   "description": "Publish agent-generated visual surfaces as shareable posts in Sideshow, through Sideshow's official MCP server.",
   "private": true,
   "type": "module",

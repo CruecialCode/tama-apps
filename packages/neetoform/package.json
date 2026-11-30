@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/neetoform",
+  "name": "@tama/neetoform",
   "description": "Manage NeetoForm forms, submissions and team members through NeetoForm's official hosted MCP server.",
   "private": true,
   "type": "module",

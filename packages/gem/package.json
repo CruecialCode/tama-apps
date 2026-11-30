@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gem",
+  "name": "@tama/gem",
   "description": "Gem recruiting: CRM candidates, projects, sequences, ATS jobs, applications, offers and the public job board.",
   "private": true,
   "type": "module",

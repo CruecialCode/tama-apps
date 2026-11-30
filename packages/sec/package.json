@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sec",
+  "name": "@tama/sec",
   "description": "Read SEC EDGAR: company filings, XBRL financial facts and concepts, cross-company frames, ticker lookup, filing indexes and full-text search.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/printful",
+  "name": "@tama/printful",
   "description": "Orders, stores, catalog products, sync products, files, shipping rates, mockups and webhooks in Printful.",
   "private": true,
   "type": "module",

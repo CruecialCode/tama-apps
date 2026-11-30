@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/toast",
+  "name": "@tama/toast",
   "description": "Toast restaurant POS: orders, menus, labor and shifts, cash management, stock and restaurant configuration.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/terraform",
+  "name": "@tama/terraform",
   "description": "HCP Terraform: organizations, workspaces, runs, variables, state versions, projects, teams, registry modules and providers.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/entrata",
+  "name": "@tama/entrata",
   "description": "Entrata property management: properties, units, leases, leads, customers, maintenance, financials, vendors and pricing.",
   "private": true,
   "type": "module",

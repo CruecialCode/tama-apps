@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cometapi",
+  "name": "@tama/cometapi",
   "description": "CometAPI unified AI gateway: chat, responses, embeddings, moderation, images, audio, video and model listing across providers.",
   "private": true,
   "type": "module",

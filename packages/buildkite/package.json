@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/buildkite",
+  "name": "@tama/buildkite",
   "description": "Pipelines, builds, jobs, agents, clusters and the rest of Buildkite's GraphQL API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sendspark",
+  "name": "@tama/sendspark",
   "description": "Create and manage Sendspark dynamic video campaigns, prospects, bundles, webhooks and transcripts.",
   "private": true,
   "type": "module",

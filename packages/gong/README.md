@@ -9,7 +9,7 @@ OpenAPI, from Gong's own API reference at https://help.gong.io/apidocs. Gong pub
 ## Auth
 
 - **API key (`apiKey`)**: an access key and access key secret, sent as HTTP Basic auth. A Gong technical administrator creates them in Admin center, Settings, Ecosystem, API ("Get API key"); see https://help.gong.io/docs/receive-access-to-the-api.
-- **OAuth (`oauth`)**: authorization code flow against `app.gong.io/oauth2/authorize` and `/oauth2/generate-customer-token` (client credentials sent as Basic auth). Gong has no dynamic client registration for the REST API: a tech admin creates an app in Admin center, Settings, Ecosystem, "Create an app for Gong" (https://help.gong.io/docs/create-an-app-for-gong), selects the scopes, and registers Executor's redirect URI shown on the connect page. Paste the client ID and secret into the connect page. The requested scopes must be enabled on the Gong app.
+- **OAuth (`oauth`)**: authorization code flow against `app.gong.io/oauth2/authorize` and `/oauth2/generate-customer-token` (client credentials sent as Basic auth). Gong has no dynamic client registration for the REST API: a tech admin creates an app in Admin center, Settings, Ecosystem, "Create an app for Gong" (https://help.gong.io/docs/create-an-app-for-gong), selects the scopes, and registers Tama's redirect URI shown on the connect page. Paste the client ID and secret into the connect page. The requested scopes must be enabled on the Gong app.
 
 ## Known gaps
 

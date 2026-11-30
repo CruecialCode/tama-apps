@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/weightsandbiases",
+  "name": "@tama/weightsandbiases",
   "description": "Weights & Biases: projects, runs, sweeps, artifacts, reports, teams and organizations through the W&B GraphQL API, plus the official W&B MCP server for Weave traces.",
   "private": true,
   "type": "module",

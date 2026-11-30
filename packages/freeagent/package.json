@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/freeagent",
+  "name": "@tama/freeagent",
   "description": "FreeAgent accounting: contacts, invoices, estimates, credit notes, bills, expenses, banking, projects, time tracking, tax returns and reports.",
   "private": true,
   "type": "module",

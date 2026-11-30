@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pushbytechulus",
+  "name": "@tama/pushbytechulus",
   "description": "Send push notifications with Push by Techulus: notify all devices, a team or a device group, and manage team invites.",
   "private": true,
   "type": "module",

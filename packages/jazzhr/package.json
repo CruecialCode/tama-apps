@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jazzhr",
+  "name": "@tama/jazzhr",
   "description": "JazzHR applicant tracking: applicants, jobs, workflows, categories, notes, tasks, questionnaires and hires.",
   "private": true,
   "type": "module",

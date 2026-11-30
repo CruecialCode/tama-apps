@@ -27,7 +27,7 @@ const avalara = defineProvider({
     const response = await fetch("https://rest.avatax.com/api/v2/utilities/subscriptions", {
       signal,
       headers: { Authorization: `Basic ${credentials}`, Accept: "application/json",
-        "X-Avalara-Client": "Executor; 1.0; REST; v2; executor",
+        "X-Avalara-Client": "Tama; 1.0; REST; v2; tama",
       },
     });
     if (!response.ok) {

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/memberspot",
+  "name": "@tama/memberspot",
   "description": "Manage Memberspot course platform users, offers, orders, course progress, chapter access, exams and custom user properties.",
   "private": true,
   "type": "module",

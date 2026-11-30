@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/agentmail",
+  "name": "@tama/agentmail",
   "description": "Give AI agents their own email inboxes with AgentMail: inboxes, threads, messages, drafts, labels, domains, pods, lists, webhooks and API keys.",
   "private": true,
   "type": "module",

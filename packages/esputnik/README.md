@@ -26,12 +26,12 @@ Auth:
   registration (PKCE S256), scope `esputnik.api`; the user signs in with their
   eSputnik account in the browser. The vendor docs describe the MCP connector as
   a research preview available for Claude Code and Claude Cowork. Whether other
-  MCP clients such as Executor may register has not been confirmed with
+  MCP clients such as Tama may register has not been confirmed with
   eSputnik, and no live OAuth round trip was run, so this method may be refused.
 
 Approvals: every REST mutation and every MCP tool not marked read-only asks for approval.
 
 Known gaps: REST tools cover only the operations above (no templates, workflows,
 broadcasts, mobile push or analytics). eSputnik's separate OAuth for the REST API
-needs a partner-registered client, which Executor cannot supply, so it is not
+needs a partner-registered client, which Tama cannot supply, so it is not
 offered. Not verified against a live account.

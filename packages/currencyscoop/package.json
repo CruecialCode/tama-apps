@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/currencyscoop",
+  "name": "@tama/currencyscoop",
   "description": "CurrencyBeacon (formerly CurrencyScoop) exchange rates: latest, historical, time series, conversion, currencies and account usage.",
   "private": true,
   "type": "module",

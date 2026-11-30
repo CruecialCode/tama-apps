@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/quaderno",
+  "name": "@tama/quaderno",
   "description": "Quaderno tax compliance: tax calculation, invoices, credit notes, expenses, contacts, transactions, reports and tax jurisdictions.",
   "private": true,
   "type": "module",

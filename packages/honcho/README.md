@@ -6,7 +6,7 @@ Interface: OpenAPI, from the vendor's own document at https://honcho.dev/docs/v3
 
 Auth:
 - API key: create one in the Honcho dashboard at https://app.honcho.dev under "API KEYS" (per Honcho's quickstart) and paste it as the API key. It is sent as a bearer token to api.honcho.dev.
-- OAuth: sign in with Honcho (`oauth2` discovered from https://api.honcho.dev/.well-known/oauth-authorization-server; scopes `read` and `write`; authorization code with PKCE, public client with no secret). Honcho advertises a dynamic registration endpoint (https://api.honcho.dev/oauth/register), so Executor registers its own client and the user does not create an OAuth app or enter a client ID. If registration is refused, the connect page falls back to asking for a client ID. The redirect URI is shown on the connect page.
+- OAuth: sign in with Honcho (`oauth2` discovered from https://api.honcho.dev/.well-known/oauth-authorization-server; scopes `read` and `write`; authorization code with PKCE, public client with no secret). Honcho advertises a dynamic registration endpoint (https://api.honcho.dev/oauth/register), so Tama registers its own client and the user does not create an OAuth app or enter a client ID. If registration is refused, the connect page falls back to asking for a client ID. The redirect URI is shown on the connect page.
 
 Honcho's hosted MCP server (https://mcp.honcho.dev) accepts either OAuth or an API key as a bearer token. It is not mounted here because the REST API is the superset.
 

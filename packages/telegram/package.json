@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/telegram",
+  "name": "@tama/telegram",
   "description": "Telegram Bot API: send and edit messages, media, polls, chats, members, files and webhooks as a bot.",
   "private": true,
   "type": "module",

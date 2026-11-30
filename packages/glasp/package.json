@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/glasp",
+  "name": "@tama/glasp",
   "description": "Glasp highlights, bookmarks, Kindle highlights and AI summaries: REST export, create, update and delete, plus Glasp's MCP server.",
   "private": true,
   "type": "module",

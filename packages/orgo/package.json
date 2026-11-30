@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/orgo",
+  "name": "@tama/orgo",
   "description": "Create and control Orgo cloud computers for AI agents: computers, workspaces, screenshots, mouse and keyboard, shell, files and templates.",
   "private": true,
   "type": "module",

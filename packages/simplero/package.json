@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/simplero",
+  "name": "@tama/simplero",
   "description": "Run a Simplero business: customers, products, lists, funnels, automations, affiliates, events, assets and more.",
   "private": true,
   "type": "module",

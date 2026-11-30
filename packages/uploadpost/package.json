@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/uploadpost",
+  "name": "@tama/uploadpost",
   "description": "Publish and schedule posts to TikTok, Instagram, YouTube, LinkedIn, X and more with Upload-Post: uploads, queue, analytics, comments and DMs.",
   "private": true,
   "type": "module",

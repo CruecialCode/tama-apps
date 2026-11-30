@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/coresignal",
+  "name": "@tama/coresignal",
   "description": "Search and collect B2B company, employee and job posting data with Coresignal, including bulk collection and real-time employee profiles.",
   "private": true,
   "type": "module",

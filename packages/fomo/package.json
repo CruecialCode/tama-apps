@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fomo",
+  "name": "@tama/fomo",
   "description": "Create, list, update and delete Fomo social proof notification events.",
   "private": true,
   "type": "module",

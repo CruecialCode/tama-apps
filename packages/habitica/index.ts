@@ -40,9 +40,9 @@ const habitica = defineProvider({
 
 // Habitica's API Usage Guidelines require x-client to be "<tool creator's Habitica UserID>-<app name>", so staff can contact the
 // author of a misbehaving tool. It identifies this app, never the connected end user, so it is a constant.
-// TODO(release): replace the placeholder with the Executor-owned Habitica account's UserID (none is on record yet).
+// TODO(release): replace the placeholder with the Tama-owned Habitica account's UserID (none is on record yet).
 const EXECUTOR_HABITICA_USER_ID = "00000000-0000-4000-8000-000000000000";
-const X_CLIENT = `${EXECUTOR_HABITICA_USER_ID}-ExecutorHabitica`;
+const X_CLIENT = `${EXECUTOR_HABITICA_USER_ID}-TamaHabitica`;
 
 function headers(fields: { userId: string; token: string }) {
   return {

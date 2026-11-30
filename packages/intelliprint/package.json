@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/intelliprint",
+  "name": "@tama/intelliprint",
   "description": "Send letters and postcards with Intelliprint hybrid mail: print jobs, backgrounds and mailing lists.",
   "private": true,
   "type": "module",

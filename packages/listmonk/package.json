@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/listmonk",
+  "name": "@tama/listmonk",
   "description": "Manage a self-hosted listmonk newsletter server: subscribers, lists, campaigns, templates, media and bounces.",
   "private": true,
   "type": "module",

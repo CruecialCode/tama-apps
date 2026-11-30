@@ -1,6 +1,6 @@
 # Cincopa
 
-Manage Cincopa media from Executor: galleries, assets, uploads (including upload from URL and upload tokens), white-label portals, webhooks and live streams. 38 tools.
+Manage Cincopa media from Tama: galleries, assets, uploads (including upload from URL and upload tokens), white-label portals, webhooks and live streams. 38 tools.
 
 **Interface:** OpenAPI, generated from Cincopa's own REST API v2 document at https://developer.cincopa.com/_spec/apis/index.yaml?download (API reference: https://developer.cincopa.com/apis). The document declares no security scheme, so `openapi.ts` patches each operation to take the account's token as the `api_token` query parameter; it never appears in a tool's input.
 

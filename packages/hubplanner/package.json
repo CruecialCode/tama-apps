@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hubplanner",
+  "name": "@tama/hubplanner",
   "description": "Resource management and timesheets in Hub Planner (Resource Flow): projects, resources, bookings, time entries, vacations, clients, groups, tags and webhooks.",
   "private": true,
   "type": "module",

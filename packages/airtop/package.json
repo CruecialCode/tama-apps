@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/airtop",
+  "name": "@tama/airtop",
   "description": "Cloud browser automation with Airtop: sessions, windows, page queries, scraping, clicks, typing, screenshots, files and automations.",
   "private": true,
   "type": "module",

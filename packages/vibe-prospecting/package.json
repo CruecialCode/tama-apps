@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vibe-prospecting",
+  "name": "@tama/vibe-prospecting",
   "description": "Find, sample, enrich and export businesses and prospects with Explorium's B2B data in Vibe Prospecting, through its official MCP server.",
   "private": true,
   "type": "module",

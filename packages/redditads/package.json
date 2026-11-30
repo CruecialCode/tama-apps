@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/redditads",
+  "name": "@tama/redditads",
   "description": "Reddit Ads campaigns, ad groups, ads, audiences, pixels, catalogs and reporting from the Reddit Ads API v3.",
   "private": true,
   "type": "module",

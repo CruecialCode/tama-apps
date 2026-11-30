@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/swaggerhub",
+  "name": "@tama/swaggerhub",
   "description": "Manage APIs, domains, projects, templates, integrations, comments and organization members in SwaggerHub.",
   "private": true,
   "type": "module",

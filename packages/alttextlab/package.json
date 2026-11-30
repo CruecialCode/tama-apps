@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/alttextlab",
+  "name": "@tama/alttextlab",
   "description": "AltTextLab: generate accessible, SEO-aware image alt text from an image URL in 130+ languages, with writing styles, keywords, e-commerce metadata and page context.",
   "private": true,
   "type": "module",

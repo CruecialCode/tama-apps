@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/doppler",
+  "name": "@tama/doppler",
   "description": "Manage secrets and config in Doppler: projects, environments, configs, secrets, service tokens, integrations, syncs, webhooks, groups and access.",
   "private": true,
   "type": "module",

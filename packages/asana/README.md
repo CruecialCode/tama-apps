@@ -7,6 +7,6 @@ Tasks, projects, sections, portfolios, goals, teams, users, custom fields, webho
 **Auth**
 
 - Personal access token: create one in the Asana developer console (https://app.asana.com/0/my-apps) under Personal access tokens.
-- OAuth 2.0: create an app in the same developer console, copy its client ID and secret into the connect page, and add Executor's redirect URI to the app's redirect URLs. Requests the `default` scope, which Asana defines as Full permissions. Set the app to Full permissions under OAuth > Permission Scopes in the developer console; an app registered with granular scopes is refused. Asana issues refresh tokens by default.
+- OAuth 2.0: create an app in the same developer console, copy its client ID and secret into the connect page, and add Tama's redirect URI to the app's redirect URLs. Requests the `default` scope, which Asana defines as Full permissions. Set the app to Full permissions under OAuth > Permission Scopes in the developer console; an app registered with granular scopes is refused. Asana issues refresh tokens by default.
 
 **Known gaps:** Asana's separate remote MCP server (`https://mcp.asana.com/v2/mcp`) and SCIM API are not covered. Both OpenAPI auth methods send a bearer token; Service Accounts use the token method.

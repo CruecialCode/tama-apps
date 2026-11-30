@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/huggingface",
+  "name": "@tama/huggingface",
   "description": "Models, datasets, Spaces, repos, collections, discussions, Inference Providers and the rest of the Hugging Face Hub API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/giftup",
+  "name": "@tama/giftup",
   "description": "Gift Up!: gift cards, orders, items, groups, locations, promotions, reports, settings, users and webhooks.",
   "private": true,
   "type": "module",

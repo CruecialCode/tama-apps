@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/backendless",
+  "name": "@tama/backendless",
   "description": "Backendless backend-as-a-service: data tables and relations, users, files, counters, cache, hive, messaging, email and logging.",
   "private": true,
   "type": "module",

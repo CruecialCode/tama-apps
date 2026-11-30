@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pagerduty",
+  "name": "@tama/pagerduty",
   "description": "Incidents, services, schedules, escalation policies, users, teams, on-calls and the rest of the PagerDuty REST API.",
   "private": true,
   "type": "module",

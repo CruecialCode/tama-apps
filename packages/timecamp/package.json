@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/timecamp",
+  "name": "@tama/timecamp",
   "description": "Time tracking with TimeCamp: time entries, timers, projects and tasks, users and groups, tags, approvals, attendance, rates, expenses and custom fields.",
   "private": true,
   "type": "module",

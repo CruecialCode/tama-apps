@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clientary",
+  "name": "@tama/clientary",
   "description": "Clientary: clients, contacts, leads, projects, tasks, hours, invoices, payments, estimates and expenses.",
   "private": true,
   "type": "module",

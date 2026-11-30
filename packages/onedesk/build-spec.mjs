@@ -1,6 +1,6 @@
 // Regenerates spec.ts from OneDesk's published OpenAPI document.
 // OneDesk nests each tag's schemas under components.schemas.<tag>.components.schemas and
-// references them as #/components/schemas/<tag>/components/schemas/<Name>, which Executor's
+// references them as #/components/schemas/<tag>/components/schemas/<Name>, which Tama's
 // compiler rejects. This hoists them to #/components/schemas/<tag>__<Name>.
 // Usage: node packages/onedesk/build-spec.mjs
 import { writeFileSync } from "node:fs";

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/requesttracker",
+  "name": "@tama/requesttracker",
   "description": "Request Tracker (RT) by Best Practical: tickets, queues, users, groups, assets, catalogs, articles, custom fields and history through the REST2 API of your own RT instance.",
   "private": true,
   "type": "module",

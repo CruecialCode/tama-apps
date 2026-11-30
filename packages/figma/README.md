@@ -7,7 +7,7 @@ Design files and nodes, image export, comments and reactions, components, compon
 ## Auth
 
 - **Personal or plan access token** (`token`): create one in Figma under Settings > Security > Personal access tokens (plan access tokens are for Organization and Enterprise plans). Sent as the `X-Figma-Token` header.
-- **OAuth** (`oauth`): create an OAuth app at https://www.figma.com/developers/apps and paste its client ID and secret on the connect page. Register the Executor callback URL shown on the connect page as a redirect URL on the app. Token exchange uses HTTP Basic client authentication; scopes are comma separated. Tokens are sent as a bearer header.
+- **OAuth** (`oauth`): create an OAuth app at https://www.figma.com/developers/apps and paste its client ID and secret on the connect page. Register the Tama callback URL shown on the connect page as a redirect URL on the app. Token exchange uses HTTP Basic client authentication; scopes are comma separated. Tokens are sent as a bearer header.
 
 ## Known gaps
 

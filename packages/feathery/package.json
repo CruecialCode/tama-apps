@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/feathery",
+  "name": "@tama/feathery",
   "description": "Forms, submissions, users, hidden fields, document extractions and logs in Feathery, through Feathery's official MCP server.",
   "private": true,
   "type": "module",

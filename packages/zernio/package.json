@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zernio",
+  "name": "@tama/zernio",
   "description": "Schedule social posts, manage inbox conversations, pull analytics and run ads across 14+ platforms through the Zernio API.",
   "private": true,
   "type": "module",

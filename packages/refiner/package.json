@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/refiner",
+  "name": "@tama/refiner",
   "description": "Survey responses, reporting, contacts, forms and segments in Refiner.",
   "private": true,
   "type": "module",

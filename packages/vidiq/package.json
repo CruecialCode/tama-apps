@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vidiq",
+  "name": "@tama/vidiq",
   "description": "YouTube and Instagram research, keywords, trends, titles, thumbnails and channel analytics in vidIQ, through vidIQ's official MCP server.",
   "private": true,
   "type": "module",

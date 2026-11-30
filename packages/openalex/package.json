@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/openalex",
+  "name": "@tama/openalex",
   "description": "Search and analyze the OpenAlex scholarly catalog: works, authors, sources, institutions, topics, publishers, funders and more.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/grok",
+  "name": "@tama/grok",
   "description": "Use xAI's Grok API: chat completions, responses, messages, image and video generation, embeddings, files, skills, document search and model listing.",
   "private": true,
   "type": "module",

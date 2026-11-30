@@ -21,7 +21,8 @@ import { icons } from "./icon.js";
 
 const base = "https://api.float.com/v3";
 // Float requires a User-Agent naming the app and a contact address.
-const userAgent = "Executor Float integration (support@executor.sh)";
+// TODO(release): add a Tama contact address once one is on record.
+const userAgent = "Tama Float integration";
 
 const float = defineProvider({
   name: "Float",

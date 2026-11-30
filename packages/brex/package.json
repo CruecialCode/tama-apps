@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/brex",
+  "name": "@tama/brex",
   "description": "Brex users, cards, transactions, budgets, expenses, vendors, transfers, accounting, custom fields, travel and webhooks.",
   "private": true,
   "type": "module",

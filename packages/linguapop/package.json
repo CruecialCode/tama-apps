@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/linguapop",
+  "name": "@tama/linguapop",
   "description": "Create and send Linguapop language placement test invitations and list the supported test languages.",
   "private": true,
   "type": "module",

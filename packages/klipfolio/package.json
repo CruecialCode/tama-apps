@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/klipfolio",
+  "name": "@tama/klipfolio",
   "description": "Manage Klipfolio business intelligence dashboards: Klips, dashboards, data sources, clients, users, groups and roles.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pdfapiio",
+  "name": "@tama/pdfapiio",
   "description": "List and inspect PDF-API.io templates and render PDFs from them, singly or merged.",
   "private": true,
   "type": "module",

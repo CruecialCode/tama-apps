@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/saperly",
+  "name": "@tama/saperly",
   "description": "Saperly phone carrier for AI agents: phone numbers, calls, SMS, voices, consent and usage.",
   "private": true,
   "type": "module",

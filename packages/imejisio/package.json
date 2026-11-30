@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/imejisio",
+  "name": "@tama/imejisio",
   "description": "Design and render images and PDFs from templates in Imejis.io, through Imejis's official MCP server.",
   "private": true,
   "type": "module",

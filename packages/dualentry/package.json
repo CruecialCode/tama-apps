@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dualentry",
+  "name": "@tama/dualentry",
   "description": "DualEntry accounting: companies, accounts, customers, vendors, invoices, bills, payments, journal entries, fixed assets and bank matching, through DualEntry's official Public API v2.",
   "private": true,
   "type": "module",

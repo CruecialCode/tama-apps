@@ -7,7 +7,7 @@ Wealthbox is a CRM for financial advisors. This package covers contacts, househo
 ## Auth
 
 - **Personal access token** (`apiKey`): create one in Wealthbox under Settings > API Access (https://app.crmworkspace.com/settings/access_tokens). Sent in the `ACCESS_TOKEN` header. Intended for in-house use.
-- **OAuth 2.0** (`oauth`): authorization code flow with refresh tokens, scopes `login` and `data`. Wealthbox hands out client credentials on request (support@wealthbox.com), and the redirect URI must be registered with them to match the one Executor shows on the connect page. Access tokens last 2 hours, refresh tokens 90 days.
+- **OAuth 2.0** (`oauth`): authorization code flow with refresh tokens, scopes `login` and `data`. Wealthbox hands out client credentials on request (support@wealthbox.com), and the redirect URI must be registered with them to match the one Tama shows on the connect page. Access tokens last 2 hours, refresh tokens 90 days.
 
 ## Known gaps
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/identitycheck",
+  "name": "@tama/identitycheck",
   "description": "IDnow iDCHECK.IO identity verification: onboarding sessions, document capture results, configurations and webhook endpoints.",
   "private": true,
   "type": "module",

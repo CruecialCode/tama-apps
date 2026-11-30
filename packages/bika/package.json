@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bika",
+  "name": "@tama/bika",
   "description": "Bika.ai AI automation database: spaces, nodes, database records, fields, views, members, teams, roles, automations, embed links and outgoing webhooks.",
   "private": true,
   "type": "module",

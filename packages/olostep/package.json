@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/olostep",
+  "name": "@tama/olostep",
   "description": "Web scraping, crawling, search, AI answers, monitors and batches with Olostep.",
   "private": true,
   "type": "module",

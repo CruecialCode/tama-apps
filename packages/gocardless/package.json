@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gocardless",
+  "name": "@tama/gocardless",
   "description": "GoCardless payments (direct debit and bank payments), through GoCardless's official remote MCP server.",
   "private": true,
   "type": "module",

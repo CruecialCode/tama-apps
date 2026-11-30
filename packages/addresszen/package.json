@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/addresszen",
+  "name": "@tama/addresszen",
   "description": "AddressZen address autocomplete, US address verification, phone and email validation, and API key management.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/markupai",
+  "name": "@tama/markupai",
   "description": "Run Markup AI content agents and manage brand terminology, personas, voice profiles and style guides.",
   "private": true,
   "type": "module",

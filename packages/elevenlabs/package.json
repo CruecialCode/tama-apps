@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/elevenlabs",
+  "name": "@tama/elevenlabs",
   "description": "ElevenLabs AI audio: text to speech, speech to text, voices, dubbing, sound effects, music, conversational agents and workspace management.",
   "private": true,
   "type": "module",

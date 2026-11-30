@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/xata",
+  "name": "@tama/xata",
   "description": "Manage Xata Postgres platform resources: organizations, projects, branches, credentials, backups, API keys, metrics and logs.",
   "private": true,
   "type": "module",

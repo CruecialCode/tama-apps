@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailtrap",
+  "name": "@tama/mailtrap",
   "description": "Send, test and manage email with Mailtrap: transactional and bulk sending, sandbox inboxes, templates, contacts, campaigns, domains, suppressions and stats.",
   "private": true,
   "type": "module",

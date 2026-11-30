@@ -53,7 +53,7 @@ const memberstack = defineProvider({
       jsonrpc: "2.0",
       id: 1,
       method: "initialize",
-      params: { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "executor", version: "0" } },
+      params: { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "tama", version: "0" } },
     });
     if (init.message.error) throw new Error(`Memberstack MCP initialize failed: ${init.message.error.message ?? "error"}`);
     await send({ jsonrpc: "2.0", method: "notifications/initialized" }, init.session).catch(() => undefined);

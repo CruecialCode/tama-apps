@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/eventzilla",
+  "name": "@tama/eventzilla",
   "description": "Manage Eventzilla events, ticket types, orders, attendees and check-ins.",
   "private": true,
   "type": "module",

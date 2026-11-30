@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dynamicmockups",
+  "name": "@tama/dynamicmockups",
   "description": "Render product mockups with Dynamic Mockups through its official MCP server: catalogs, collections, renders, MockAnything AI, MotionMockups video and PSD uploads.",
   "private": true,
   "type": "module",

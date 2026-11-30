@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pinecone",
+  "name": "@tama/pinecone",
   "description": "Pinecone vector database: indexes, collections, backups, vectors, bulk imports, embeddings, reranking and Assistant.",
   "private": true,
   "type": "module",

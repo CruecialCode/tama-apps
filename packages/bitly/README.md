@@ -6,6 +6,6 @@ Link management with Bitly: shorten and edit links, branded short domains (BSDs)
 
 **Auth**
 - Generic access token: create one at https://app.bitly.com/settings/api ("Generic access token"). Sent as a bearer token.
-- OAuth 2.0: register an OAuth app from the Bitly developer settings (start at https://app.bitly.com/settings/api) and enter its client ID and secret on the connect page. Add the Executor redirect URI shown there to the app's redirect URIs. Bitly has no scopes.
+- OAuth 2.0: register an OAuth app from the Bitly developer settings (start at https://app.bitly.com/settings/api) and enter its client ID and secret on the connect page. Add the Tama redirect URI shown there to the app's redirect URIs. Bitly has no scopes.
 
 **Gaps:** some endpoints (BSDs, QR codes, campaigns) depend on the Bitly plan.

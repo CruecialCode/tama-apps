@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ticket-tailor",
+  "name": "@tama/ticket-tailor",
   "description": "Events, ticket types, orders, discounts, products, check-ins and memberships in Ticket Tailor, through Ticket Tailor's official MCP server.",
   "private": true,
   "type": "module",

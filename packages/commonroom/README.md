@@ -17,7 +17,7 @@ Auth:
 
 - OAuth (`oauth`): the server publishes OAuth metadata (authorization server
   `https://login.commonroom.io/`, scopes `openid profile email offline_access`)
-  with dynamic client registration, so Executor registers its own client; no
+  with dynamic client registration, so Tama registers its own client; no
   manual OAuth app is needed. The redirect URI is shown on the connect page.
   Each token belongs to one user and follows that user's workspace permissions.
   A Common Room admin can disable MCP access under Settings > MCP Server.

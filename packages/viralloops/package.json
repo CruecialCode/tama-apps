@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/viralloops",
+  "name": "@tama/viralloops",
   "description": "Viral Loops referral marketing: campaign info and stats, participants, referrals, conversions, ranks, flags and rewards.",
   "private": true,
   "type": "module",

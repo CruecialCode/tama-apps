@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/alttextai",
+  "name": "@tama/alttextai",
   "description": "Generate and manage AI alt text for images with AltText.ai: images, search, bulk create, page scrape and account settings.",
   "private": true,
   "type": "module",

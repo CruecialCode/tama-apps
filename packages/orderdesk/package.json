@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/orderdesk",
+  "name": "@tama/orderdesk",
   "description": "Order Desk: orders, order items, shipments, inventory and folders for ecommerce order management.",
   "private": true,
   "type": "module",

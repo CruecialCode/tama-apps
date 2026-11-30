@@ -18,7 +18,7 @@ Alpaca's documents declare only the key-pair headers, so the package patches in 
 Four methods; pick the one that matches the account you mean to use. Paper and live accounts are separate hosts, so a paper connection can never reach live trading.
 
 - **Paper trading API keys** and **Live trading API keys**: a key ID and secret key, sent as `APCA-API-KEY-ID` and `APCA-API-SECRET-KEY`. Generate them in the Alpaca dashboard (https://app.alpaca.markets) under the paper or live account's API Keys panel.
-- **Paper OAuth** and **Live OAuth**: Alpaca's "Connect" OAuth2 flow (https://docs.alpaca.markets/us/docs/using-oauth2-and-trading-api). Authorization is `https://app.alpaca.markets/oauth/authorize` and tokens come from `https://api.alpaca.markets/oauth/token`, with scopes `account:write trading data`. Register an OAuth app with Alpaca to get a client ID and secret, and add the redirect URI Executor's connect page shows. The docs do not state token expiry; no refresh token is issued. Tokens are sent as `Authorization: Bearer`.
+- **Paper OAuth** and **Live OAuth**: Alpaca's "Connect" OAuth2 flow (https://docs.alpaca.markets/us/docs/using-oauth2-and-trading-api). Authorization is `https://app.alpaca.markets/oauth/authorize` and tokens come from `https://api.alpaca.markets/oauth/token`, with scopes `account:write trading data`. Register an OAuth app with Alpaca to get a client ID and secret, and add the redirect URI Tama's connect page shows. The docs do not state token expiry; no refresh token is issued. Tokens are sent as `Authorization: Bearer`.
 
 Every mutation (placing, replacing or cancelling orders, closing positions, editing watchlists and account configuration) asks for approval.
 

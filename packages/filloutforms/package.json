@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/filloutforms",
+  "name": "@tama/filloutforms",
   "description": "Fillout Forms: list forms, read and create submissions, and manage webhooks.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/knowbe4",
+  "name": "@tama/knowbe4",
   "description": "KnowBe4 security awareness training: account, users, groups, phishing campaigns and tests, training campaigns and enrollments.",
   "private": true,
   "type": "module",

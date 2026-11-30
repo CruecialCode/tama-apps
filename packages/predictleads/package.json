@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/predictleads",
+  "name": "@tama/predictleads",
   "description": "Company intelligence from PredictLeads: job openings, technology detections, financing and news events, connections, products and more.",
   "private": true,
   "type": "module",

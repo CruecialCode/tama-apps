@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/veriphone",
+  "name": "@tama/veriphone",
   "description": "Validate phone numbers and look up carrier, line type and region with Veriphone.",
   "private": true,
   "type": "module",

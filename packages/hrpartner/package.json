@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hrpartner",
+  "name": "@tama/hrpartner",
   "description": "HR Partner: employees, leave, recruitment, timesheets, expenses, reminders, performance and employee records.",
   "private": true,
   "type": "module",

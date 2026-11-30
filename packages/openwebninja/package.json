@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/openwebninja",
+  "name": "@tama/openwebninja",
   "description": "Real-time web data from OpenWeb Ninja: search, maps, jobs, e-commerce, real estate, finance, news and scraping.",
   "private": true,
   "type": "module",

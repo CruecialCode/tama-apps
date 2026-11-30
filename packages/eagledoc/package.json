@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/eagledoc",
+  "name": "@tama/eagledoc",
   "description": "Document AI with Eagle Doc: receipt, invoice and any-document OCR, classification, splitting, batch tasks and usage.",
   "private": true,
   "type": "module",

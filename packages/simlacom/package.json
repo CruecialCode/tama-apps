@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/simlacom",
+  "name": "@tama/simlacom",
   "description": "Simla.com CRM: orders, customers, products, payments, delivery, tasks, telephony and the rest of the Simla.com REST API v5.",
   "private": true,
   "type": "module",

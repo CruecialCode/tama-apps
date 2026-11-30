@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apify",
+  "name": "@tama/apify",
   "description": "Run Apify Actors and manage tasks, runs, datasets, key-value stores, request queues, schedules and webhooks.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mixmax",
+  "name": "@tama/mixmax",
   "description": "Mixmax sales engagement: sequences, contacts, messages, templates, tasks, meetings, teams and reports.",
   "private": true,
   "type": "module",

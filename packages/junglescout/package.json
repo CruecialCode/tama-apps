@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/junglescout",
+  "name": "@tama/junglescout",
   "description": "Amazon seller research with Jungle Scout: keyword search volume, product database, sales estimates and share of voice.",
   "private": true,
   "type": "module",

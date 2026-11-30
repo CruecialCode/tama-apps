@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/roboflow",
+  "name": "@tama/roboflow",
   "description": "Projects, images, annotation, training, Workflows and deployments in Roboflow, through Roboflow's official MCP server.",
   "private": true,
   "type": "module",

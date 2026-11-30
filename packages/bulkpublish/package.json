@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bulkpublish",
+  "name": "@tama/bulkpublish",
   "description": "Publish and schedule social media posts to 15 platforms with BulkPublish: channels, posts, media, labels, inbox and analytics.",
   "private": true,
   "type": "module",

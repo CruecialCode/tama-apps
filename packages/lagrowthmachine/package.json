@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lagrowthmachine",
+  "name": "@tama/lagrowthmachine",
   "description": "Multichannel sales outreach with La Growth Machine: campaigns, audiences, leads, enrichment, LinkedIn and email inbox, conversations and webhooks.",
   "private": true,
   "type": "module",

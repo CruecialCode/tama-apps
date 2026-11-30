@@ -27,7 +27,7 @@ const github = defineProvider({
   name: "GitHub",
   hosts: ["api.github.com", "api.githubcopilot.com"],
   auth: {
-    // First, so the connect page starts with it. GitHub registers no clients, but Executor Cloud has
+    // First, so the connect page starts with it. GitHub registers no clients, but Tama Cloud has
     // its own GitHub App for exactly these endpoints with no scopes (a GitHub App's permissions are
     // set on the app), so signing in there needs no OAuth app of the user's own. Elsewhere the
     // connect page asks for a client: register a GitHub App, since an OAuth app's token without

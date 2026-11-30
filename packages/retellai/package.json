@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/retellai",
+  "name": "@tama/retellai",
   "description": "Build and manage Retell AI voice agents: agents, calls, phone numbers, LLMs, conversation flows, knowledge bases, tests and analytics.",
   "private": true,
   "type": "module",

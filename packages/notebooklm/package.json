@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/notebooklm",
+  "name": "@tama/notebooklm",
   "description": "Create, share and delete NotebookLM Enterprise notebooks, add and remove sources, and generate audio overviews.",
   "private": true,
   "type": "module",

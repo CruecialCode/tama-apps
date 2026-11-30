@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bigdatacloud",
+  "name": "@tama/bigdatacloud",
   "description": "IP geolocation, reverse geocoding, timezone, ASN and BGP network data, phone and email validation, and IP hazard checks with BigDataCloud.",
   "private": true,
   "type": "module",

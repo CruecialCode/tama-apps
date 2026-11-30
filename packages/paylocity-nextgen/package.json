@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/paylocity-nextgen",
+  "name": "@tama/paylocity-nextgen",
   "description": "Paylocity NextGen API: employees, pay statements, bank accounts, earnings, cost centers, shifts, punch details and pay entry imports.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hitl",
+  "name": "@tama/hitl",
   "description": "Human-in-the-loop approvals for AI agents: create review loops, send requests to human reviewers, read their responses and manage loop members.",
   "private": true,
   "type": "module",

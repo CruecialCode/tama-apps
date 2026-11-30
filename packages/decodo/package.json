@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/decodo",
+  "name": "@tama/decodo",
   "description": "Decodo (formerly Smartproxy) residential proxy management: sub-users, whitelisted IPs, endpoints, subscriptions and traffic statistics.",
   "private": true,
   "type": "module",

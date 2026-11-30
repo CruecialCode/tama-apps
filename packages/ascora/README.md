@@ -8,7 +8,7 @@ Hand-written tools over the Ascora REST API at `https://api.ascora.com.au`. Asco
 
 ## Auth
 
-API key. In Ascora, open Administration, then API Settings, enable the API and choose Generate New API Key. Executor sends it in the `Auth` request header. Generating a new key disconnects every application using the old one. No OAuth.
+API key. In Ascora, open Administration, then API Settings, enable the API and choose Generate New API Key. Tama sends it in the `Auth` request header. Generating a new key disconnects every application using the old one. No OAuth.
 
 ## Known gaps
 

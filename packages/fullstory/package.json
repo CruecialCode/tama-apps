@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fullstory",
+  "name": "@tama/fullstory",
   "description": "Search sessions, users, metrics, funnels and the Fullstory library, through Fullstory's official (beta) MCP server.",
   "private": true,
   "type": "module",

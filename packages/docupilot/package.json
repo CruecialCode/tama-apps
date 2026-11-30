@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docupilot",
+  "name": "@tama/docupilot",
   "description": "Docupilot document automation: templates, folders, content blocks, document generation, merges, deliveries and workspace administration.",
   "private": true,
   "type": "module",

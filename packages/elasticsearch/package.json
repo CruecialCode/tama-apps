@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/elasticsearch",
+  "name": "@tama/elasticsearch",
   "description": "Search, index and manage data on an Elasticsearch cluster: documents, indices, search, aggregations, cluster, ingest, security and more.",
   "private": true,
   "type": "module",

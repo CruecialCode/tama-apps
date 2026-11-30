@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/otter",
+  "name": "@tama/otter",
   "description": "Otter.ai meeting transcripts, summaries and action items, through Otter's official remote MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/leapsome",
+  "name": "@tama/leapsome",
   "description": "People enablement with Leapsome: goals, reviews, employees, absences, feedback, payroll and time tracking, plus SCIM user and group provisioning.",
   "private": true,
   "type": "module",

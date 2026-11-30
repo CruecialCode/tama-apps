@@ -7,7 +7,7 @@ Planning Center (Planning Center Online) church management: People, Services, Gi
 **Auth**
 
 - Personal access token: create one at https://api.planningcenteronline.com/personal_access_tokens. Enter the Application ID (Client ID) and the Secret; they are sent as HTTP Basic credentials.
-- OAuth 2: register an application at https://api.planningcenteronline.com/oauth/applications and enter its Client ID and Secret on the connect page. Add the redirect URI Executor shows you to the application. Endpoints come from the published OIDC metadata. The requested scopes are `people services giving calendar check_ins groups publishing registrations`; the user's own permissions in each product still apply.
+- OAuth 2: register an application at https://api.planningcenteronline.com/oauth/applications and enter its Client ID and Secret on the connect page. Add the redirect URI Tama shows you to the application. Endpoints come from the published OIDC metadata. The requested scopes are `people services giving calendar check_ins groups publishing registrations`; the user's own permissions in each product still apply.
 
 **Known gaps**
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/launchdarkly",
+  "name": "@tama/launchdarkly",
   "description": "Feature flags, projects, environments, segments, experiments, members and the rest of the LaunchDarkly REST API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/htmlcsstoimage",
+  "name": "@tama/htmlcsstoimage",
   "description": "Render HTML, CSS and public URLs to images and PDFs, and manage templates, proxies, storage and OG images, through HTML/CSS to Image's official MCP server.",
   "private": true,
   "type": "module",

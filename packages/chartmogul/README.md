@@ -28,7 +28,7 @@ Auth:
   advertises dynamic client registration (`/oauth/register`), PKCE S256, public
   clients (`token_endpoint_auth_methods_supported: ["none"]`) and scope `mcp`.
   The public-client flow was not exercised end to end (no account connected). If
-  registration is refused, use Executor's redirect URI shown on the connect page.
+  registration is refused, use Tama's redirect URI shown on the connect page.
   OAuth tokens work only against the MCP server, not the REST API.
 
 Approvals: MCP tools not marked read-only, and REST create/update/delete, ask

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/futureagi",
+  "name": "@tama/futureagi",
   "description": "Future AGI: evaluation groups, annotation labels, queues and scores, and simulation scenarios, agent definitions and run tests (create and execute operations).",
   "private": true,
   "type": "module",

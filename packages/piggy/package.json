@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/piggy",
+  "name": "@tama/piggy",
   "description": "Piggy (now Leat) loyalty platform: contacts, credits, rewards, vouchers, giftcards, prepaid, orders, promotions and webhooks.",
   "private": true,
   "type": "module",

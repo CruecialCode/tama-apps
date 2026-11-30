@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/commcare",
+  "name": "@tama/commcare",
   "description": "Read CommCare HQ project data: cases, form submissions, mobile workers, groups, locations and lookup tables.",
   "private": true,
   "type": "module",

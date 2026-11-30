@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wufoo",
+  "name": "@tama/wufoo",
   "description": "Wufoo online forms: forms and fields, entries, reports, widgets, users and webhooks.",
   "private": true,
   "type": "module",

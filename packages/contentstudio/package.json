@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/contentstudio",
+  "name": "@tama/contentstudio",
   "description": "Schedule and manage social media posts, accounts, workspaces, media, analytics and inbox in ContentStudio.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jamie",
+  "name": "@tama/jamie",
   "description": "Jamie meeting summaries, transcripts and tasks, through Jamie's official remote MCP server.",
   "private": true,
   "type": "module",

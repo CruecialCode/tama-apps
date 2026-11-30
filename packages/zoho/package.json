@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zoho",
+  "name": "@tama/zoho",
   "description": "Zoho CRM: leads, contacts, accounts, deals, custom modules, COQL queries, bulk jobs, settings, users and the rest of the Zoho CRM REST API v8.",
   "private": true,
   "type": "module",

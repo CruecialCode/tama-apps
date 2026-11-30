@@ -83,7 +83,7 @@ const nexthink = defineProvider({
   auth: {
     // API credentials from Administration > Account Management > API credentials (OAuth client credentials).
     // The instance and region are part of both the token and API hosts, so `hosts` below uses one wildcard
-    // label per region; the clientSecret reaches app code as a handle that Executor only substitutes on these.
+    // label per region; the clientSecret reaches app code as a handle that Tama only substitutes on these.
     clientCredentials: secrets({
       label: "API client credentials",
       fields: object({

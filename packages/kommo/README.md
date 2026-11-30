@@ -10,7 +10,7 @@ Hand-written tools (118) over the Kommo REST API v4, documented at https://devel
 
 - **Long-lived token** (private integration). In Kommo open Settings > Integrations, create a private integration, and on its Keys and scopes tab generate a long-lived token. Connect with the account subdomain (the `<subdomain>` of `<subdomain>.kommo.com`) and the token.
 
-OAuth 2.0 is not offered. Kommo's token endpoint is per account (`https://<subdomain>.kommo.com/oauth2/access_token`), but Executor declares OAuth token URLs statically, so a single connect page cannot serve every subdomain. The long-lived token carries the permissions of the user who created it.
+OAuth 2.0 is not offered. Kommo's token endpoint is per account (`https://<subdomain>.kommo.com/oauth2/access_token`), but Tama declares OAuth token URLs statically, so a single connect page cannot serve every subdomain. The long-lived token carries the permissions of the user who created it.
 
 ## Known gaps
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/auvik",
+  "name": "@tama/auvik",
   "description": "Auvik network management: devices, networks, interfaces, configurations, alerts, tenants, statistics and SaaS management.",
   "private": true,
   "type": "module",

@@ -11,15 +11,15 @@ OpenAPI, from the official Basecamp SDK repository (`basecamp/basecamp-sdk`, mai
 OAuth 2 only. Basecamp has no personal API keys, and its Basic auth is not available for Basecamp 3.
 
 1. Register an app at https://launchpad.37signals.com/integrations.
-2. Set its redirect URI to the one the Executor connect page shows.
+2. Set its redirect URI to the one the Tama connect page shows.
 3. Enter the app's client ID and secret on the connect page, then sign in.
 
 Basecamp has no OAuth scopes: a token has the signed-in user's access. The health check reads `https://launchpad.37signals.com/authorization.json`, which also lists the accounts the user belongs to and their IDs.
 
 ## Verification notes
 
-- Token renewal: access tokens last two weeks and Basecamp refreshes with POST `/authorization/token` using `grant_type=refresh_token`, `refresh_token`, `client_id` and `client_secret`. Executor's SDK (`packages/sdk/src/implementation/oauth-protocol.ts`) renews through oauth4webapi's refresh-token grant, which sends `grant_type=refresh_token` plus the refresh token, and with `client_secret_post` adds the client ID and secret to the body. The default token request encoding is a form (`tokenRequestFormat` is not set). Basecamp's docs do not say whether the token POST takes a form or query string, so form is an assumption. Confirmed from source only; no live connect or refresh was run. The legacy `type=web_server` / `type=refresh` parameters are not sent.
-- Uploads: three operations have non-JSON request bodies: `PUT /{accountId}/account/logo.json` (multipart/form-data, `logo` file field), `POST /{accountId}/attachments.json` and `POST /{accountId}/chats/{campfireId}/uploads.json` (application/octet-stream). Executor's OpenAPI tools take binary bodies and multipart binary fields as base64 strings and leave wire serialization to the framework (per its app-authoring docs). They compile as tools, but no upload was sent, so treat them as untested; large files are also limited by tool argument size.
+- Token renewal: access tokens last two weeks and Basecamp refreshes with POST `/authorization/token` using `grant_type=refresh_token`, `refresh_token`, `client_id` and `client_secret`. Tama's SDK (`packages/sdk/src/implementation/oauth-protocol.ts`) renews through oauth4webapi's refresh-token grant, which sends `grant_type=refresh_token` plus the refresh token, and with `client_secret_post` adds the client ID and secret to the body. The default token request encoding is a form (`tokenRequestFormat` is not set). Basecamp's docs do not say whether the token POST takes a form or query string, so form is an assumption. Confirmed from source only; no live connect or refresh was run. The legacy `type=web_server` / `type=refresh` parameters are not sent.
+- Uploads: three operations have non-JSON request bodies: `PUT /{accountId}/account/logo.json` (multipart/form-data, `logo` file field), `POST /{accountId}/attachments.json` and `POST /{accountId}/chats/{campfireId}/uploads.json` (application/octet-stream). Tama's OpenAPI tools take binary bodies and multipart binary fields as base64 strings and leave wire serialization to the framework (per its app-authoring docs). They compile as tools, but no upload was sent, so treat them as untested; large files are also limited by tool argument size.
 
 ## Known gaps
 

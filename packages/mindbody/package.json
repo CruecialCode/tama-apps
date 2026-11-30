@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mindbody",
+  "name": "@tama/mindbody",
   "description": "Mindbody Public API v6: classes, appointments, clients, sales, staff, enrollments and site data for fitness, wellness and beauty businesses.",
   "private": true,
   "type": "module",

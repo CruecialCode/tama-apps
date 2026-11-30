@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/creem",
+  "name": "@tama/creem",
   "description": "Creem merchant-of-record payments: products, checkouts, customers, subscriptions, licenses, discounts, transactions, refunds, credits, meters and affiliates.",
   "private": true,
   "type": "module",

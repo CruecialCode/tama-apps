@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pdfgen",
+  "name": "@tama/pdfgen",
   "description": "Generate PDFs from templates, HTML, Markdown or an AI prompt with PDFgen, and manage templates, account usage and API logs.",
   "private": true,
   "type": "module",

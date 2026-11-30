@@ -6,6 +6,6 @@ Covers the Nooks Sequencing API: sequences and steps, sequence enrollments (stat
 
 **Auth**
 - API key: create one on the API Keys page under Developer Settings in your Nooks workspace (prefix `nooks-api-`; full read/write within the workspace). Sent as a bearer token.
-- OAuth 2.0 (authorization code + PKCE) via `https://oauth.nooks.in`, discovered from its RFC 8414 metadata. Register your own OAuth app with Nooks and enter its client id and secret on the connect page; register Executor's redirect URI as the app's redirect URI. Access tokens last one hour and refresh tokens rotate.
+- OAuth 2.0 (authorization code + PKCE) via `https://oauth.nooks.in`, discovered from its RFC 8414 metadata. Register your own OAuth app with Nooks and enter its client id and secret on the connect page; register Tama's redirect URI as the app's redirect URI. Access tokens last one hour and refresh tokens rotate.
 
 **Known gaps:** The SCIM provisioning endpoints are not part of the published OpenAPI document. Nooks also offers a remote MCP server, not used here because the OpenAPI covers the API directly.

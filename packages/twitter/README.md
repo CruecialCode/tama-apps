@@ -6,7 +6,7 @@ Interface: OpenAPI, X's official document at https://api.x.com/2/openapi.json. A
 
 ## Auth
 
-- **OAuth 2.0 (user context)**: create a project and app in the X Developer Console (https://console.x.com), enable OAuth 2.0 with a confidential client, and add the Executor callback shown on the connect page as the redirect URI. Paste the client ID and secret. Authorization is `https://x.com/i/oauth2/authorize`, tokens at `https://api.x.com/2/oauth2/token` (client secret via HTTP Basic). Scopes cover read and write for posts, users, follows, likes, lists, blocks, mutes, bookmarks, DMs, media, Spaces and Broadcasts, plus `offline.access` for refresh tokens.
+- **OAuth 2.0 (user context)**: create a project and app in the X Developer Console (https://console.x.com), enable OAuth 2.0 with a confidential client, and add the Tama callback shown on the connect page as the redirect URI. Paste the client ID and secret. Authorization is `https://x.com/i/oauth2/authorize`, tokens at `https://api.x.com/2/oauth2/token` (client secret via HTTP Basic). Scopes cover read and write for posts, users, follows, likes, lists, blocks, mutes, bookmarks, DMs, media, Spaces and Broadcasts, plus `offline.access` for refresh tokens.
 - **App-only bearer token**: copy the Bearer Token from the app's Keys and tokens page. Works for public read endpoints only; user-context operations will be rejected.
 
 ## Known gaps

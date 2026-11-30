@@ -14,10 +14,10 @@ at a stable official URL, so the MCP servers are the interface.
 Auth, one account type per region (`Amplitude`, `Amplitude (EU)`):
 
 - OAuth (`oauth`): each server publishes OAuth metadata and a dynamic client
-  registration endpoint (`/register`), so Executor registers its own client; no
+  registration endpoint (`/register`), so Tama registers its own client; no
   manual OAuth app is needed. Scopes come from the servers' metadata (`all:read`,
   `all:write`, `offline_access`). Sign in with an Amplitude user that has access to the
-  target project, in one Amplitude org only. Executor's redirect URI is shown on
+  target project, in one Amplitude org only. Tama's redirect URI is shown on
   the connect page (framework behaviour).
 
 Approvals: every tool the server does not mark read-only asks for approval.

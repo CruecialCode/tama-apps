@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jobber",
+  "name": "@tama/jobber",
   "description": "Clients, requests, quotes, jobs, visits, invoices and payments from Jobber's GraphQL API.",
   "private": true,
   "type": "module",

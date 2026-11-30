@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/raisely",
+  "name": "@tama/raisely",
   "description": "Manage Raisely fundraising: campaigns, profiles, donations, users, subscriptions, events and exports.",
   "private": true,
   "type": "module",

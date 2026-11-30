@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/workramp",
+  "name": "@tama/workramp",
   "description": "WorkRamp (now Confirm) learning platform: users, groups, guides, training series, SCORM, events, webhooks and Academy contacts, registrations and certifications, through the official REST API.",
   "private": true,
   "type": "module",

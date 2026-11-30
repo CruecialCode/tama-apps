@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chatwork",
+  "name": "@tama/chatwork",
   "description": "Chats, messages, tasks, files, members, invite links and contacts in Chatwork.",
   "private": true,
   "type": "module",

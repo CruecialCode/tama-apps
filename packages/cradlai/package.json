@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cradlai",
+  "name": "@tama/cradlai",
   "description": "Cradl AI document agents: agents and runs, documents, models, validations, hooks, actions, predictions and users.",
   "private": true,
   "type": "module",

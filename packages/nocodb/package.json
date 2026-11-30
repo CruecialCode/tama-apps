@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/nocodb",
+  "name": "@tama/nocodb",
   "description": "Work with NocoDB bases, tables, fields, views and records through its REST API.",
   "private": true,
   "type": "module",

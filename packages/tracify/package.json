@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tracify",
+  "name": "@tama/tracify",
   "description": "Query Tracify marketing attribution analytics: KPIs by channel, customer journeys, conversion paths, discount codes and event exports.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apipieai",
+  "name": "@tama/apipieai",
   "description": "APIpie AI unified model API: chat completions, embeddings, image generation, speech, web search and scrape, model catalog, usage history, vector collections and RAG tuning.",
   "private": true,
   "type": "module",

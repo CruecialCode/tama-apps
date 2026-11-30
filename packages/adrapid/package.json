@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/adrapid",
+  "name": "@tama/adrapid",
   "description": "Create banners as images, videos, PDFs and HTML5 from Adrapid templates: create and fetch banners and read account info.",
   "private": true,
   "type": "module",

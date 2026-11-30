@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ritekit",
+  "name": "@tama/ritekit",
   "description": "RiteKit social media tools: hashtag stats and suggestions, trending, emoji, link shortening, CTAs and image generation.",
   "private": true,
   "type": "module",

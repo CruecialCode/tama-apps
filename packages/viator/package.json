@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/viator",
+  "name": "@tama/viator",
   "description": "Search Viator tours, activities and experiences and read their details, through Viator's official public MCP server.",
   "private": true,
   "type": "module",

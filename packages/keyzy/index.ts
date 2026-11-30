@@ -40,7 +40,7 @@ const keyzy = defineProvider({
 type Account = { fields: { appId: string; apiKey: string } };
 
 // Keyzy rejects requests without a User-Agent.
-const headers = () => ({ "User-Agent": "Executor/1.0", Accept: "application/json" });
+const headers = () => ({ "User-Agent": "Tama/1.0", Accept: "application/json" });
 
 const credentials = (account: Account) =>
   new URLSearchParams({ app_id: account.fields.appId, api_key: account.fields.apiKey }).toString();

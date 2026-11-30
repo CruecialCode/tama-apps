@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sophos-central",
+  "name": "@tama/sophos-central",
   "description": "Sophos Central: endpoints, isolation, scans, tamper protection, groups, allow/block lists, policies, alerts, cases, SIEM feeds, XDR queries, directory, admins, firewalls, licenses and partner or organization tenants.",
   "private": true,
   "type": "module",

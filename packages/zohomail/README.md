@@ -10,7 +10,7 @@ Hand-written tools over the Zoho Mail REST API (<https://www.zoho.com/mail/help/
 
 OAuth 2.0 only; there is one method per Zoho data center (US, EU, India, Australia, Japan, Canada, Saudi Arabia, UAE, China). Pick the one matching the domain of your Zoho Mail web app (`mail.zoho.eu` is EU). A pasted access token lasts one hour, so no API-key method is offered.
 
-Create the client in the Zoho API Console for your data center (<https://api-console.zoho.com>, or the `.eu`, `.in`, ... equivalent): a Server-based Application, with Executor's redirect URI shown on the connect page as the authorized redirect URI. Paste its client ID and secret into the connect page. Scopes (comma separated) are `ZohoMail.accounts.READ`, `ZohoMail.messages.ALL`, `ZohoMail.folders.ALL`, `ZohoMail.tags.ALL`, `ZohoMail.notes.ALL` and `ZohoMail.tasks.ALL`, with `access_type=offline` and `prompt=consent` so Zoho returns a refresh token. Tokens go in the `Authorization: Zoho-oauthtoken <token>` header.
+Create the client in the Zoho API Console for your data center (<https://api-console.zoho.com>, or the `.eu`, `.in`, ... equivalent): a Server-based Application, with Tama's redirect URI shown on the connect page as the authorized redirect URI. Paste its client ID and secret into the connect page. Scopes (comma separated) are `ZohoMail.accounts.READ`, `ZohoMail.messages.ALL`, `ZohoMail.folders.ALL`, `ZohoMail.tags.ALL`, `ZohoMail.notes.ALL` and `ZohoMail.tasks.ALL`, with `access_type=offline` and `prompt=consent` so Zoho returns a refresh token. Tokens go in the `Authorization: Zoho-oauthtoken <token>` header.
 
 ## Known gaps
 

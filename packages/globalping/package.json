@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/globalping",
+  "name": "@tama/globalping",
   "description": "Run network measurements from probes worldwide with Globalping's official MCP server: ping, traceroute, MTR, DNS and HTTP tests, locations and rate limits.",
   "private": true,
   "type": "module",

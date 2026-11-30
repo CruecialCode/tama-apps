@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/0codekit",
+  "name": "@tama/0codekit",
   "description": "Utility APIs from 0CodeKit: AI, document and image processing, PDF, conversion, validation, generation, storage and scheduling.",
   "private": true,
   "type": "module",

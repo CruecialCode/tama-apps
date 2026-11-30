@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/openrouter",
+  "name": "@tama/openrouter",
   "description": "OpenRouter: unified access to hundreds of LLMs with chat, responses, messages, embeddings, images, rerank, models, credits, API keys and guardrails.",
   "private": true,
   "type": "module",

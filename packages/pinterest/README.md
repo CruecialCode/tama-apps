@@ -7,7 +7,7 @@ Pins, boards, user accounts, ad accounts and campaigns, catalogs, analytics, aud
 **Auth**
 
 - Access token (`token`): a bearer token. Use a trial/developer token from the app's page at https://developers.pinterest.com/apps/, or an Ads Manager conversion token for the conversion events endpoints.
-- OAuth 2.0 (`oauth`): create an app at https://developers.pinterest.com/apps/ and enter its App ID and secret on the connect page. Add the redirect URI shown by Executor to the app's redirect URIs. Token requests use HTTP Basic client auth and scopes are comma separated. Requested scopes cover user accounts (read and write), boards, pins, ads and catalogs.
+- OAuth 2.0 (`oauth`): create an app at https://developers.pinterest.com/apps/ and enter its App ID and secret on the connect page. Add the redirect URI shown by Tama to the app's redirect URIs. Token requests use HTTP Basic client auth and scopes are comma separated. Requested scopes cover user accounts (read and write), boards, pins, ads and catalogs.
 
 **Known gaps**
 

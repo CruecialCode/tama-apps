@@ -16,7 +16,7 @@ URL, so the MCP servers are the interface.
 Auth, one account type per region (`Mixpanel`, `Mixpanel (EU)`, `Mixpanel (India)`):
 
 - OAuth (`oauth`): each server publishes OAuth metadata and supports dynamic client
-  registration, so Executor registers its own client; no manual OAuth app is needed.
+  registration, so Tama registers its own client; no manual OAuth app is needed.
   Mixpanel documents no redirect URI requirements. The package requests the documented
   mandatory scopes (`projects analysis events insights segmentation retention data:read
   funnels flows data_definitions`) plus the optional `dashboard_reports bookmarks

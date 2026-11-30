@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/emailvalidation",
+  "name": "@tama/emailvalidation",
   "description": "Validate email addresses for deliverability, run bulk list verification jobs and check quota with emailvalidation.io.",
   "private": true,
   "type": "module",

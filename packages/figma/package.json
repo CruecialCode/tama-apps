@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/figma",
+  "name": "@tama/figma",
   "description": "Files, nodes, images, comments, components, styles, projects, dev resources, webhooks and variables from the Figma REST API.",
   "private": true,
   "type": "module",

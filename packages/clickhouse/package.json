@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clickhouse",
+  "name": "@tama/clickhouse",
   "description": "Manage ClickHouse Cloud: organizations, services, API keys, members, backups, ClickPipes, private endpoints and usage.",
   "private": true,
   "type": "module",

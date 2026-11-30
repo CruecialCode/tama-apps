@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sequenzy",
+  "name": "@tama/sequenzy",
   "description": "Manage Sequenzy email marketing: subscribers, tags, events, sequences, campaigns, templates, transactional email and workspace settings.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/nutshell",
+  "name": "@tama/nutshell",
   "description": "Nutshell CRM: leads, contacts, accounts, activities, notes, tasks, products, quotes, invoices, audiences and reports.",
   "private": true,
   "type": "module",

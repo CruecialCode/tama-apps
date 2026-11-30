@@ -41,7 +41,7 @@ const tokenOf = (account: Account) => (account.method === "apiKey" ? account.fie
 const headersOf = (account: Account) => ({
   Authorization: `Bearer ${tokenOf(account)}`,
   Accept: "application/json",
-  "User-Agent": "Executor-Dentally/1",
+  "User-Agent": "Tama-Dentally/1",
 });
 
 const dentally = defineProvider({
@@ -56,7 +56,7 @@ const dentally = defineProvider({
         token: string({ minLength: 1 }),
       }),
     }),
-    // Dentally's authorize and token URLs are per region; Executor declares them statically, so OAuth covers the
+    // Dentally's authorize and token URLs are per region; Tama declares them statically, so OAuth covers the
     // main (UK/Ireland/Australia production) host api.dentally.co. Other regions use the API token.
     oauth: oauth2({
       authorizationUrl: "https://api.dentally.co/oauth/authorize",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clerk",
+  "name": "@tama/clerk",
   "description": "Manage Clerk users, organizations, sessions, invitations, domains, JWT templates and instance settings through the Backend API.",
   "private": true,
   "type": "module",

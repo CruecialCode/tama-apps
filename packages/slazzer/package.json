@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/slazzer",
+  "name": "@tama/slazzer",
   "description": "Remove backgrounds and process images with Slazzer: background removal, automobile, upscale, color enhance, colorize, relighting, shadows, sky replacement and catalogue images.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clio-manage",
+  "name": "@tama/clio-manage",
   "description": "Clio Manage legal practice management: contacts, matters, activities and time entries, calendar, tasks, bills, trust accounting, documents and communications.",
   "private": true,
   "type": "module",

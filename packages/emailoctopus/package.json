@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/emailoctopus",
+  "name": "@tama/emailoctopus",
   "description": "Email marketing with EmailOctopus: lists, contacts, tags, fields, campaigns, reports and automations.",
   "private": true,
   "type": "module",

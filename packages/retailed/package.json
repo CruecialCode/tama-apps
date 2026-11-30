@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/retailed",
+  "name": "@tama/retailed",
   "description": "Retail and resale marketplace data from Retailed: StockX, GOAT, Chrono24 and 50+ retail sites, plus its product database.",
   "private": true,
   "type": "module",

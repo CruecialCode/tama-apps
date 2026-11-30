@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/helpspot",
+  "name": "@tama/helpspot",
   "description": "Help desk requests, notes, time tracking, filters, canned responses, staff and address book in HelpSpot's private web service API.",
   "private": true,
   "type": "module",

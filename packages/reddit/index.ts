@@ -18,9 +18,10 @@ import { always } from "apps/operations/approval";
 import { icons } from "./icon.js";
 
 const base = "https://oauth.reddit.com";
-// Reddit asks for "<platform>:<app id>:<version> (by /u/<username>)". The app has no fixed owner username, so the
-// owner part names Executor; the connected user is identified by the OAuth token instead.
-const userAgent = "executor:sh.executor.reddit:1.0 (by /u/executor-app)";
+// Reddit asks for "<platform>:<app id>:<version> (by /u/<username>)". The app has no fixed owner username and no
+// Tama-owned Reddit account is on record, so the owner part is left out; the connected user is identified by the
+// OAuth token instead. TODO(release): add "(by /u/<username>)" once Tama has a Reddit account on record.
+const userAgent = "tama:tama.reddit:1.0";
 
 const reddit = defineProvider({
   name: "Reddit",

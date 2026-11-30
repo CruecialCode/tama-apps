@@ -25,7 +25,7 @@ const addressfinder = defineProvider({
       }),
     }),
     // OAuth 2.0 client credentials (Business and Enterprise plans): the connect page asks for the
-    // client id and secret created in the Portal; Executor exchanges them for bearer tokens.
+    // client id and secret created in the Portal; Tama exchanges them for bearer tokens.
     oauth: oauth2({
       grant: "client_credentials",
       tokenUrl: "https://api.addressfinder.io/oauth/token",

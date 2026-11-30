@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/unipile",
+  "name": "@tama/unipile",
   "description": "Unipile unified API for messaging, email, calendar and social accounts: LinkedIn, WhatsApp, Telegram, Instagram, Gmail, Outlook and IMAP.",
   "private": true,
   "type": "module",

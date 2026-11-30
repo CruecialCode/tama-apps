@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/allimagesai",
+  "name": "@tama/allimagesai",
   "description": "All-Images.ai: search, buy and download images, run AI image generations, manage webhooks and check credits.",
   "private": true,
   "type": "module",

@@ -8,4 +8,4 @@ Auth: one method, API client credentials (OAuth 2.0 client credentials grant, sc
 
 Known gaps: the Spark handoff and Hypervisor APIs, and the campaign status and answers endpoints, are not included (not documented publicly or tied to specific licenses). Which tools work depends on the permissions of the credentials and the instance's license.
 
-The connection check mints a token only: Nexthink has no current-user endpoint, so it confirms the instance, region and credentials but not which API permissions were granted. The client secret is held as a handle and only sent to Nexthink's regional `nexthink.cloud` hosts; the Basic header sent to the token endpoint has the handle substituted by Executor.
+The connection check mints a token only: Nexthink has no current-user endpoint, so it confirms the instance, region and credentials but not which API permissions were granted. The client secret is held as a handle and only sent to Nexthink's regional `nexthink.cloud` hosts; the Basic header sent to the token endpoint has the handle substituted by Tama.

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/whop",
+  "name": "@tama/whop",
   "description": "Products, plans, memberships, payments, payouts, courses, chat and the rest of the Whop API.",
   "private": true,
   "type": "module",

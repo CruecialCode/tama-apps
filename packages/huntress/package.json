@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/huntress",
+  "name": "@tama/huntress",
   "description": "Huntress managed security: accounts, organizations, agents, incident reports, remediations, signals, escalations, identities, external ports, reports and invoices.",
   "private": true,
   "type": "module",

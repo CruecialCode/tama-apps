@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/breeze",
+  "name": "@tama/breeze",
   "description": "Projects, cards, lists, todos, comments, time entries and reports in Breeze, through Breeze's official MCP server.",
   "private": true,
   "type": "module",

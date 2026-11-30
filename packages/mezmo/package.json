@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mezmo",
+  "name": "@tama/mezmo",
   "description": "Mezmo telemetry pipelines, log views, alerts, archiving, exports and account administration.",
   "private": true,
   "type": "module",

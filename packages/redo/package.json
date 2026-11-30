@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/redo",
+  "name": "@tama/redo",
   "description": "Manage Redo e-commerce stores: checkout experiences, coverage, customers, inventory, bundles, returns and events.",
   "private": true,
   "type": "module",

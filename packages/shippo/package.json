@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/shippo",
+  "name": "@tama/shippo",
   "description": "Shippo multi-carrier shipping: addresses, shipments, rates, labels, tracking, batches, pickups, manifests and webhooks.",
   "private": true,
   "type": "module",

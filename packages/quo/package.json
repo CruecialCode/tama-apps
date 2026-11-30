@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/quo",
+  "name": "@tama/quo",
   "description": "Quo (formerly OpenPhone) business phone: calls, messages, contacts, conversations, tasks, users, phone numbers and webhooks.",
   "private": true,
   "type": "module",

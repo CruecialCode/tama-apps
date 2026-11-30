@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/customgpt",
+  "name": "@tama/customgpt",
   "description": "Build and manage CustomGPT.ai agents: knowledge sources, pages, conversations, messages, settings, plugins and usage limits.",
   "private": true,
   "type": "module",

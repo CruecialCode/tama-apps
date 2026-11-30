@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apple-business-manager",
+  "name": "@tama/apple-business-manager",
   "description": "List organization devices, MDM servers and device assignment activities in Apple Business Manager.",
   "private": true,
   "type": "module",

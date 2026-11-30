@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/codemagic",
+  "name": "@tama/codemagic",
   "description": "Codemagic CI/CD for mobile apps: apps, builds, workflows, variable groups, tester groups, teams, previews, analytics and over-the-air updates.",
   "private": true,
   "type": "module",

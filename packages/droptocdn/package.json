@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/droptocdn",
+  "name": "@tama/droptocdn",
   "description": "Upload files and publish HTML pages to public CDN URLs, then list, inspect and delete hosted files.",
   "private": true,
   "type": "module",

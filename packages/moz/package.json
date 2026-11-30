@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/moz",
+  "name": "@tama/moz",
   "description": "Moz SEO data and Moz Local through Moz's official MCP servers: site metrics, links, keywords, rankings, locations and listings.",
   "private": true,
   "type": "module",

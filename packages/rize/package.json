@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rize",
+  "name": "@tama/rize",
   "description": "Time entries, projects, clients, tasks and team analytics from Rize's GraphQL API.",
   "private": true,
   "type": "module",

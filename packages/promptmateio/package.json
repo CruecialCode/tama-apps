@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/promptmateio",
+  "name": "@tama/promptmateio",
   "description": "Run Promptmate.io AI apps and templates as jobs, fetch results, and manage webhooks.",
   "private": true,
   "type": "module",

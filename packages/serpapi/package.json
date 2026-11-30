@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/serpapi",
+  "name": "@tama/serpapi",
   "description": "Real-time search engine results from SerpApi: Google (web, images, news, maps, shopping, jobs, scholar, flights, hotels, trends), Bing, DuckDuckGo, YouTube, Amazon, Walmart, eBay and more, plus account usage, locations and the search archive.",
   "private": true,
   "type": "module",

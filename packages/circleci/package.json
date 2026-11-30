@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/circleci",
+  "name": "@tama/circleci",
   "description": "Run and inspect CircleCI pipelines, workflows, jobs, projects, contexts, schedules, webhooks and insights.",
   "private": true,
   "type": "module",

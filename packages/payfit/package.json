@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/payfit",
+  "name": "@tama/payfit",
   "description": "PayFit payroll and HR: companies, collaborators, contracts, payslips, absences, accounting and payment files.",
   "private": true,
   "type": "module",

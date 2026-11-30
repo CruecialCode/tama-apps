@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chatfai",
+  "name": "@tama/chatfai",
   "description": "Search ChatFAI characters, list conversations and generate in-character chat replies.",
   "private": true,
   "type": "module",

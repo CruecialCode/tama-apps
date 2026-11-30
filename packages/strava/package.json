@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/strava",
+  "name": "@tama/strava",
   "description": "Athletes, activities, clubs, gear, routes, segments and uploads from the Strava API v3.",
   "private": true,
   "type": "module",

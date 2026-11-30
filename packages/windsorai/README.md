@@ -5,7 +5,7 @@ Query the marketing, advertising, analytics and CRM data sources connected to a 
 ## Auth
 
 - API key (`secrets`): create it in Windsor.ai under the team settings "API Access" section. Sent as `Authorization: Bearer <key>`, as documented by Windsor.
-- OAuth (`oauth2`): discovered from the server's metadata with dynamic client registration (scopes `create`, `delete`, `offline_access` as advertised). Allow the redirect URI Executor shows during connection.
+- OAuth (`oauth2`): discovered from the server's metadata with dynamic client registration (scopes `create`, `delete`, `offline_access` as advertised). Allow the redirect URI Tama shows during connection.
 
 ## Gaps
 

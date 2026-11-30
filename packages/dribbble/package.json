@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dribbble",
+  "name": "@tama/dribbble",
   "description": "Manage your Dribbble shots, projects and shot attachments through the Dribbble API v2.",
   "private": true,
   "type": "module",

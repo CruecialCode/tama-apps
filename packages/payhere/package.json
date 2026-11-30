@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/payhere",
+  "name": "@tama/payhere",
   "description": "Payhere payment links: customers, payments, plans, subscriptions, refunds and company info.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/leadboxer",
+  "name": "@tama/leadboxer",
   "description": "LeadBoxer: look up companies by IP, domain or email, and manage leads, segments, datasets and users.",
   "private": true,
   "type": "module",

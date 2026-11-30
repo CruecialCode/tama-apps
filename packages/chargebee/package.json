@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chargebee",
+  "name": "@tama/chargebee",
   "description": "Manage Chargebee subscription billing: customers, subscriptions, invoices, plans, items, coupons, payments and more.",
   "private": true,
   "type": "module",

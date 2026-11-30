@@ -144,7 +144,7 @@ function tools(token: string, fetcher: Fetch, signal: AbortSignal | undefined) {
         downloadLink: query(
           {
             description:
-              "A temporary direct download URL (href) for a file. Fetch it without credentials; Executor tools do not stream binaries.",
+              "A temporary direct download URL (href) for a file. Fetch it without credentials; Tama tools do not stream binaries.",
             input: object({ path }),
           },
           async (_ctx, { path }) => d("GET", "/resources/download", { path }),

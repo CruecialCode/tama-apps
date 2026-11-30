@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/3cx",
+  "name": "@tama/3cx",
   "description": "Users, extensions, queues, trunks, calls, contacts, call history and the rest of the 3CX XAPI for a 3CX V20 phone system.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/artificialanalysis",
+  "name": "@tama/artificialanalysis",
   "description": "Independent AI model benchmarks from Artificial Analysis: LLM intelligence, speed and pricing, plus image, video and speech arena rankings.",
   "private": true,
   "type": "module",

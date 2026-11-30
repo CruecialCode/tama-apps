@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/creatomate",
+  "name": "@tama/creatomate",
   "description": "Generate videos, images and GIFs with Creatomate: renders from templates or RenderScript, and template management.",
   "private": true,
   "type": "module",

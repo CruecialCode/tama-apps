@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/float",
+  "name": "@tama/float",
   "description": "Float resource planning: people, projects, allocations, time off, logged time, clients, phases, milestones and reports.",
   "private": true,
   "type": "module",

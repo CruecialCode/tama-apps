@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/realphonevalidation",
+  "name": "@tama/realphonevalidation",
   "description": "Validate US phone numbers and emails with RealPhoneValidation: connectivity, line type, carrier, DNC status, fraud risk and reassigned numbers.",
   "private": true,
   "type": "module",

@@ -6,7 +6,7 @@ Interface: the vendor's official remote MCP server at https://mcp.globalping.dev
 
 ## Auth
 
-- OAuth (`oauth`): discovered from the MCP server's metadata (dynamic client registration, PKCE S256, scope `measurements`). Users do not create an OAuth app. Add the redirect URI Executor shows if the server asks for it.
+- OAuth (`oauth`): discovered from the MCP server's metadata (dynamic client registration, PKCE S256, scope `measurements`). Users do not create an OAuth app. Add the redirect URI Tama shows if the server asks for it.
 - API token (`apiKey`): create one under Tokens at https://dash.globalping.io/tokens. It is sent as `Authorization: Bearer <token>` to the MCP server, as the vendor documents for headless use.
 
 ## Known gaps

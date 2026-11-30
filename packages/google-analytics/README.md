@@ -33,7 +33,7 @@ undocumented. The OpenAPI interface remains the better choice.
 OAuth 2.0 only; Google has no user API keys for private Analytics data. Create an OAuth client
 of type "Web application" in Google Cloud Console (APIs & Services > Credentials), enable the
 Google Analytics Data API and Google Analytics Admin API for the project, and configure the
-consent screen (add test users while it is External and unverified). Add Executor's OAuth
+consent screen (add test users while it is External and unverified). Add Tama's OAuth
 redirect URI shown on the connect page to the client's authorized redirect URIs. The app
 requests `analytics.readonly` and `analytics.edit` (plus `openid email profile` for the
 health check) with `access_type=offline` and `prompt=consent` so a refresh token is issued.

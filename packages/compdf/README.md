@@ -8,4 +8,4 @@ Converts, edits, secures and parses PDFs with the ComPDF cloud API: PDF to Word,
 
 **Icon:** ComPDF has no separate product mark; its website, API console and GitHub organization all use the same two-square "C" logo, so that mark (the GitHub avatar, background removed to transparent) is the product mark. ComPDF publishes no SVG, and the only other official asset is a wordmark lockup and a 32px favicon.
 
-**Known gaps:** asynchronous (`processAsync`) and pre-signed URL (`presignedUrl`) modes are not exposed, so use files within the sync limits above. The `url` file source relies on the Executor runtime allowing that host; use `contentBase64` otherwise. Not verified against a live key.
+**Known gaps:** asynchronous (`processAsync`) and pre-signed URL (`presignedUrl`) modes are not exposed, so use files within the sync limits above. The `url` file source relies on the Tama runtime allowing that host; use `contentBase64` otherwise. Not verified against a live key.

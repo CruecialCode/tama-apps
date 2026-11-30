@@ -1,4 +1,4 @@
-# Authoring an @executor.sh package
+# Authoring an @tama package
 
 One directory per service under `packages/<id>/`, where `<id>` is lowercase
 letters, digits and `-` (`google-calendar`, not `googlecalendar`). Copy the shape
@@ -18,7 +18,7 @@ Expose as many working tools as possible. Prefer, in order:
 
 1. The vendor's official remote MCP server when signing in to it needs no OAuth
    app of the user's own: the probe shows dynamic client registration or Client
-   ID Metadata Documents, or Executor has a first-party client for its
+   ID Metadata Documents, or Tama has a first-party client for its
    authorization server (GitHub). Any other OAuth method makes a Cloud user
    register an app first, and people stop there. Drop OAuth methods that need a
    user-owned app; keep the API-key methods and, for the accounts whose
@@ -50,14 +50,14 @@ say in the README when a detail could not be confirmed there.
 - Offer every method a normal user can complete themselves: usually an API key
   (`secrets`) and, when the vendor supports user-created OAuth apps, `oauth2`.
   The connect page starts with the first OAuth method, so a one-click method
-  (an MCP server with registration, or one Executor has a first-party client
-  for) goes first. Executor's GitHub App is offered only to a method on
+  (an MCP server with registration, or one Tama has a first-party client
+  for) goes first. Tama's GitHub App is offered only to a method on
   github.com's own authorize and token endpoints that declares no scopes.
 - OAuth: use `discover` when the vendor publishes RFC 8414/OIDC metadata;
   otherwise declare `authorizationUrl`, `tokenUrl`, `tokenEndpointAuthMethod`,
   `scopes` and any quirks (`scopeSeparator`, `tokenRequestFormat`,
   `tokenResponse`, `authorizationParams`, `revocationUrl`). Pick scopes that cover the generated tools without asking for admin.
-- With `discover`, leave `scopes` out by default. Executor requests the MCP
+- With `discover`, leave `scopes` out by default. Tama requests the MCP
   challenge's `scope`, else the protected-resource `scopes_supported`, plus
   `offline_access` when the authorization server lists it. Declare `scopes`
   only when that misses scopes the tools need (an issuer-only `discover` such
@@ -90,7 +90,7 @@ say in the README when a detail could not be confirmed there.
 
 ## Required files
 
-- `package.json`: `"name": "@executor.sh/<id>"`, `description`,
+- `package.json`: `"name": "@tama/<id>"`, `description`,
   `"private": true`, `"type": "module"`, `"executor": { "title": "<Product name>" }`,
   `dependencies.apps` exactly `0.0.1-beta.140` (plus `graphql` `16.11.0` or
   `@modelcontextprotocol/sdk` `1.32.1` when used). A package that needs an
@@ -151,7 +151,7 @@ packages besides typecheck and deploy.
 ## Verify
 
 Run `scripts/check.sh <id>`. It typechecks the package, compiles an OpenAPI
-document and reports tool counts, and deploys to the throwaway local Executor.
+document and reports tool counts, and deploys to the throwaway local Tama server.
 An OpenAPI package with zero tools, or with many skipped operations you have not
 explained, is not done. Large `multiple_hosts` skips usually mean the spec
 spans several origins; note them in the README.

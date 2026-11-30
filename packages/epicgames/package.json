@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/epicgames",
+  "name": "@tama/epicgames",
   "description": "Fortnite Data API from Epic Games: public islands, engagement metrics, rankings and genres.",
   "private": true,
   "type": "module",

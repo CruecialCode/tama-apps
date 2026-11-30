@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tempo",
+  "name": "@tama/tempo",
   "description": "Time tracking for Jira: worklogs, accounts, customers, teams, plans, timesheet approvals, periods and work attributes.",
   "private": true,
   "type": "module",

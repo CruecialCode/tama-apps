@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/salesloft",
+  "name": "@tama/salesloft",
   "description": "People, accounts, cadences, calls, emails and meetings in Salesloft, through Salesloft's official MCP server.",
   "private": true,
   "type": "module",

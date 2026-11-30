@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/schwab",
+  "name": "@tama/schwab",
   "description": "Charles Schwab brokerage accounts, positions, orders, transactions, quotes, option chains, price history and market hours.",
   "private": true,
   "type": "module",

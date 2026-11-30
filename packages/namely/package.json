@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/namely",
+  "name": "@tama/namely",
   "description": "Namely HR: employee profiles and custom profile fields, groups and teams, job titles and tiers, company resources and folders, announcements and home feed events, comments, likes, notifications and reports.",
   "private": true,
   "type": "module",

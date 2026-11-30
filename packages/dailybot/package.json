@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dailybot",
+  "name": "@tama/dailybot",
   "description": "Dailybot standups and team collaboration: check-ins and responses, forms, teams, users, kudos, mood, bot messages, email and automations.",
   "private": true,
   "type": "module",

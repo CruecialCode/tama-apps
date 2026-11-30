@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/planetscale",
+  "name": "@tama/planetscale",
   "description": "PlanetScale organizations, databases, branches, deploy requests, backups, passwords, workflows and Insights through the PlanetScale API.",
   "private": true,
   "type": "module",

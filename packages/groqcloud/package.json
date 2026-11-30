@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/groqcloud",
+  "name": "@tama/groqcloud",
   "description": "Run fast LLM inference on GroqCloud: chat completions, responses, audio, embeddings, reranking, models, files, batches and fine-tunings.",
   "private": true,
   "type": "module",

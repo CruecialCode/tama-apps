@@ -9,7 +9,7 @@ OpenAPI, compiled live from Fillout's official document at https://www.fillout.c
 ## Auth
 
 - API key: create one in Fillout under Settings, Developer (https://build.fillout.com/home/settings/developer). It is sent as a bearer token. 
-- OAuth: create an OAuth app in Fillout under Settings, Developer, OAuth integrations (https://www.fillout.com/help/oauth-applications) and add the redirect URI shown on the Executor connect page. Authorization is at `https://app.zite.com/authorize/oauth`, the token exchange at `https://server.fillout.com/public/oauth/accessToken`. Fillout documents no scopes, refresh tokens or expiry, and does not state the token request content type, so the form-encoded default is used. The token response's `base_url` is not used; API calls go to `api.fillout.com`.
+- OAuth: create an OAuth app in Fillout under Settings, Developer, OAuth integrations (https://www.fillout.com/help/oauth-applications) and add the redirect URI shown on the Tama connect page. Authorization is at `https://app.zite.com/authorize/oauth`, the token exchange at `https://server.fillout.com/public/oauth/accessToken`. Fillout documents no scopes, refresh tokens or expiry, and does not state the token request content type, so the form-encoded default is used. The token response's `base_url` is not used; API calls go to `api.fillout.com`.
 
 ## Known gaps
 

@@ -6,7 +6,7 @@ Manage Cloudinary media: upload and destroy assets, rename, tag, explode and arc
 
 **Auth:** API key and secret (HTTP Basic). Create or copy them in the Cloudinary Console under Settings > API Keys. The connection asks for your cloud name, API key and API secret; the cloud name is used for the health check (`/ping`).
 
-**OAuth:** Cloudinary documents customer-registered OAuth apps (beta; https://cloudinary.com/documentation/using_oauth_to_access_cloudinary_apis). Create one in the Console under Settings > Developers > OAuth Apps, using the Executor redirect URI shown on the connect page, client secret post auth, and the Upload, Asset Management and Offline Access scopes. Access tokens last 5 minutes and refresh tokens rotate. The user's roles still limit what the app may do.
+**OAuth:** Cloudinary documents customer-registered OAuth apps (beta; https://cloudinary.com/documentation/using_oauth_to_access_cloudinary_apis). Create one in the Console under Settings > Developers > OAuth Apps, using the Tama redirect URI shown on the connect page, client secret post auth, and the Upload, Asset Management and Offline Access scopes. Access tokens last 5 minutes and refresh tokens rotate. The user's roles still limit what the app may do.
 
 **Known gaps:**
 - OAuth is untested against a live account. The scope strings `asset_management` and `upload` come from the official schema and `offline_access` (needed for refresh tokens) is assumed from standard OAuth naming because the docs show only Console labels. The OAuth health check makes no network call because the token carries no cloud name; a bad token shows up on the first tool call.

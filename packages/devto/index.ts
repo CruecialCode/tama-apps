@@ -15,7 +15,7 @@ import { icons } from "./icon.js";
 import { options } from "./openapi.js";
 
 // Forem API V1 requires the Accept header (documented). The User-Agent is not documented, but dev.to returns 403 without one.
-const foremHeaders = { Accept: "application/vnd.forem.api-v1+json", "User-Agent": "executor.sh" };
+const foremHeaders = { Accept: "application/vnd.forem.api-v1+json", "User-Agent": "Tama" };
 
 const devto = defineProvider({
   name: "DEV Community",

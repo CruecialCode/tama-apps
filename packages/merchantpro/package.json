@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/merchantpro",
+  "name": "@tama/merchantpro",
   "description": "Manage a MerchantPro store: products, categories, orders, customers, inventory, discount rules, content and taxonomy.",
   "private": true,
   "type": "module",

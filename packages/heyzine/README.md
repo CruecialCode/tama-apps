@@ -18,7 +18,7 @@ Auth:
 - API key (`apiKey`): sent as `Authorization: Bearer <key>` to the MCP endpoint.
   Shown on https://heyzine.com/developers after login.
 - OAuth (`oauth`): the server publishes OAuth metadata (OAuth 2.1, PKCE S256,
-  scope `mcp`) and dynamic client registration, so Executor registers its own
+  scope `mcp`) and dynamic client registration, so Tama registers its own
   client; no manual OAuth app is needed. The redirect URI is shown on the
   connect page. The OAuth token works only on the MCP endpoint.
 

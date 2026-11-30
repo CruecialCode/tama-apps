@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mistralai",
+  "name": "@tama/mistralai",
   "description": "Mistral AI: chat, embeddings, agents, conversations, OCR, audio, files, fine-tuning, batch jobs, libraries and models.",
   "private": true,
   "type": "module",

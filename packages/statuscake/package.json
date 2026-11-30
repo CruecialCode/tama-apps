@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/statuscake",
+  "name": "@tama/statuscake",
   "description": "Website monitoring with StatusCake: uptime, page speed, SSL and heartbeat tests, contact groups, maintenance windows and public pages.",
   "private": true,
   "type": "module",

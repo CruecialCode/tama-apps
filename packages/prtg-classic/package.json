@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/prtg-classic",
+  "name": "@tama/prtg-classic",
   "description": "Monitor your own PRTG Network Monitor server: sensors, devices, groups, probes, alarms, messages, historic data, and pause, resume, scan and acknowledge actions.",
   "private": true,
   "type": "module",

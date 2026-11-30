@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/northflank",
+  "name": "@tama/northflank",
   "description": "Deploy and operate workloads on Northflank: projects, services, jobs, addons, pipelines, secrets, domains and cloud integrations.",
   "private": true,
   "type": "module",

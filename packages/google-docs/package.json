@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-docs",
+  "name": "@tama/google-docs",
   "description": "Read, create and edit Google Docs: document content, text, formatting, tables, images and batch updates.",
   "private": true,
   "type": "module",

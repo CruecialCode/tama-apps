@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/nationbuilder",
+  "name": "@tama/nationbuilder",
   "description": "NationBuilder V2 API: people, donations, events, lists, pages, paths, automations, tags and the rest of a nation's data.",
   "private": true,
   "type": "module",

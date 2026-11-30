@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/inblog",
+  "name": "@tama/inblog",
   "description": "Manage Inblog blogs: posts, tags, authors, redirects, forms, design settings and analytics.",
   "private": true,
   "type": "module",

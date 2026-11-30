@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/scrapegraphai",
+  "name": "@tama/scrapegraphai",
   "description": "Scrape, extract, search, crawl and monitor web pages with ScrapeGraphAI through its official MCP server.",
   "private": true,
   "type": "module",

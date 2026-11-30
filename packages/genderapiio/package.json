@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/genderapiio",
+  "name": "@tama/genderapiio",
   "description": "Predict gender from names, emails and usernames, validate phone numbers, and check credits with GenderAPI.io.",
   "private": true,
   "type": "module",

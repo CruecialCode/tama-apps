@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/easyemailverification",
+  "name": "@tama/easyemailverification",
   "description": "Verify email addresses with Easy Email Verification: single checks, batches of up to 50, asynchronous bulk list jobs and credit balance.",
   "private": true,
   "type": "module",

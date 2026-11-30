@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailboxlayer",
+  "name": "@tama/mailboxlayer",
   "description": "Mailboxlayer email validation: syntax, MX and SMTP checks, disposable, free and role address detection, typo suggestions and a deliverability score.",
   "private": true,
   "type": "module",

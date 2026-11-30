@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apisports",
+  "name": "@tama/apisports",
   "description": "Sports data from API-Sports: football, basketball, NBA, baseball, hockey, handball, rugby, volleyball, AFL, NFL, Formula 1 and MMA.",
   "private": true,
   "type": "module",

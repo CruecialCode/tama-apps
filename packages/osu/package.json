@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/osu",
+  "name": "@tama/osu",
   "description": "osu! API v2: users, beatmaps, beatmapsets, scores, rankings, matches, chat, forum and more.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ipdataco",
+  "name": "@tama/ipdataco",
   "description": "Look up the location, ASN, company, carrier, time zone, currency and threat profile of IP addresses with ipdata.",
   "private": true,
   "type": "module",

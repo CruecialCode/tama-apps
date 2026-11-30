@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/unleash",
+  "name": "@tama/unleash",
   "description": "Manage Unleash feature flags: projects, flags, environments, strategies, segments, API tokens, users and metrics.",
   "private": true,
   "type": "module",

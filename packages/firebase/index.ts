@@ -78,7 +78,7 @@ const firebase = defineProvider({
       signal,
       method: "POST",
       headers: { ...account.headers(), "Content-Type": "application/json" },
-      body: JSON.stringify({ idToken: "executor-health-check" }),
+      body: JSON.stringify({ idToken: "tama-health-check" }),
     });
     const text = await response.text();
     if (text.includes("API_KEY_INVALID") || text.includes("API key not valid")) {

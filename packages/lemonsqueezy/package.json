@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lemonsqueezy",
+  "name": "@tama/lemonsqueezy",
   "description": "Lemon Squeezy: stores, products, orders, subscriptions, customers, discounts, license keys, checkouts and webhooks.",
   "private": true,
   "type": "module",

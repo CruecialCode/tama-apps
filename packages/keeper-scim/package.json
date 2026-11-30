@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/keeper-scim",
+  "name": "@tama/keeper-scim",
   "description": "Provision Keeper Security users and teams over SCIM 2.0: list, invite, lock and unlock users, manage teams and members, and run bulk requests.",
   "private": true,
   "type": "module",

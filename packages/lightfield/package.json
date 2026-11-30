@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lightfield",
+  "name": "@tama/lightfield",
   "description": "Work with the Lightfield CRM: accounts, contacts, opportunities, meetings, notes, tasks, lists, emails, files and sequences.",
   "private": true,
   "type": "module",

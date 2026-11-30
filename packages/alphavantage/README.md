@@ -11,12 +11,12 @@ No OpenAPI document was found for the REST API, so the MCP server is the interfa
 Auth:
 
 - OAuth (`oauth`), the only method: the server publishes OAuth metadata (scope
-  `alphavantage:read`) with dynamic client registration, so Executor registers its own client
+  `alphavantage:read`) with dynamic client registration, so Tama registers its own client
   and no manual OAuth app is needed. During sign-in the Alpha Vantage authorize page asks you to
   enter your Alpha Vantage API key; claim a free one at https://www.alphavantage.co/support/#api-key.
 - There is no API-key method. The vendor documents no bearer-API-key route (a raw key sent as a
   bearer token is rejected on tool calls). Its only other route is the legacy `?apikey=` URL
-  parameter, which the vendor marks deprecated and which cannot work with Executor's MCP health
+  parameter, which the vendor marks deprecated and which cannot work with Tama's MCP health
   check, so it is not offered.
 
 Approvals: every tool the server does not mark read-only asks for approval (none currently).

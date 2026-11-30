@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mathpix",
+  "name": "@tama/mathpix",
   "description": "OCR for math, text, tables and chemistry with Mathpix: images, handwritten strokes, PDFs and documents, Markdown conversion, bulk jobs, result history and usage.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mapflow",
+  "name": "@tama/mapflow",
   "description": "Run AI analysis on satellite and aerial imagery with Mapflow: projects, processings, results, mosaics, images and imagery catalog search.",
   "private": true,
   "type": "module",

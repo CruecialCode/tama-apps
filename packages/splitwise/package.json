@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/splitwise",
+  "name": "@tama/splitwise",
   "description": "Splitwise users, groups, friends, expenses, comments and notifications.",
   "private": true,
   "type": "module",

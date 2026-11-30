@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/smartlead",
+  "name": "@tama/smartlead",
   "description": "Cold email outreach with Smartlead: campaigns, sequences, leads, email accounts and warmup, master inbox, analytics, webhooks, Smart Delivery and Smart Senders.",
   "private": true,
   "type": "module",

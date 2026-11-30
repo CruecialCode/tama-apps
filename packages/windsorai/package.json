@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/windsorai",
+  "name": "@tama/windsorai",
   "description": "Marketing and business data from Windsor.ai connectors, through Windsor's official MCP server.",
   "private": true,
   "type": "module",

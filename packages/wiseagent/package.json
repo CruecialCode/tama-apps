@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wiseagent",
+  "name": "@tama/wiseagent",
   "description": "Contacts, notes, tasks, calls, properties, calendar and marketing programs in the Wise Agent real estate CRM.",
   "private": true,
   "type": "module",

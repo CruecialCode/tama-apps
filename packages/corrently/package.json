@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/corrently",
+  "name": "@tama/corrently",
   "description": "Corrently (STROMDAO) German green power index, CO2 and electricity price forecasts, tariff data, metering and Stromkonto APIs.",
   "private": true,
   "type": "module",

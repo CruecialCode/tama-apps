@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/plain",
+  "name": "@tama/plain",
   "description": "Support threads, customers, companies, labels, tenants and the rest of Plain's GraphQL API.",
   "private": true,
   "type": "module",

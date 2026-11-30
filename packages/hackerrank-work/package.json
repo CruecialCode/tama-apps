@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hackerrank-work",
+  "name": "@tama/hackerrank-work",
   "description": "HackerRank for Work: tests, candidates and reports, interviews, interview templates, questions, users and teams.",
   "private": true,
   "type": "module",

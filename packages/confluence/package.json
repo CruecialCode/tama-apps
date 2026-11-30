@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/confluence",
+  "name": "@tama/confluence",
   "description": "Confluence Cloud pages, blog posts, spaces, comments, attachments, labels, folders, whiteboards, tasks and the rest of the Confluence Cloud REST API v2.",
   "private": true,
   "type": "module",

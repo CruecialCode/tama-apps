@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/satismeter",
+  "name": "@tama/satismeter",
   "description": "Read SatisMeter surveys, responses and statistics, manage survey users and unsubscribes, and track user events.",
   "private": true,
   "type": "module",

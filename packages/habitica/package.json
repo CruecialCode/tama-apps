@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/habitica",
+  "name": "@tama/habitica",
   "description": "Habitica habits, dailies, to-dos, rewards, tags, parties, guilds, challenges and your character's stats and inventory.",
   "private": true,
   "type": "module",

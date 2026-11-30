@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/parseur",
+  "name": "@tama/parseur",
   "description": "Extract structured data from emails and documents with Parseur: mailboxes, documents, templates, webhooks and export configs.",
   "private": true,
   "type": "module",

@@ -7,7 +7,7 @@ Organizations, databases, branches, deploy requests, backups, passwords, workflo
 **Auth**
 
 - Service token (`token`): create one under Organization settings > Service tokens in the PlanetScale dashboard, grant it the database/organization permissions you need, then paste `SERVICE_TOKEN_ID:SERVICE_TOKEN` as a single value. It is sent verbatim as the `Authorization` header, as PlanetScale requires.
-- OAuth (`oauth2`): PlanetScale OAuth applications are created in the organization's settings (OAuth applications). Register the redirect URI Executor shows on the connect page. Endpoints come from `https://api.planetscale.com/.well-known/oauth-authorization-server`. Requested scopes cover reads and writes for databases, branches, deploy requests, backups, passwords and workflows; they exclude deleting the organization, SSO, invoices and payment methods.
+- OAuth (`oauth2`): PlanetScale OAuth applications are created in the organization's settings (OAuth applications). Register the redirect URI Tama shows on the connect page. Endpoints come from `https://api.planetscale.com/.well-known/oauth-authorization-server`. Requested scopes cover reads and writes for databases, branches, deploy requests, backups, passwords and workflows; they exclude deleting the organization, SSO, invoices and payment methods.
 
 **Known gaps**
 

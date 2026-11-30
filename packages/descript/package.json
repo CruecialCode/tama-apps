@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/descript",
+  "name": "@tama/descript",
   "description": "Descript audio and video editing: projects, media import, Underlord agent jobs, transcripts and publishing through the official REST API or remote MCP server.",
   "private": true,
   "type": "module",

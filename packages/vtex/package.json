@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vtex",
+  "name": "@tama/vtex",
   "description": "Run a VTEX commerce store: catalog, orders, checkout, pricing, logistics, promotions, master data, search and more.",
   "private": true,
   "type": "module",

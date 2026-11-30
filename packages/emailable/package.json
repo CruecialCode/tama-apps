@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/emailable",
+  "name": "@tama/emailable",
   "description": "Verify email addresses singly or in batches and check your credits with Emailable.",
   "private": true,
   "type": "module",

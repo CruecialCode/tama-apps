@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/findymail",
+  "name": "@tama/findymail",
   "description": "Find and verify B2B emails and phones, enrich companies and contacts, and manage lists and signals with Findymail.",
   "private": true,
   "type": "module",

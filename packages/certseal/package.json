@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/certseal",
+  "name": "@tama/certseal",
   "description": "Issue and manage verifiable digital certificates with CertSeal: batches, recipients, designs, certificate lookup and webhooks.",
   "private": true,
   "type": "module",

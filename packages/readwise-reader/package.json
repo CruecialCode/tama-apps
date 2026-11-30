@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/readwise-reader",
+  "name": "@tama/readwise-reader",
   "description": "Save, list, update, tag and delete documents in a Readwise Reader library.",
   "private": true,
   "type": "module",

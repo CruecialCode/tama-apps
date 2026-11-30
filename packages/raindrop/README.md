@@ -6,7 +6,7 @@ Search, save and organize Raindrop.io bookmarks, collections, tags and highlight
 
 **Auth**
 
-- OAuth 2.1 with PKCE, discovered from the server's metadata (https://api.raindrop.io/.well-known/oauth-authorization-server). Scopes `read` and `write`, resource `https://api.raindrop.io/rest/v2`, both taken from the vendor's protected-resource metadata. Raindrop's dynamic client registration only accepts pre-registered clients, so the user must create an app first: in Raindrop open Settings, Integrations (https://app.raindrop.io/settings/integrations), create an app, add the Executor redirect URI shown on the connect page as its redirect URL, then enter the app's Client ID and Client Secret on the connect page. Executor reuses the saved client afterwards.
+- OAuth 2.1 with PKCE, discovered from the server's metadata (https://api.raindrop.io/.well-known/oauth-authorization-server). Scopes `read` and `write`, resource `https://api.raindrop.io/rest/v2`, both taken from the vendor's protected-resource metadata. Raindrop's dynamic client registration only accepts pre-registered clients, so the user must create an app first: in Raindrop open Settings, Integrations (https://app.raindrop.io/settings/integrations), create an app, add the Tama redirect URI shown on the connect page as its redirect URL, then enter the app's Client ID and Client Secret on the connect page. Tama reuses the saved client afterwards.
 - Access token (`secrets`): in Raindrop, open Settings, Integrations (https://app.raindrop.io/settings/integrations), create an app and copy its **Test token**. It does not expire.
 
 **Known gaps**

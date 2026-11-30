@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/curated",
+  "name": "@tama/curated",
   "description": "Curated newsletters: publications, categories, issues, collected links and email subscribers.",
   "private": true,
   "type": "module",

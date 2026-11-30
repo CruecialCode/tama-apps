@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pdfmonkey",
+  "name": "@tama/pdfmonkey",
   "description": "Generate PDFs and images from templates with PDFMonkey: documents, document cards and templates.",
   "private": true,
   "type": "module",

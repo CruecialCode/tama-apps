@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/akta",
+  "name": "@tama/akta",
   "description": "Akta (akta.pro) private company intelligence: company search and enrichment, news, headcount, jobs, reviews, website traffic and company lists.",
   "private": true,
   "type": "module",

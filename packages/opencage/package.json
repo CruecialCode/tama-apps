@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/opencage",
+  "name": "@tama/opencage",
   "description": "Forward and reverse geocoding with OpenCage: addresses to coordinates and coordinates to addresses, in JSON, XML or GeoJSON.",
   "private": true,
   "type": "module",

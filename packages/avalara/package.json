@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/avalara",
+  "name": "@tama/avalara",
   "description": "Calculate and manage sales and use tax with Avalara AvaTax: transactions, companies, tax codes, nexus, certificates, items and filings.",
   "private": true,
   "type": "module",

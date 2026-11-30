@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/snapchat",
+  "name": "@tama/snapchat",
   "description": "Snapchat Ads: organizations, ad accounts, campaigns, ad squads, ads, creatives, media, audience segments, targeting options and performance stats through the Snap Marketing API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/2chat",
+  "name": "@tama/2chat",
   "description": "WhatsApp, WABA and SMS messaging, channels, groups, contacts and calls in 2Chat, through 2Chat's official MCP server.",
   "private": true,
   "type": "module",

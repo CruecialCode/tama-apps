@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/demio",
+  "name": "@tama/demio",
   "description": "Demio webinars: list events, read event sessions, register attendees and report on session participants.",
   "private": true,
   "type": "module",

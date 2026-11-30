@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kommunicate",
+  "name": "@tama/kommunicate",
   "description": "Manage Kommunicate support conversations: create conversations, send messages, change status and assignee, and read or update users.",
   "private": true,
   "type": "module",

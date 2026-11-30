@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/collegefootballdata",
+  "name": "@tama/collegefootballdata",
   "description": "College football data from CollegeFootballData.com: games, teams, rosters, play-by-play, rankings, ratings, recruiting, betting lines and advanced stats.",
   "private": true,
   "type": "module",

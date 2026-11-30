@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/theoddsapi",
+  "name": "@tama/theoddsapi",
   "description": "Sports betting odds, scores, events and historical odds from The Odds API.",
   "private": true,
   "type": "module",

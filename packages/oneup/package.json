@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/oneup",
+  "name": "@tama/oneup",
   "description": "Schedule and manage social media posts, comments, inbox messages and analytics in OneUp, through OneUp's official MCP server.",
   "private": true,
   "type": "module",

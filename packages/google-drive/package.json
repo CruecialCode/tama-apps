@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-drive",
+  "name": "@tama/google-drive",
   "description": "Files, folders, shared drives, permissions, comments, revisions and changes in Google Drive.",
   "private": true,
   "type": "module",

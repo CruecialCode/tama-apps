@@ -14,7 +14,7 @@ API key plus account token. Both are required on every request.
 2. Create an API key. Its API version is fixed when you create it.
 3. Copy the account token shown at the bottom of the same page.
 
-Enter both in Executor. They are sent as `Authorization: Token <key>` and `Account-Token: <token>`.
+Enter both in Tama. They are sent as `Authorization: Token <key>` and `Account-Token: <token>`.
 
 ## Known gaps
 

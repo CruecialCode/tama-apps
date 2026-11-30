@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/devto",
+  "name": "@tama/devto",
   "description": "Read and publish on DEV Community (dev.to): articles, comments, reactions, tags, users, organizations, analytics and more.",
   "private": true,
   "type": "module",

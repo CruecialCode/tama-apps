@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/scheduleonce",
+  "name": "@tama/scheduleonce",
   "description": "Manage OnceHub (formerly ScheduleOnce) bookings, booking calendars, contacts, users, teams and webhooks.",
   "private": true,
   "type": "module",

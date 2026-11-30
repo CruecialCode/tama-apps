@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/callback24",
+  "name": "@tama/callback24",
   "description": "Manage Callback24 phone calls, users, services and routing groups.",
   "private": true,
   "type": "module",

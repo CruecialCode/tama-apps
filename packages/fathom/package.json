@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fathom",
+  "name": "@tama/fathom",
   "description": "Fathom AI meeting assistant: meetings, summaries, transcripts, recording downloads, teams, team members, users, meeting types and webhooks.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/asana",
+  "name": "@tama/asana",
   "description": "Tasks, projects, portfolios, goals, teams, users, custom fields and the rest of the Asana REST API.",
   "private": true,
   "type": "module",

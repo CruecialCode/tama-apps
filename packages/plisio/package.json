@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/plisio",
+  "name": "@tama/plisio",
   "description": "Accept and send cryptocurrency payments with Plisio: invoices, operations, balances, withdrawals, fees, coins and deposits.",
   "private": true,
   "type": "module",

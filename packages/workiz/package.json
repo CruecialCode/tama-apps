@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/workiz",
+  "name": "@tama/workiz",
   "description": "Field service management in Workiz: jobs, leads, team members, time off and job payments.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/amplemarket",
+  "name": "@tama/amplemarket",
   "description": "Amplemarket sales prospecting: people and company search, enrichment, lead lists, sequences, contacts, tasks, calls and mailboxes.",
   "private": true,
   "type": "module",

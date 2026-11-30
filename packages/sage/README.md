@@ -15,12 +15,12 @@ Every tool takes an optional `business` id, sent as the `X-Business` header; omi
 OAuth 2.0 only; Sage Accounting has no personal API keys.
 
 1. Register an app at https://developer.sage.com/accounting (Create app) and note its client ID and secret.
-2. Add Executor's OAuth callback URL as the app's callback URL (the connect page shows it).
-3. Enter the client ID and secret on Executor's connect page.
+2. Add Tama's OAuth callback URL as the app's callback URL (the connect page shows it).
+3. Enter the client ID and secret on Tama's connect page.
 
 Authorization uses `https://www.sageone.com/oauth2/auth/central?filter=apiv3.1` and tokens come from `https://oauth.accounting.sage.com/token`, with scope `full_access` (Sage also offers `readonly`).
 
 ## Known gaps
 
 - Reports, VAT return submission, and Sage's country-specific endpoints (for example Spanish and German tax types) are not exposed.
-- Sage Accounting access tokens expire after five minutes and refresh tokens rotate; Executor handles refresh.
+- Sage Accounting access tokens expire after five minutes and refresh tokens rotate; Tama handles refresh.

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/minerstat",
+  "name": "@tama/minerstat",
   "description": "Crypto mining data from Minerstat: coins, hardware, algorithms, pools and profitability.",
   "private": true,
   "type": "module",

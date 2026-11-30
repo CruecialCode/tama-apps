@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pomagrill",
+  "name": "@tama/pomagrill",
   "description": "Ingest documents and retrieve prompt-ready context with POMA Grill: projects, documents, search, jobs and usage.",
   "private": true,
   "type": "module",

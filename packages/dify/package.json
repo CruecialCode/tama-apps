@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dify",
+  "name": "@tama/dify",
   "description": "Run Dify apps and manage knowledge bases through the Dify Service API: chat, completion, workflows, conversations, annotations, datasets and documents.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/calendly",
+  "name": "@tama/calendly",
   "description": "Calendly scheduling: event types, scheduled events, invitees, availability, routing forms, webhooks and organization management.",
   "private": true,
   "type": "module",

@@ -56,7 +56,7 @@ const builtwith = defineProvider({
       jsonrpc: "2.0",
       id: 1,
       method: "initialize",
-      params: { protocolVersion: "2025-03-26", capabilities: {}, clientInfo: { name: "executor-health", version: "1.0.0" } },
+      params: { protocolVersion: "2025-03-26", capabilities: {}, clientInfo: { name: "tama-health", version: "1.0.0" } },
     });
     await post({ jsonrpc: "2.0", method: "notifications/initialized" });
     const text = await post({ jsonrpc: "2.0", id: 2, method: "tools/call", params: { name: "usage-api", arguments: {} } });

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ticketmaster",
+  "name": "@tama/ticketmaster",
   "description": "Search Ticketmaster events, attractions, venues and classifications through the Discovery API.",
   "private": true,
   "type": "module",

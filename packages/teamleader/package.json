@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/teamleader",
+  "name": "@tama/teamleader",
   "description": "Contacts, companies, deals, quotations, invoices, projects, tasks, calendar, time tracking and tickets in Teamleader Focus.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tapfiliate",
+  "name": "@tama/tapfiliate",
   "description": "Tapfiliate affiliate tracking: programs, affiliates, customers, conversions, commissions, payments, clicks and prospects.",
   "private": true,
   "type": "module",

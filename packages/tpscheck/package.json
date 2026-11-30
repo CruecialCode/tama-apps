@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tpscheck",
+  "name": "@tama/tpscheck",
   "description": "Check UK phone numbers against the TPS and CTPS do-not-call registers with TPSCheck.uk, and read line details and account credits.",
   "private": true,
   "type": "module",

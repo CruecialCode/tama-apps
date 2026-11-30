@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chartboost",
+  "name": "@tama/chartboost",
   "description": "Chartboost monetization APIs: apps, ad locations, lists, monetization settings, analytics and mediation reporting.",
   "private": true,
   "type": "module",

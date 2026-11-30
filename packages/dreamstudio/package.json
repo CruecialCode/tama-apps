@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dreamstudio",
+  "name": "@tama/dreamstudio",
   "description": "Generate and edit images, audio and 3D models with the Stability AI platform API (formerly the DreamStudio API): Stable Image, upscaling, editing, control, Stable Audio and 3D.",
   "private": true,
   "type": "module",

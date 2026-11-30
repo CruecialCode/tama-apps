@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ragie",
+  "name": "@tama/ragie",
   "description": "Ragie RAG-as-a-service: ingest documents, run retrievals, manage partitions, connections, entities and webhooks.",
   "private": true,
   "type": "module",

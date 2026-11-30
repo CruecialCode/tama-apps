@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/momentumio",
+  "name": "@tama/momentumio",
   "description": "Momentum.io revenue intelligence: meetings, users and AI signal definitions and executions.",
   "private": true,
   "type": "module",

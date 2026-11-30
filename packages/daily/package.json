@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/daily",
+  "name": "@tama/daily",
   "description": "Manage Daily video and audio: rooms, meeting tokens, recordings, transcripts, meetings, presence, logs, webhooks, phone numbers, dial-in and SIP.",
   "private": true,
   "type": "module",

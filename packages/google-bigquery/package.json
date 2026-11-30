@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-bigquery",
+  "name": "@tama/google-bigquery",
   "description": "Run SQL queries and manage datasets, tables, models, routines and jobs in Google BigQuery.",
   "private": true,
   "type": "module",

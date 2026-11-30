@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bolcom",
+  "name": "@tama/bolcom",
   "description": "bol.com Retailer API: orders, shipments, returns, offers, stock, products, invoices, promotions, replenishments and insights.",
   "private": true,
   "type": "module",

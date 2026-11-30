@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/storerocket",
+  "name": "@tama/storerocket",
   "description": "Manage StoreRocket store-locator projects and locations: list, read, create, update and delete locations, hours, custom fields and filters.",
   "private": true,
   "type": "module",

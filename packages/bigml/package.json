@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bigml",
+  "name": "@tama/bigml",
   "description": "BigML machine learning: sources, datasets, models, ensembles, clusters, anomaly detectors, deepnets, time series, evaluations, predictions, batch jobs, WhizzML scripts and projects.",
   "private": true,
   "type": "module",

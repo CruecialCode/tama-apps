@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kaleido",
+  "name": "@tama/kaleido",
   "description": "Manage Kaleido enterprise blockchain platform resources: organizations, consortia, environments, nodes, services, API keys and app credentials.",
   "private": true,
   "type": "module",

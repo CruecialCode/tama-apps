@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hashnode",
+  "name": "@tama/hashnode",
   "description": "Publications, posts, drafts, series, comments and the rest of Hashnode's GraphQL API.",
   "private": true,
   "type": "module",

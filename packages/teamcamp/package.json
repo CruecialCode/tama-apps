@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/teamcamp",
+  "name": "@tama/teamcamp",
   "description": "Manage Teamcamp projects, tasks, comments, users and customers.",
   "private": true,
   "type": "module",

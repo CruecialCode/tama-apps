@@ -20,7 +20,7 @@ import { always } from "apps/operations/approval";
 import { icons } from "./icon.js";
 
 const base = "https://api.squarespace.com";
-const userAgent = "executor.sh squarespace app";
+const userAgent = "Tama Squarespace app";
 
 type Account =
   | { method: "apiKey"; fields: { token: string } }

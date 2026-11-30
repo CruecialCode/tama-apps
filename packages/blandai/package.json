@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/blandai",
+  "name": "@tama/blandai",
   "description": "Place and inspect AI phone calls, build pathways, manage agents, query analytics and run evals in Bland AI.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/crisp",
+  "name": "@tama/crisp",
   "description": "Customer messaging with Crisp: conversations, contacts, operators, inboxes, campaigns, visitors and helpdesk articles.",
   "private": true,
   "type": "module",

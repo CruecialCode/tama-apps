@@ -9,7 +9,7 @@ CaptureKit's official remote MCP server, `https://mcp.capturekit.dev/` (Streamab
 ## Auth
 
 - API key: create one in the CaptureKit dashboard (https://app.capturekit.dev, see https://docs.capturekit.dev/api-keys). It is sent in the `x-api-key` header.
-- OAuth: the server publishes protected-resource metadata and dynamic client registration with `https://app.capturekit.dev` as the authorization server, so no OAuth app needs to be created. Executor registers itself; its callback URL is used as the redirect URI.
+- OAuth: the server publishes protected-resource metadata and dynamic client registration with `https://app.capturekit.dev` as the authorization server, so no OAuth app needs to be created. Tama registers itself; its callback URL is used as the redirect URI.
 
 ## Known gaps
 

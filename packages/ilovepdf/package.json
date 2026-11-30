@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ilovepdf",
+  "name": "@tama/ilovepdf",
   "description": "Merge, split, compress, convert, OCR, protect, watermark and edit PDFs and images, and send e-signature requests, with the iLovePDF API.",
   "private": true,
   "type": "module",

@@ -8,7 +8,7 @@ Zoom's official OpenAPI documents, one per product, at `https://developers.zoom.
 
 ## Auth
 
-- OAuth (authorization code): create a General (user-managed) OAuth app in the [Zoom App Marketplace](https://marketplace.zoom.us/) under Develop > Build App. Add the Executor redirect URI shown on the connect page to the app's redirect URL allow list, and add the scopes you need on the app's Scopes page. Zoom uses the scopes configured on the app, so none are requested in the sign-in URL. Paste the Client ID and Client Secret on the connect page. Tokens are renewed automatically.
+- OAuth (authorization code): create a General (user-managed) OAuth app in the [Zoom App Marketplace](https://marketplace.zoom.us/) under Develop > Build App. Add the Tama redirect URI shown on the connect page to the app's redirect URL allow list, and add the scopes you need on the app's Scopes page. Zoom uses the scopes configured on the app, so none are requested in the sign-in URL. Paste the Client ID and Client Secret on the connect page. Tokens are renewed automatically.
 
 ## Known gaps
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/soundcloud",
+  "name": "@tama/soundcloud",
   "description": "Tracks, playlists, users, likes, reposts, comments and search through the SoundCloud public API.",
   "private": true,
   "type": "module",

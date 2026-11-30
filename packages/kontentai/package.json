@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kontentai",
+  "name": "@tama/kontentai",
   "description": "Kontent.ai headless CMS: content items, language variants, content types, snippets, taxonomies, assets, languages, collections, workflows, spaces and webhooks through the Management API.",
   "private": true,
   "type": "module",

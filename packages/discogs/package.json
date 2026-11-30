@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/discogs",
+  "name": "@tama/discogs",
   "description": "Search the Discogs music database and manage collections, wantlists, lists and marketplace listings and orders.",
   "private": true,
   "type": "module",

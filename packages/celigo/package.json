@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/celigo",
+  "name": "@tama/celigo",
   "description": "Manage Celigo integrator.io: integrations, flows, exports, imports, connections, jobs, scripts, EDI, AI agents and account administration.",
   "private": true,
   "type": "module",

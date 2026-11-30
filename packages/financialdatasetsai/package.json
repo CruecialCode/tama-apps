@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/financialdatasetsai",
+  "name": "@tama/financialdatasetsai",
   "description": "US public company financial data: statements, prices, SEC filings, insider and institutional ownership, news, estimates and macro series.",
   "private": true,
   "type": "module",

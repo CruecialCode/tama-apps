@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/convoloai",
+  "name": "@tama/convoloai",
   "description": "Brightcall (formerly Convolo.ai) speed-to-lead: agents, widgets, calls, call logs, leads and outcome tags.",
   "private": true,
   "type": "module",

@@ -8,8 +8,8 @@ Hand-written tools over the vendor's REST API (`https://ui.boondmanager.com/api`
 
 ## Auth
 
-- **OAuth 2.0** (authorization code): create an App in Boond under Developer space > Apps, enable OAuth2 on its Security tab, add the Executor redirect URI shown on the connect page, and note the client id and secret. Install the app and grant users access to it under rights management; its "Authorized APIs" field decides which endpoints it may call (Boond has no scopes).
-- **Client token and key**: the `X-Jwt-Client-BoondManager` scheme. Needs the client token and client key (administrator interface > dashboard) and a user token (user settings > security). Executor signs a fresh HS256 token for each request.
+- **OAuth 2.0** (authorization code): create an App in Boond under Developer space > Apps, enable OAuth2 on its Security tab, add the Tama redirect URI shown on the connect page, and note the client id and secret. Install the app and grant users access to it under rights management; its "Authorized APIs" field decides which endpoints it may call (Boond has no scopes).
+- **Client token and key**: the `X-Jwt-Client-BoondManager` scheme. Needs the client token and client key (administrator interface > dashboard) and a user token (user settings > security). Tama signs a fresh HS256 token for each request.
 - **Login and password**: HTTP Basic with a Boond user's credentials.
 
 API access must be enabled for the account in Boond (administrator dashboard or user settings > security).

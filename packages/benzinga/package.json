@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/benzinga",
+  "name": "@tama/benzinga",
   "description": "Benzinga financial data: real-time news, calendars, analyst ratings, quotes, bars, fundamentals, movers, SEC filings, signals and more.",
   "private": true,
   "type": "module",

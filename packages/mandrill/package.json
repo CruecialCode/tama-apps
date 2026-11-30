@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mandrill",
+  "name": "@tama/mandrill",
   "description": "Send and manage transactional email and SMS with Mandrill (Mailchimp Transactional): messages, templates, senders, domains, webhooks, inbound routes and reports.",
   "private": true,
   "type": "module",

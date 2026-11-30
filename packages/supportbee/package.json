@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/supportbee",
+  "name": "@tama/supportbee",
   "description": "SupportBee shared inbox: tickets, replies, internal comments, drafts, assignment to agents and teams, labels, users and customer groups, snippets, forwarding addresses, filters and reports.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/namsor",
+  "name": "@tama/namsor",
   "description": "Classify personal names with NamSor: gender, origin, country, diaspora, US race/ethnicity, religion, caste and name parsing.",
   "private": true,
   "type": "module",

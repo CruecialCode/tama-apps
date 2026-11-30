@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cardly",
+  "name": "@tama/cardly",
   "description": "Send physical greeting cards with Cardly: artwork, templates, contacts and lists, orders, invitations, webhooks and account balance.",
   "private": true,
   "type": "module",

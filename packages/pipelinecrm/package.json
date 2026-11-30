@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pipelinecrm",
+  "name": "@tama/pipelinecrm",
   "description": "Deals, people, companies, activities, tasks, projects and custom fields in Pipeline CRM.",
   "private": true,
   "type": "module",

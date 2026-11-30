@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/microsoft-teams",
+  "name": "@tama/microsoft-teams",
   "description": "Teams, channels, chats, messages, online meetings, presence and Teams apps through the Microsoft Graph API.",
   "private": true,
   "type": "module",

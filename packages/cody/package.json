@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cody",
+  "name": "@tama/cody",
   "description": "Cody AI assistant API: bots, conversations, messages, documents, folders and uploads.",
   "private": true,
   "type": "module",

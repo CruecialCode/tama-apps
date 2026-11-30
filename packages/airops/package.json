@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/airops",
+  "name": "@tama/airops",
   "description": "AirOps brand kits, knowledge bases, content workflows and AI visibility analytics, through AirOps' official MCP server.",
   "private": true,
   "type": "module",

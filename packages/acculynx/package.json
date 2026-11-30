@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/acculynx",
+  "name": "@tama/acculynx",
   "description": "Roofing business data in AccuLynx: jobs, contacts, estimates, calendars, documents and company settings.",
   "private": true,
   "type": "module",

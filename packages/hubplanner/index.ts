@@ -59,7 +59,8 @@ function client(token: string, fetcher: Fetch, signal: AbortSignal | undefined) 
         Authorization: token,
         Accept: "application/json",
         "Content-Type": "application/json",
-        "User-Agent": "Executor (executor.sh)",
+        // TODO(release): add a Tama contact address to the User-Agent once one is on record.
+        "User-Agent": "Tama",
       },
       ...(body === undefined ? {} : { body: JSON.stringify(body) }),
     });

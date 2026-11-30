@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/airtable",
+  "name": "@tama/airtable",
   "description": "Bases, tables, fields, records and comments in Airtable, through Airtable's official MCP server.",
   "private": true,
   "type": "module",

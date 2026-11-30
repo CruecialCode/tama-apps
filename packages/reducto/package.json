@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/reducto",
+  "name": "@tama/reducto",
   "description": "Parse, extract, split, classify and edit documents with Reducto.",
   "private": true,
   "type": "module",

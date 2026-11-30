@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/oomnitza",
+  "name": "@tama/oomnitza",
   "description": "Manage IT assets, users, software, SaaS, contracts, locations, stockrooms and custom objects in Oomnitza.",
   "private": true,
   "type": "module",

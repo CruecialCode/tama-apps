@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/billsby",
+  "name": "@tama/billsby",
   "description": "Manage Billsby subscription billing: customers, subscriptions, invoices, credit notes, products, plans, add-ons and allowances.",
   "private": true,
   "type": "module",

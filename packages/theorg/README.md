@@ -7,7 +7,7 @@ The Org publishes no OpenAPI document (its REST docs at https://developers.theor
 Auth, both supported by the server:
 
 - **API key**: create one under Manage subscription > Developers on theorg.com. Sent as `X-Api-Key`.
-- **OAuth**: authorization code with PKCE and dynamic client registration, discovered from the server's metadata (scope `mcp`). No OAuth app needs to be created. Add the redirect URI shown on Executor's connect page if prompted. An OAuth connection gets its own API key, so its credits and rate limits are tracked separately from a pasted key.
+- **OAuth**: authorization code with PKCE and dynamic client registration, discovered from the server's metadata (scope `mcp`). No OAuth app needs to be created. Add the redirect URI shown on Tama's connect page if prompted. An OAuth connection gets its own API key, so its credits and rate limits are tracked separately from a pasted key.
 
 Tools that are not read-only (creating lists, adding to lists) require approval. Several tools spend credits (people search, contact resolution, org chart exploration); free accounts get 10 credits a month.
 

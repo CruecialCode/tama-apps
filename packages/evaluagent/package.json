@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/evaluagent",
+  "name": "@tama/evaluagent",
   "description": "evaluagent contact centre quality assurance: evaluations, disputes, calibrations, actions, one-to-ones, conversation analytics, users, groups, roles and the knowledge vault.",
   "private": true,
   "type": "module",

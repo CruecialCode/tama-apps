@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/devin",
+  "name": "@tama/devin",
   "description": "Devin (Cognition) v3 API: sessions, knowledge, playbooks, schedules, secrets, users, metrics and enterprise administration.",
   "private": true,
   "type": "module",

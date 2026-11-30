@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/resourceplanner",
+  "name": "@tama/resourceplanner",
   "description": "Resource Planner: resources, projects, assignments and time entries for scheduling people and reviewing workspace time.",
   "private": true,
   "type": "module",

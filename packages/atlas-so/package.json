@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/atlas-so",
+  "name": "@tama/atlas-so",
   "description": "Atlas customer support platform: conversations, messages, customers, accounts, tags, help center articles, SLA rules and more.",
   "private": true,
   "type": "module",

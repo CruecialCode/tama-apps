@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kickbox",
+  "name": "@tama/kickbox",
   "description": "Kickbox email verification: verify single addresses, run batch list verification jobs and check disposable domains.",
   "private": true,
   "type": "module",

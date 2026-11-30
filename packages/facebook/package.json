@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/facebook",
+  "name": "@tama/facebook",
   "description": "Facebook Pages: posts, photos, videos, comments, reactions, insights and Messenger conversations through the Graph API.",
   "private": true,
   "type": "module",

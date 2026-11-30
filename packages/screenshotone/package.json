@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/screenshotone",
+  "name": "@tama/screenshotone",
   "description": "Take website screenshots, render HTML and check usage with the ScreenshotOne API.",
   "private": true,
   "type": "module",

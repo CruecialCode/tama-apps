@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mermaid-chart",
+  "name": "@tama/mermaid-chart",
   "description": "Validate and render Mermaid diagrams as SVG with Mermaid Chart's official MCP server.",
   "private": true,
   "type": "module",

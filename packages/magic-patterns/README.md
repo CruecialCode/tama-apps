@@ -14,7 +14,7 @@ Auth:
 
 - OAuth (`oauth`): the server publishes OAuth metadata (authorization server
   `https://oauth.magicpatterns.com`, WorkOS-backed) with dynamic client
-  registration, so Executor registers its own client; no manual OAuth app is
+  registration, so Tama registers its own client; no manual OAuth app is
   needed. Scopes: `openid email profile offline_access`. The redirect URI is
   shown on the connect page.
 

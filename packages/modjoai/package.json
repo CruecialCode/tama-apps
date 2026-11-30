@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/modjoai",
+  "name": "@tama/modjoai",
   "description": "Modjo conversation intelligence: export calls with transcripts and summaries, upload calls, and manage teams and users.",
   "private": true,
   "type": "module",

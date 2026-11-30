@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/documint",
+  "name": "@tama/documint",
   "description": "Generate documents from Documint templates: list, update and delete templates and merge JSON data into a template to produce a PDF or other document.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/qualtrics",
+  "name": "@tama/qualtrics",
   "description": "Qualtrics surveys, questions, responses, distributions, mailing lists, directory contacts, users and event subscriptions.",
   "private": true,
   "type": "module",

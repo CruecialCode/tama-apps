@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/didit",
+  "name": "@tama/didit",
   "description": "Identity verification with Didit: KYC sessions, workflows, ID verification, liveness, face match, AML screening, business (KYB) verification and transaction monitoring.",
   "private": true,
   "type": "module",

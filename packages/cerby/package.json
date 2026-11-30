@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cerby",
+  "name": "@tama/cerby",
   "description": "Cerby: accounts, secrets, collections, users, teams, integrations, jobs and vaults in a Cerby workspace.",
   "private": true,
   "type": "module",

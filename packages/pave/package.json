@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pave",
+  "name": "@tama/pave",
   "description": "Pave compensation platform: merit cycles, cycle employees and exchange rates.",
   "private": true,
   "type": "module",

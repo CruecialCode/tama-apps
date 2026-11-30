@@ -1,7 +1,7 @@
 import type { OpenapiToolNamesOptions } from "apps/openapi";
 
 // GoDaddy's official Domains specs, all served from api.godaddy.com with a Personal Access Token.
-// v3 is not mounted: its document is bundled with #/x-ext references that Executor cannot resolve yet.
+// v3 is not mounted: its document is bundled with #/x-ext references that Tama cannot resolve yet.
 const credentials = {
   securitySchemes: { bearerAuth: { type: "http", scheme: "bearer" } },
   methods: { apiKey: [{ scheme: "bearerAuth", field: "token", part: "value", prefix: "" }] },

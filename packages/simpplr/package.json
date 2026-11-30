@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/simpplr",
+  "name": "@tama/simpplr",
   "description": "Sites, pages, events, albums, feeds, comments, audiences, tasks, people attributes, files and analytics exports in Simpplr, through its B2B API.",
   "private": true,
   "type": "module",

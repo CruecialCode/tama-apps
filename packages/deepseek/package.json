@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/deepseek",
+  "name": "@tama/deepseek",
   "description": "DeepSeek API: chat completions, fill-in-the-middle completions, model list and account balance.",
   "private": true,
   "type": "module",

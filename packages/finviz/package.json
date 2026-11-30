@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/finviz",
+  "name": "@tama/finviz",
   "description": "Finviz Elite exports: stock screener, price history, news, market groups as rows.",
   "private": true,
   "type": "module",

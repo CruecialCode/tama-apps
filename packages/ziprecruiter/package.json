@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ziprecruiter",
+  "name": "@tama/ziprecruiter",
   "description": "Search ZipRecruiter job listings by role, location and salary, through ZipRecruiter's official MCP server.",
   "private": true,
   "type": "module",

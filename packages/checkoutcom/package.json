@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/checkoutcom",
+  "name": "@tama/checkoutcom",
   "description": "Checkout.com payments: payments, payment sessions and links, instruments, customers, disputes, balances, workflows, payouts, forex and more.",
   "private": true,
   "type": "module",

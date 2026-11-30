@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/runway",
+  "name": "@tama/runway",
   "description": "Generate video, images and audio with Runway: text, image and video generation, tasks, uploads, avatars, documents and organization usage.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/langfuse",
+  "name": "@tama/langfuse",
   "description": "Langfuse LLM observability: traces, observations, scores, datasets, prompts, sessions, models and annotation queues.",
   "private": true,
   "type": "module",

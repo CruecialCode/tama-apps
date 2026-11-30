@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/neverbounce",
+  "name": "@tama/neverbounce",
   "description": "Verify email addresses and manage bulk verification jobs with NeverBounce.",
   "private": true,
   "type": "module",

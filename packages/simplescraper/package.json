@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/simplescraper",
+  "name": "@tama/simplescraper",
   "description": "Create scraping recipes and extract structured live web data in Simplescraper, through Simplescraper's official MCP server.",
   "private": true,
   "type": "module",

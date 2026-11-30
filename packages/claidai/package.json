@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/claidai",
+  "name": "@tama/claidai",
   "description": "Edit and enhance images with Claid.ai: upscaling, background removal, resizing, generative edits, batch jobs and storage connectors.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/griptape",
+  "name": "@tama/griptape",
   "description": "Build and run generative AI on Griptape Cloud: assistants, structures, threads, rulesets, knowledge bases, data connectors, tools, models and more.",
   "private": true,
   "type": "module",

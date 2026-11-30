@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lattice",
+  "name": "@tama/lattice",
   "description": "Lattice people management: users, departments, goals, review cycles, feedback, tasks and updates.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/crunchbase",
+  "name": "@tama/crunchbase",
   "description": "Search and retrieve Crunchbase company, people, funding and investor data through the Crunchbase Enterprise API v4.",
   "private": true,
   "type": "module",

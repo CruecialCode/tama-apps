@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/salesrobot",
+  "name": "@tama/salesrobot",
   "description": "Run LinkedIn outreach with SalesRobot: campaigns, sequences, prospects, inbox messages, quotas, schedules, AI variables and LinkedIn lookups.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vaquill",
+  "name": "@tama/vaquill",
   "description": "Search and read US statutes, resolve legal citations, and manage change watches with Vaquill.",
   "private": true,
   "type": "module",

@@ -6,6 +6,6 @@ Interface: the official hosted remote MCP server at https://mcp.scrapegraphai.co
 
 Auth:
 - API key: create one in the dashboard at https://scrapegraphai.com/dashboard. It is sent as a bearer token to the MCP server.
-- OAuth: the server supports OAuth 2.1 with dynamic client registration and PKCE (scope `mcp:use`, discovered from the server). Sign-in is through Google. Executor registers its own client, so no OAuth app needs to be created; allow Executor's redirect URI when prompted.
+- OAuth: the server supports OAuth 2.1 with dynamic client registration and PKCE (scope `mcp:use`, discovered from the server). Sign-in is through Google. Tama registers its own client, so no OAuth app needs to be created; allow Tama's redirect URI when prompted.
 
 Known gaps: individual tool calls are capped at 60 seconds by the server, so long jobs must use the async crawl and monitor tools. Tools are discovered live from the server, so the count can change.

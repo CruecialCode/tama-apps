@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailsso",
+  "name": "@tama/mailsso",
   "description": "Validate email addresses with Mails.so: single checks, bulk validation jobs and their results.",
   "private": true,
   "type": "module",

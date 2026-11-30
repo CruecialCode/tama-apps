@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ninox",
+  "name": "@tama/ninox",
   "description": "Manage Ninox workspaces: modules, tables, fields, records, views, reports, files and server-side scripts.",
   "private": true,
   "type": "module",

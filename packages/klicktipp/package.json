@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/klicktipp",
+  "name": "@tama/klicktipp",
   "description": "KlickTipp email marketing: contacts, tags, custom data fields and opt-in processes through the Management API.",
   "private": true,
   "type": "module",

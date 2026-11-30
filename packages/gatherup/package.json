@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gatherup",
+  "name": "@tama/gatherup",
   "description": "Customer feedback and online review management in GatherUp: businesses, customers, feedback requests, reviews, widgets, insights, users and agency clients.",
   "private": true,
   "type": "module",

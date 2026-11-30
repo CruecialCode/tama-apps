@@ -19,7 +19,7 @@ import { always } from "apps/operations/approval";
 import { icons } from "./icon.js";
 
 // Acumatica is hosted per customer, so the instance URL is part of the account. The provider declares
-// `hosts: ["*.acumatica.com"]` so the password reaches app code only as a handle that Executor
+// `hosts: ["*.acumatica.com"]` so the password reaches app code only as a handle that Tama
 // substitutes on requests to Acumatica cloud hosts. Every request is built from the validated https
 // instance origin below, which must be a single-level subdomain of acumatica.com.
 function instanceBase(raw: string): string {

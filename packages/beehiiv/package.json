@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/beehiiv",
+  "name": "@tama/beehiiv",
   "description": "Manage beehiiv newsletters: publications, posts, subscriptions, segments, automations, polls, referral programs, webhooks and more.",
   "private": true,
   "type": "module",

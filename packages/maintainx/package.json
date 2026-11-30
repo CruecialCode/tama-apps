@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/maintainx",
+  "name": "@tama/maintainx",
   "description": "Maintenance management with MaintainX: work orders, assets, parts, meters, purchase orders, locations, teams and users.",
   "private": true,
   "type": "module",

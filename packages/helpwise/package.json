@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/helpwise",
+  "name": "@tama/helpwise",
   "description": "Helpwise shared inbox: conversations, contacts, tags, custom fields, SMS and WhatsApp messages, emails, notes, mailboxes and reports.",
   "private": true,
   "type": "module",

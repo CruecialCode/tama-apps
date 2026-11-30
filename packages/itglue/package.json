@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/itglue",
+  "name": "@tama/itglue",
   "description": "IT documentation in IT Glue: organizations, configurations, flexible assets, passwords, documents, contacts, locations, domains and more.",
   "private": true,
   "type": "module",

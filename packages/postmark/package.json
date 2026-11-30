@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/postmark",
+  "name": "@tama/postmark",
   "description": "Send and track transactional email with Postmark: sending, templates, bounces, message search, stats, servers, domains and sender signatures.",
   "private": true,
   "type": "module",

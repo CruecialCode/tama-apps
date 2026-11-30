@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/boxhero",
+  "name": "@tama/boxhero",
   "description": "Inventory management in BoxHero: items, bundles, locations, partners, transactions, purchase orders, sales orders, returns, price lists and members.",
   "private": true,
   "type": "module",

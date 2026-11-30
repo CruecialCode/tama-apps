@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/addressfinder",
+  "name": "@tama/addressfinder",
   "description": "Addressfinder address autocomplete, metadata, verification, reverse geocoding for Australia, New Zealand and international, plus email and phone verification.",
   "private": true,
   "type": "module",

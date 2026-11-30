@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/byteplusark",
+  "name": "@tama/byteplusark",
   "description": "BytePlus ModelArk (Ark): video generation tasks (Seedance), chat completions, image generation, embeddings and model listing.",
   "private": true,
   "type": "module",

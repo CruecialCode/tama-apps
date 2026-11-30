@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/beaconstac",
+  "name": "@tama/beaconstac",
   "description": "Uniqode (formerly Beaconstac): create and manage dynamic QR codes, digital business cards, forms, places, tags, leads, webhooks and scan analytics.",
   "private": true,
   "type": "module",

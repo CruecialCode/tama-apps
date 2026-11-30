@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hubspot",
+  "name": "@tama/hubspot",
   "description": "HubSpot CRM objects, associations, lists, marketing, CMS, conversations, files, automation and account APIs.",
   "private": true,
   "type": "module",

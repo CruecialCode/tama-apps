@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cloro",
+  "name": "@tama/cloro",
   "description": "Extract structured data from ChatGPT, Perplexity, Gemini, Grok, Copilot, Google AI Mode and Google Search with Cloro.",
   "private": true,
   "type": "module",

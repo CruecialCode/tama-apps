@@ -7,6 +7,6 @@ Send and read pushes (notes, links, files), manage devices, chats, channel subsc
 **Auth**
 
 - Access token (`apiKey`): create one at https://www.pushbullet.com/#settings/account ("Create Access Token"). Sent in the `Access-Token` header.
-- OAuth (`oauth`): create an OAuth client at https://www.pushbullet.com/create-client and paste its client id and secret on the connect page. Set the client's redirect URI to the one Executor shows. Pushbullet has no scopes; the token is sent in the same `Access-Token` header.
+- OAuth (`oauth`): create an OAuth client at https://www.pushbullet.com/create-client and paste its client id and secret on the connect page. Set the client's redirect URI to the one Tama shows. Pushbullet has no scopes; the token is sent in the same `Access-Token` header.
 
 **Gaps:** file bytes must be uploaded by the caller to the `upload_url` returned by `files.uploadRequest` (no binary upload tool). Realtime streaming (websocket) is not exposed. Mutations require approval.

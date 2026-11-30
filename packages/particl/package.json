@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/particl",
+  "name": "@tama/particl",
   "description": "Particl market intelligence on companies, products, pricing, sales estimates and marketing activity, through Particl's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kanbanize",
+  "name": "@tama/kanbanize",
   "description": "Kanbanize (Businessmap): workspaces, boards, cards, comments, subtasks, users, custom fields, workflows and analytics.",
   "private": true,
   "type": "module",

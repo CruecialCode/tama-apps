@@ -12,7 +12,7 @@ document for it. The tool list is whatever the server advertises for the account
 credentials, so no count was enumerated).
 
 **Auth:** OAuth only. The server publishes RFC 8414 metadata and dynamic client registration
-(public client, PKCE S256), so Executor registers its own client; no key or app needs to be
+(public client, PKCE S256), so Tama registers its own client; no key or app needs to be
 created. The requested scope is `agent_wallet:transact`; the server also offers
 `agent_wallet:escalate`, deliberately not requested. Coinbase's docs (install and approval-mode
 references) do not define either scope, so whether `transact` covers every write tool is
@@ -20,7 +20,7 @@ unconfirmed; they say each write returns an approval URL the user approves in th
 connected account lacks send/swap tools, add `agent_wallet:escalate` in `index.ts`. Write tools may additionally return an
 approval URL that must be approved in the Coinbase wallet before the action executes.
 
-**Approvals:** every tool the server does not mark read-only asks for approval in Executor.
+**Approvals:** every tool the server does not mark read-only asks for approval in Tama.
 
 **Known gaps:** account health only verifies the token reaches the MCP server. This is separate
 from `coinbase` (Advanced Trade API) and from Coinbase for Agents (`agents.coinbase.com/mcp`).

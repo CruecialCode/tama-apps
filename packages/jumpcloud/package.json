@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jumpcloud",
+  "name": "@tama/jumpcloud",
   "description": "Manage JumpCloud users, devices, groups, applications, policies and directories through the v1 and v2 REST APIs.",
   "private": true,
   "type": "module",

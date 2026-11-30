@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/reddit",
+  "name": "@tama/reddit",
   "description": "Browse subreddits, search, read posts and comments, submit, comment, vote, save and message on Reddit.",
   "private": true,
   "type": "module",

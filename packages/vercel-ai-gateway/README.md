@@ -19,5 +19,5 @@ No OAuth: the gateway accepts only API keys and Vercel OIDC tokens (which exist 
 - Image generation has no dedicated documented REST endpoint: use `chatCompletions` with an image-capable model. Video, realtime voice (WebSocket), streaming transcription, count-tokens and budgets/API-key management are not exposed. Compaction is reachable through `responses`.
 - Speech and transcription use the documented `/v4/ai/*` endpoints, which are in beta and may not be enabled for every team.
 - `rerank` uses `/v2/rerank` (string documents); the `/v1/rerank` object-document dialect is not exposed.
-- ICON EXCEPTION REQUIRED: the icon is the Vercel triangle (Simple Icons `vercel`). Vercel publishes no separate AI Gateway mark, and AUTHORING.md forbids a parent company's logo, so this needs Rhys's explicit approval or a replacement mark. It is not approved yet.
+- ICON EXCEPTION REQUIRED: the icon is the Vercel triangle (Simple Icons `vercel`). Vercel publishes no separate AI Gateway mark, and AUTHORING.md forbids a parent company's logo, so this needs the catalog maintainers' explicit approval or a replacement mark. It is not approved yet.
 - `getReport` is unavailable on Hobby and Pro-trial plans.

@@ -22,7 +22,7 @@ connection).
 
 - **OAuth2** (Inbox API). Create an app in Help Scout under Your Profile > My
   Apps and enter its app ID and secret as the client ID and secret on the connect
-  page. Set the app's redirect URL to the Executor callback URL shown on the
+  page. Set the app's redirect URL to the Tama callback URL shown on the
   connect page. Authorization is
   `https://secure.helpscout.net/authentication/authorizeClientApplication`, tokens
   come from `https://api.helpscout.net/v2/oauth2/token` (`client_secret_post`).

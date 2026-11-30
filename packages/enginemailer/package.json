@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/enginemailer",
+  "name": "@tama/enginemailer",
   "description": "Manage Enginemailer email marketing subscribers, tags, campaigns and forms, and send transactional email.",
   "private": true,
   "type": "module",

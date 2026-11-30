@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/goody",
+  "name": "@tama/goody",
   "description": "Send gifts and physical products with Goody: catalog, orders, order batches, gift templates, cards and webhooks.",
   "private": true,
   "type": "module",

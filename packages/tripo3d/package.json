@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tripo3d",
+  "name": "@tama/tripo3d",
   "description": "Generate and process 3D models with Tripo: text, image and multiview to 3D, image generation, texturing, format conversion, rigging, animation retargeting, segmentation, retopology, tasks and credits.",
   "private": true,
   "type": "module",

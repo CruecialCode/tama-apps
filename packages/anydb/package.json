@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/anydb",
+  "name": "@tama/anydb",
   "description": "Work with AnyDB teams, databases and records through the integration API (API key) or AnyDB's official MCP server (OAuth).",
   "private": true,
   "type": "module",

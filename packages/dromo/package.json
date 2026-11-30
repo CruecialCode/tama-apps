@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dromo",
+  "name": "@tama/dromo",
   "description": "Dromo spreadsheet importer: saved import schemas, uploads, headless imports, SFTP credentials and connectors, and partial-import sessions.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/codereadr",
+  "name": "@tama/codereadr",
   "description": "Manage CodeREADr barcode scanning services, validation databases, scans, users, devices and questions.",
   "private": true,
   "type": "module",

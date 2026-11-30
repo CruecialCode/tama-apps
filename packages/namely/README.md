@@ -12,4 +12,4 @@ Personal access token. In Namely, open the **API** menu item, choose the **Perso
 
 ## Known gaps
 
-Namely OAuth applications are supported by the API, but their authorize and token endpoints live on each customer's own subdomain, which an Executor provider cannot template, so OAuth is not offered. Namely's SSO, SCIM and file-upload flows are not exposed.
+Namely OAuth applications are supported by the API, but their authorize and token endpoints live on each customer's own subdomain, which a Tama provider cannot template, so OAuth is not offered. Namely's SSO, SCIM and file-upload flows are not exposed.

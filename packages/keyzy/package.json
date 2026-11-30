@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/keyzy",
+  "name": "@tama/keyzy",
   "description": "Software licensing with Keyzy: register, validate, upgrade and delete licenses and manage device activations.",
   "private": true,
   "type": "module",

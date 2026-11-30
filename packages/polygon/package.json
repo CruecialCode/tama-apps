@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/polygon",
+  "name": "@tama/polygon",
   "description": "Polygon.io (now Massive) market data: stocks, options, futures, indices, forex and crypto aggregates, trades, quotes, snapshots, reference data, fundamentals and news.",
   "private": true,
   "type": "module",

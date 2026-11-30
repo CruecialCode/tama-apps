@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docuseal",
+  "name": "@tama/docuseal",
   "description": "Create document templates, send them for e-signature and track submissions and submitters with DocuSeal.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/thecompaniesapi",
+  "name": "@tama/thecompaniesapi",
   "description": "Search and enrich company data with The Companies API: companies, technologies, industries, locations, lists and analytics.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pdfco",
+  "name": "@tama/pdfco",
   "description": "PDF.co: convert, edit, merge, split, parse, fill, OCR and generate PDFs, barcodes and documents.",
   "private": true,
   "type": "module",

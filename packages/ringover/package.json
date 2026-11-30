@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ringover",
+  "name": "@tama/ringover",
   "description": "Ringover cloud phone system: calls, contacts, SMS, call campaigns, users, groups, numbers, IVRs, conversations and Empower call analytics.",
   "private": true,
   "type": "module",

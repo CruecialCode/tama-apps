@@ -9,7 +9,7 @@ OpenAPI. Mailsoftly's official document, https://app.mailsoftly.com/developers/o
 ## Auth
 
 - **API key**: create one in Mailsoftly under Settings > API Keys. It is sent raw in the `Authorization` header, with no `Bearer` prefix. New keys are shown once and expire after a year.
-- **OAuth 2.1**: Mailsoftly publishes discovery metadata and dynamic client registration (authorization code with PKCE, public clients, no client secret). The connect flow registers its own client; the redirect URI is the one Executor shows on the connect page. Scopes: contacts:read/write, campaigns:read/draft/send, suppressions:write, account:read. `account:write` (invite teammate, revoke invitation, change team member role) is not requested because it is admin-level.
+- **OAuth 2.1**: Mailsoftly publishes discovery metadata and dynamic client registration (authorization code with PKCE, public clients, no client secret). The connect flow registers its own client; the redirect URI is the one Tama shows on the connect page. Scopes: contacts:read/write, campaigns:read/draft/send, suppressions:write, account:read. `account:write` (invite teammate, revoke invitation, change team member role) is not requested because it is admin-level.
 
 ## Known gaps
 

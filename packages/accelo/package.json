@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/accelo",
+  "name": "@tama/accelo",
   "description": "Accelo professional services automation: companies, contacts, issues (tickets), jobs (projects), tasks, activities, prospects, contracts, invoices, expenses, timers and webhooks.",
   "private": true,
   "type": "module",

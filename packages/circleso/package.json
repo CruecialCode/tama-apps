@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/circleso",
+  "name": "@tama/circleso",
   "description": "Manage a Circle community: members, spaces, posts, events, courses, access groups, tags, comments and more.",
   "private": true,
   "type": "module",

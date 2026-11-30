@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dripcel",
+  "name": "@tama/dripcel",
   "description": "SMS and email marketing with Dripcel: contacts, tags, campaigns, sends, replies, deliveries, sales and compliance checks.",
   "private": true,
   "type": "module",

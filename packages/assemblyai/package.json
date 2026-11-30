@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/assemblyai",
+  "name": "@tama/assemblyai",
   "description": "Transcribe audio with AssemblyAI: submit, fetch, list and delete transcripts, plus sentences, paragraphs, word search, subtitles and redacted audio.",
   "private": true,
   "type": "module",

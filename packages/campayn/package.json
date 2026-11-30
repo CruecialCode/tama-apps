@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/campayn",
+  "name": "@tama/campayn",
   "description": "Email marketing with Campayn: contact lists, contacts, signup forms, emails and email reports.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/reteno",
+  "name": "@tama/reteno",
   "description": "Contacts, segments, events, messages and analytics in Reteno, through Reteno's official MCP server.",
   "private": true,
   "type": "module",

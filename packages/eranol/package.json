@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/eranol",
+  "name": "@tama/eranol",
   "description": "Eranol FFmpeg video, audio and image processing, AI image generation and social publishing, through Eranol's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/extrovert",
+  "name": "@tama/extrovert",
   "description": "Manage Extrovert LinkedIn engagement: campaigns, prospects and lists, monitored topics, voices, styles and comment examples.",
   "private": true,
   "type": "module",

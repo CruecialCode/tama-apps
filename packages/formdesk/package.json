@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/formdesk",
+  "name": "@tama/formdesk",
   "description": "Formdesk online forms: forms, results, files, users, visitors and prefill tickets through the REST API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kobotoolbox",
+  "name": "@tama/kobotoolbox",
   "description": "Manage KoboToolbox survey projects, forms, submissions, exports, assets and users.",
   "private": true,
   "type": "module",

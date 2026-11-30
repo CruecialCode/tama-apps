@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/paychex",
+  "name": "@tama/paychex",
   "description": "Paychex Flex: companies, workers and worker communications from the Paychex API.",
   "private": true,
   "type": "module",

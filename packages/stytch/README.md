@@ -24,7 +24,7 @@ Auth:
   Test projects use `test.stytch.com`, which is not wired up; use a live
   project's credentials.
 - OAuth (`oauth`, MCP only): the server publishes RFC 8414 metadata and dynamic
-  client registration, so Executor registers its own client; no manual OAuth app
+  client registration, so Tama registers its own client; no manual OAuth app
   or redirect URI setup is needed. The token is for the MCP server, not the
   project API. Requested scopes: `openid email profile admin:projects
   manage:project_settings manage:project_data manage:api_keys:test`. Live API key

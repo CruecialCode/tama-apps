@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/twenty",
+  "name": "@tama/twenty",
   "description": "Twenty CRM: people, companies, opportunities, notes, tasks, custom objects and workspace metadata.",
   "private": true,
   "type": "module",

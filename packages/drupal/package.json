@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/drupal",
+  "name": "@tama/drupal",
   "description": "Content, taxonomy, users, media, comments and any other entity of a Drupal site through its core JSON:API.",
   "private": true,
   "type": "module",

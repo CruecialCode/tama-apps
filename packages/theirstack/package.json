@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/theirstack",
+  "name": "@tama/theirstack",
   "description": "Job postings, company and technographic data from TheirStack: search jobs and companies, technologies, buying intents, company lists, saved searches and webhooks.",
   "private": true,
   "type": "module",

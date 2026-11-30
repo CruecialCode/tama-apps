@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/signwell",
+  "name": "@tama/signwell",
   "description": "SignWell e-signatures: create, send, track and download documents, manage templates, bulk sends and webhooks.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pingboard",
+  "name": "@tama/pingboard",
   "description": "Pingboard org chart and employee directory: users, groups, departments, locations, statuses, custom fields and linked accounts.",
   "private": true,
   "type": "module",

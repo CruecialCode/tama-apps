@@ -37,7 +37,8 @@ const basecamp = defineProvider({
       signal,
       headers: {
         Authorization: `Bearer ${account.fields.access_token}`,
-        "User-Agent": "Executor (https://executor.sh)",
+        // TODO(release): add a Tama contact address to the User-Agent once one is on record.
+        "User-Agent": "Tama",
       },
     });
     const { identity } = await decodeJson(response, Identity);
@@ -67,7 +68,7 @@ export default defineApp(
               // Basecamp rejects requests without an identifying User-Agent.
               fetch: (input, init) => {
                 const headers = new Headers(init?.headers);
-                headers.set("User-Agent", "Executor (https://executor.sh)");
+                headers.set("User-Agent", "Tama");
                 return fetch(input, { ...init, headers });
               },
             }),

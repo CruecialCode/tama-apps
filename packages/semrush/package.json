@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/semrush",
+  "name": "@tama/semrush",
   "description": "Semrush SEO data (domain, keyword and backlink analytics) through the Standard API with an API key, or the official Semrush MCP server with OAuth.",
   "private": true,
   "type": "module",

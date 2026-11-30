@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mollie",
+  "name": "@tama/mollie",
   "description": "Payments, refunds, customers, subscriptions, payment links, settlements, balances and the rest of the Mollie API.",
   "private": true,
   "type": "module",

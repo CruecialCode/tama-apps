@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/headout",
+  "name": "@tama/headout",
   "description": "Search Headout tours, attractions and experiences by query or collection, through Headout's official public MCP server.",
   "private": true,
   "type": "module",

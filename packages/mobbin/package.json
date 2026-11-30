@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mobbin",
+  "name": "@tama/mobbin",
   "description": "Search Mobbin's library of real-world app screens and flows, through Mobbin's official MCP server.",
   "private": true,
   "type": "module",

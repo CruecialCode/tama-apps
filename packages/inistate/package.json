@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/inistate",
+  "name": "@tama/inistate",
   "description": "Workflow modules, entries, activities, history and files in Inistate workspaces, through Inistate's official MCP server.",
   "private": true,
   "type": "module",

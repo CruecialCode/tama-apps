@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/perplexity",
+  "name": "@tama/perplexity",
   "description": "Web-grounded AI from Perplexity: Sonar chat, search, agents, embeddings, skills and models.",
   "private": true,
   "type": "module",

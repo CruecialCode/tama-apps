@@ -15,7 +15,7 @@ is the primary and more complete surface. Mutations require approval.
 - OAuth 2.0 (authorization code with PKCE, client secret in the POST body): register
   an app on the same page under App Clients, then enter its client ID and secret on
   the connect page. Buffer requires an exact, HTTPS redirect URI registered on the
-  client; use the redirect URI Executor shows. Scopes requested: `offline_access`,
+  client; use the redirect URI Tama shows. Scopes requested: `offline_access`,
   `account`, `posts`, `ideas` and `snippets` read/write. Refresh tokens rotate.
 
 ## Known gaps

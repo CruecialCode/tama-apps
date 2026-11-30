@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/browseruse",
+  "name": "@tama/browseruse",
   "description": "Run Browser Use Cloud browser agents, sessions, raw browsers, profiles and workspaces.",
   "private": true,
   "type": "module",

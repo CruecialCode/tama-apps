@@ -1,6 +1,6 @@
 # AI/ML API
 
-Exposes the AI/ML API (aimlapi.com), a single gateway to hundreds of AI models, as Executor tools: chat completions, the Responses API, Anthropic-style messages, embeddings, speech-to-text, text-to-speech, image generation and editing, video and audio generation, OCR, batches and decisions.
+Exposes the AI/ML API (aimlapi.com), a single gateway to hundreds of AI models, as Tama tools: chat completions, the Responses API, Anthropic-style messages, embeddings, speech-to-text, text-to-speech, image generation and editing, video and audio generation, OCR, batches and decisions.
 
 ## Interface
 

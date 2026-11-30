@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/crowdstrike",
+  "name": "@tama/crowdstrike",
   "description": "CrowdStrike Falcon: hosts, alerts, detections, incidents, IOCs, threat intelligence, vulnerabilities, Real Time Response and Identity Protection.",
   "private": true,
   "type": "module",

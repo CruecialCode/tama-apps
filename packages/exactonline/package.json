@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/exactonline",
+  "name": "@tama/exactonline",
   "description": "Exact Online accounting and ERP: relations, contacts, items, sales and purchase documents, general ledger, journals, projects and employees.",
   "private": true,
   "type": "module",

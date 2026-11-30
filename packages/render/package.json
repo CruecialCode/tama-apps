@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/render",
+  "name": "@tama/render",
   "description": "Manage Render services, deploys, Postgres, key-value stores, environment variables, domains, jobs and projects.",
   "private": true,
   "type": "module",

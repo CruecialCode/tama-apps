@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cal",
+  "name": "@tama/cal",
   "description": "Cal.com scheduling: bookings, event types, schedules, availability, calendars, teams, organizations and webhooks.",
   "private": true,
   "type": "module",

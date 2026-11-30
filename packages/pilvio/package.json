@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pilvio",
+  "name": "@tama/pilvio",
   "description": "Pilvio cloud: virtual machines, block and object storage, networks, floating IPs, firewalls, load balancers and billing.",
   "private": true,
   "type": "module",

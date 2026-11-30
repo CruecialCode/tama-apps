@@ -23,7 +23,8 @@ import { icons } from "./icon.js";
 const api = "https://api.harvestapp.com/v2";
 const accountsUrl = "https://id.getharvest.com/api/v2/accounts";
 // Harvest rejects requests without a User-Agent.
-const userAgent = "Executor (https://executor.sh)";
+// TODO(release): add a Tama contact address to the User-Agent once one is on record.
+const userAgent = "Tama";
 
 const Me = object({ id: number(), first_name: string(), last_name: string(), email: string() });
 const Accounts = object({ accounts: array(object({ id: number(), product: string() })) });

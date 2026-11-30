@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ninety-io",
+  "name": "@tama/ninety-io",
   "description": "Run your EOS operating system in Ninety: to-dos, issues, rocks, milestones, scorecard, meetings, teams and users.",
   "private": true,
   "type": "module",

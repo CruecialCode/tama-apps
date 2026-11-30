@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/voiceflow",
+  "name": "@tama/voiceflow",
   "description": "Build, run and analyze Voiceflow AI agents: agents, playbooks, functions, tools, knowledge base, conversations, transcripts, tests and analytics.",
   "private": true,
   "type": "module",

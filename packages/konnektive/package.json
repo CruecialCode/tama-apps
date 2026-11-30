@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/konnektive",
+  "name": "@tama/konnektive",
   "description": "Konnektive CRM: orders, customers, transactions, subscriptions, products, campaigns, gateways, coupons, club members, affiliates and reports.",
   "private": true,
   "type": "module",

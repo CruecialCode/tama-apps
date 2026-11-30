@@ -11,12 +11,12 @@ Tasks, folders, projects, spaces, comments, attachments, timelogs, custom fields
 Wrike hosts each account in one data center, and every call must go to `https://<host>/api/v4`; the wrong host answers 401.
 
 - **Permanent token accounts** enter a `host` next to the token: the host shown in the browser address bar when you open Wrike (`www.wrike.com`, `app-eu.wrike.com`, `app-us2.wrike.com`, ...). Tools and the health check use that host. Only `*.wrike.com` hosts are accepted.
-- **OAuth accounts are fixed to `www.wrike.com`.** Wrike's token response names the account's host, but Executor keeps only the access token of an OAuth grant, so the host cannot be read back. An EU or US2 account that signs in with OAuth fails the health check with a message pointing at the permanent token. Use a permanent token for those accounts.
+- **OAuth accounts are fixed to `www.wrike.com`.** Wrike's token response names the account's host, but Tama keeps only the access token of an OAuth grant, so the host cannot be read back. An EU or US2 account that signs in with OAuth fails the health check with a message pointing at the permanent token. Use a permanent token for those accounts.
 
 ## Auth
 
 - **Permanent access token** (`token`): in Wrike, open Apps & Integrations, then API, create an app and generate a permanent token. Enter the token and your Wrike host. Sent as a bearer token.
-- **OAuth 2.0** (`oauth`, `www.wrike.com` accounts only): create an API app at https://www.wrike.com/frontend/apps/index.html#/api, add Executor's redirect URI shown on the connect page, and enter the client ID and secret. Authorization at `login.wrike.com/oauth2/authorize/v4`, client credentials sent in the token request body, scopes comma separated. Access tokens last one hour; Executor refreshes them (Wrike's refresh docs are inconsistent about login.wrike.com versus the host, not verified live).
+- **OAuth 2.0** (`oauth`, `www.wrike.com` accounts only): create an API app at https://www.wrike.com/frontend/apps/index.html#/api, add Tama's redirect URI shown on the connect page, and enter the client ID and secret. Authorization at `login.wrike.com/oauth2/authorize/v4`, client credentials sent in the token request body, scopes comma separated. Access tokens last one hour; Tama refreshes them (Wrike's refresh docs are inconsistent about login.wrike.com versus the host, not verified live).
 
 ### Scopes
 

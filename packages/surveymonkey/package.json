@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/surveymonkey",
+  "name": "@tama/surveymonkey",
   "description": "Surveys, collectors and responses, through SurveyMonkey's official remote MCP server.",
   "private": true,
   "type": "module",

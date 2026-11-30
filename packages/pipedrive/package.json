@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pipedrive",
+  "name": "@tama/pipedrive",
   "description": "Deals, persons, organizations, leads, activities, pipelines, products and the rest of the Pipedrive CRM REST API.",
   "private": true,
   "type": "module",

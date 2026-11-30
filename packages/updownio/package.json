@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/updownio",
+  "name": "@tama/updownio",
   "description": "Updown.io website monitoring: checks, downtimes, metrics, alert recipients, status pages and monitoring node IPs.",
   "private": true,
   "type": "module",

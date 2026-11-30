@@ -6,7 +6,7 @@ Moz SEO data (site metrics, links, keywords, rankings) and Moz Local (business l
 
 **Auth**
 - API key: your Moz API key from https://moz.com/api/dashboard, sent as `Authorization: Bearer <key>`. The same key works on both endpoints.
-- OAuth: the servers support dynamic client registration (scope `mcp`, PKCE S256), discovered from `https://api.moz.com`. Executor registers the client itself; no OAuth app to create, and the redirect URI is Executor's own.
+- OAuth: the servers support dynamic client registration (scope `mcp`, PKCE S256), discovered from `https://api.moz.com`. Tama registers the client itself; no OAuth app to create, and the redirect URI is Tama's own.
 
 **Health check:** Moz's servers accept any bearer string at `initialize` and `tools/list`, so the generic MCP check would pass for a bogus key. The account check instead makes one read-only `tools/call` (`DataGlobalTopDomainList` on `data`) and fails when the reply says "Missing or invalid authentication" (or the HTTP status is 401/403).
 

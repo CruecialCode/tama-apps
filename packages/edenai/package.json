@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/edenai",
+  "name": "@tama/edenai",
   "description": "Run Eden AI's expert models across providers for OCR, web search, speech, translation and more, through Eden AI's official MCP server.",
   "private": true,
   "type": "module",

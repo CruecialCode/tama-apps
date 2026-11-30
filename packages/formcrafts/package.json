@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/formcrafts",
+  "name": "@tama/formcrafts",
   "description": "Read Formcrafts workspaces, forms, form responses and uploaded files.",
   "private": true,
   "type": "module",

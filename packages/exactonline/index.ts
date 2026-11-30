@@ -18,7 +18,7 @@ import { always } from "apps/operations/approval";
 import { icons } from "./icon.js";
 
 // Exact Online runs one site per country, each with its own sign-in and API host.
-// Executor declares OAuth endpoints as static strings, so each country is its own sign-in method.
+// Tama declares OAuth endpoints as static strings, so each country is its own sign-in method.
 const regions = {
   nl: ["Netherlands (.nl)", "nl"],
   com: ["International (.com)", "com"],

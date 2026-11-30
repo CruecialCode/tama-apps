@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wati",
+  "name": "@tama/wati",
   "description": "Wati WhatsApp Business through Wati's official remote MCP server (OAuth) plus hand-written legacy API tools (access token).",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/algodocs",
+  "name": "@tama/algodocs",
   "description": "AlgoDocs document data extraction: list extractors and folders, upload documents by URL, base64 or inline, and read the extracted data.",
   "private": true,
   "type": "module",

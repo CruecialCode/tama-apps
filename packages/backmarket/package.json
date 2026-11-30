@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/backmarket",
+  "name": "@tama/backmarket",
   "description": "Manage a Back Market seller account: listings, orders, buyback, shipping, after-sales care and competitor pricing.",
   "private": true,
   "type": "module",

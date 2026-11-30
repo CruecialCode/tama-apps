@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/whautomate",
+  "name": "@tama/whautomate",
   "description": "Contacts, clients, appointments, classes, services, staff, segments, broadcasts and WhatsApp, Instagram, Messenger and Telegram messages in Whautomate.",
   "private": true,
   "type": "module",

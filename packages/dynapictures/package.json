@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dynapictures",
+  "name": "@tama/dynapictures",
   "description": "Generate personalized images and PDFs from DynaPictures templates, run AI image generation, and manage workspaces, media assets and webhooks.",
   "private": true,
   "type": "module",

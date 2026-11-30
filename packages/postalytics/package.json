@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/postalytics",
+  "name": "@tama/postalytics",
   "description": "Direct mail automation with Postalytics: campaigns, templates, contact lists, flows, triggered sends, suppression lists, webhooks and accounts.",
   "private": true,
   "type": "module",

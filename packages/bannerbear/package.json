@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bannerbear",
+  "name": "@tama/bannerbear",
   "description": "Generate images, videos, PDFs and animations from templates with Bannerbear: templates, renders, tools, workflows, webhooks and assets.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/agentline",
+  "name": "@tama/agentline",
   "description": "Give AI agents real phone numbers: agents, numbers, calls, transcripts, SMS and webhooks with AgentLine.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/imgbb",
+  "name": "@tama/imgbb",
   "description": "Upload images to ImgBB and get hosted, thumbnail and delete links back.",
   "private": true,
   "type": "module",

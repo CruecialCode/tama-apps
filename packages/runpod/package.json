@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/runpod",
+  "name": "@tama/runpod",
   "description": "Manage Runpod GPU cloud: pods, serverless endpoints, templates, network volumes, container registry auth and billing.",
   "private": true,
   "type": "module",

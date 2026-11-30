@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/insightly",
+  "name": "@tama/insightly",
   "description": "Insightly CRM: contacts, organizations, leads, opportunities, projects, tasks, events, notes, products, quotes and custom objects.",
   "private": true,
   "type": "module",

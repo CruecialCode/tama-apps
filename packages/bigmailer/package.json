@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bigmailer",
+  "name": "@tama/bigmailer",
   "description": "Email marketing with BigMailer: brands, contacts, lists, fields, templates, senders, bulk, transactional and automation campaigns, suppressions, webhooks and users.",
   "private": true,
   "type": "module",

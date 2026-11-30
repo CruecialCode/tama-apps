@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/slite",
+  "name": "@tama/slite",
   "description": "Search, read, create and update notes in your Slite knowledge base, and ask questions of it.",
   "private": true,
   "type": "module",

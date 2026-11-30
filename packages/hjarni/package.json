@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hjarni",
+  "name": "@tama/hjarni",
   "description": "Read and write Hjarni notes, folders and tags: search, create, edit, link, move, archive and restore notes in your Markdown knowledge base.",
   "private": true,
   "type": "module",

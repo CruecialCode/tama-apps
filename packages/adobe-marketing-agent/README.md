@@ -17,15 +17,17 @@ Auth:
 
 **Connect limitation.** Adobe's registration endpoint accepts only an allowlist
 of redirect URIs. Registration with `http://127.0.0.1:4399/api/oauth/callback`
-(the local Executor callback) succeeds, but `https://` callbacks, including
-`https://executor.sh/_executor/auth/callback` and
-`https://app.executor.sh/_executor/auth/callback`, return
-`400 invalid_redirect_uri`. Hosted Executor's https callback is therefore
-expected to be refused unless Adobe allowlists it, so connecting on hosted
-Executor is not verified and is likely to fail. Adobe's community reports the
-same behaviour for its Analytics/CJA MCP servers; their workaround is an OAuth
-credential created in the Adobe Developer Console with the custom redirect URI,
-which Executor's connect page can take as a user-supplied client. No full OAuth
+(a local server's callback) succeeds, but the `https://` callbacks tried
+return `400 invalid_redirect_uri`. A hosted Tama server registers
+`/api/oauth/callback` on its own address (for example
+`https://<your-tama-server>/api/oauth/callback`), so its registration is
+expected to be refused unless Adobe allowlists that URI, and connecting on a
+hosted Tama server is not verified and is likely to fail. Adobe's community
+reports the same behaviour for its Analytics/CJA MCP servers; their workaround
+is an OAuth credential created in the Adobe Developer Console with the custom
+redirect URI (the one the connect page shows: `/api/oauth/callback` on the Tama
+server's address, unless its operator set `EXECUTOR_OAUTH_CALLBACK_URL`), which
+Tama's connect page can take as a user-supplied client. No full OAuth
 connect (sign-in and token exchange) was tested, only the metadata, the
 unauthenticated probe and loopback registration.
 

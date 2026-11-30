@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lever",
+  "name": "@tama/lever",
   "description": "Recruiting with Lever: opportunities, postings, interviews, feedback, notes, offers, requisitions, stages, users and webhooks.",
   "private": true,
   "type": "module",

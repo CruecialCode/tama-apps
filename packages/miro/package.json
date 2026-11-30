@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/miro",
+  "name": "@tama/miro",
   "description": "Miro boards, items, sticky notes, shapes, connectors, tags, members, teams and organization APIs.",
   "private": true,
   "type": "module",

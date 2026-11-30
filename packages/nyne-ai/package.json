@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/nyne-ai",
+  "name": "@tama/nyne-ai",
   "description": "People and company data from Nyne.ai: person and company search, enrichment, email and phone finding, social intelligence and AI research.",
   "private": true,
   "type": "module",

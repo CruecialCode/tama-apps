@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tailscale",
+  "name": "@tama/tailscale",
   "description": "Manage a Tailscale tailnet: devices, users, keys, ACL policy, DNS, settings, webhooks and logs.",
   "private": true,
   "type": "module",

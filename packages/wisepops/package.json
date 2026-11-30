@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wisepops",
+  "name": "@tama/wisepops",
   "description": "Read Wisepops popup performance and collected contacts, manage webhooks and process data-privacy deletions.",
   "private": true,
   "type": "module",

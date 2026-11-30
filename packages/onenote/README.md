@@ -20,8 +20,8 @@ commit.
 OAuth 2.0 (Microsoft Entra, v2 endpoint, using the multi-tenant `common` authorize and token URLs
 declared explicitly, because that authority's discovery document advertises a templated
 `{tenantid}` issuer; client authentication is `client_secret_post`). Register an app in the Entra admin center
-(App registrations), add a Web redirect URI matching the one Executor shows on the connect page,
-create a client secret, and enter the client ID and secret in Executor. Scopes: `offline_access`,
+(App registrations), add a Web redirect URI matching the one Tama shows on the connect page,
+create a client secret, and enter the client ID and secret in Tama. Scopes: `offline_access`,
 `User.Read`, `Notes.ReadWrite.All`. Microsoft's permissions reference lists `Notes.ReadWrite.All` (delegated) as
 not requiring admin consent, though a tenant may restrict user consent. It does not state whether
 `Notes.ReadWrite.All` is available for personal Microsoft accounts (`Notes.Read` and

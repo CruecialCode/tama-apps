@@ -8,7 +8,7 @@ Official remote MCP server. Blackbaud publishes no public OpenAPI document for t
 
 ## Auth
 
-OAuth 2.0 authorization code with PKCE (S256), `mcp:tools` scope. Blackbaud's OAuth server (`https://app.blackbaud.com/oauth/authorize`, `https://oauth2.sky.blackbaud.com/token`) has no dynamic client registration, so create an application at https://developer.blackbaud.com/apps, add Executor's redirect URI shown on the connect page to it, and paste its application ID and secret as the OAuth client. The Blackbaud environment's admin may need to enable the connector in the Blackbaud Marketplace first; data access follows the signed-in user's Blackbaud permissions.
+OAuth 2.0 authorization code with PKCE (S256), `mcp:tools` scope. Blackbaud's OAuth server (`https://app.blackbaud.com/oauth/authorize`, `https://oauth2.sky.blackbaud.com/token`) has no dynamic client registration, so create an application at https://developer.blackbaud.com/apps, add Tama's redirect URI shown on the connect page to it, and paste its application ID and secret as the OAuth client. The Blackbaud environment's admin may need to enable the connector in the Blackbaud Marketplace first; data access follows the signed-in user's Blackbaud permissions.
 
 ## Known gaps
 

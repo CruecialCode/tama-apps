@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/checkvist",
+  "name": "@tama/checkvist",
   "description": "Manage Checkvist outlines: lists, tasks, tags, due dates, repeats and notes.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/placid",
+  "name": "@tama/placid",
   "description": "Placid creative automation: generate images, PDFs and videos from templates, and manage templates, collections and fonts.",
   "private": true,
   "type": "module",

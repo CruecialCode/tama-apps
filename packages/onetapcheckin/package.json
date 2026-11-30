@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/onetapcheckin",
+  "name": "@tama/onetapcheckin",
   "description": "Manage OneTapCheckIn lists, profiles, participants, passports, links, alerts and organization data.",
   "private": true,
   "type": "module",

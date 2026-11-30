@@ -8,7 +8,7 @@ Hand-written tools over the Gender API v2 REST API (`https://gender-api.com/v2`,
 
 The tool paths follow the v2 API docs page, which uses `POST /v2/gender` for every name and email lookup (arrays for batch). The vendor's OpenAPI document (https://gender-api.com/openapi/openapi.yml) disagrees: it uses `/gender/by-first-name`, `/gender/by-full-name`, `/gender/by-email-address` and `-multiple` variants. The docs page was followed; the paths could not be confirmed against a live token.
 
-The vendor publishes an OpenAPI document at https://gender-api.com/openapi/openapi.yml, but the Executor OpenAPI compiler rejects it as an invalid definition, so the tools are written by hand. The vendor also runs a remote MCP server at `https://mcp.gender-api.com`; it only accepts a bearer token, so its tool list could not be inspected without credentials and it is not mounted.
+The vendor publishes an OpenAPI document at https://gender-api.com/openapi/openapi.yml, but the Tama OpenAPI compiler rejects it as an invalid definition, so the tools are written by hand. The vendor also runs a remote MCP server at `https://mcp.gender-api.com`; it only accepts a bearer token, so its tool list could not be inspected without credentials and it is not mounted.
 
 ## Auth
 

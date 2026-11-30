@@ -8,7 +8,7 @@ Dart's official hosted MCP server, `https://mcp.dartai.com/mcp` (setup: https://
 
 ## Auth
 
-- OAuth: the server publishes OAuth metadata with dynamic client registration and PKCE (scopes `read`, `write`), so no OAuth app needs to be created. Approve on Dart's consent page; the redirect URI is the one Executor shows on the connect page.
+- OAuth: the server publishes OAuth metadata with dynamic client registration and PKCE (scopes `read`, `write`), so no OAuth app needs to be created. Approve on Dart's consent page; the redirect URI is the one Tama shows on the connect page.
 - Token: a personal token from https://app.dartai.com/?settings=account, or a custom agent's token (agent menu, "Authentication token"; changes then appear as made by the agent). Sent as `Authorization: Bearer`. Dart's help center only documents the token via `mcp-remote` with a `DART_TOKEN` env var and never shows the header; a call with a bogus bearer returns `Invalid token.` from the Dart API (so the header is read as a token), but acceptance of a real token was not verified with a live credential.
 
 ## Known gaps

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/neutrino",
+  "name": "@tama/neutrino",
   "description": "Neutrino API: general-purpose validation, geolocation, telephony, security, web content and imaging APIs.",
   "private": true,
   "type": "module",

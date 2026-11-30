@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/imagior",
+  "name": "@tama/imagior",
   "description": "Generate images from Imagior design templates, inspect templates and their elements, and check remaining credits.",
   "private": true,
   "type": "module",

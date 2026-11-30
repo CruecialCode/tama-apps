@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/needle",
+  "name": "@tama/needle",
   "description": "Manage Needle RAG collections, files and connectors, and run semantic search over your documents.",
   "private": true,
   "type": "module",

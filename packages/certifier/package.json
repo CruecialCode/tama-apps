@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/certifier",
+  "name": "@tama/certifier",
   "description": "Certifier digital credentials: create, issue, send and search certificates and badges, manage groups and design templates, through Certifier's official remote MCP server.",
   "private": true,
   "type": "module",

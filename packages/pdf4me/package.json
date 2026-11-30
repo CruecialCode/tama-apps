@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pdf4me",
+  "name": "@tama/pdf4me",
   "description": "Convert, merge, split, secure and extract data from PDF, Word, Excel and image files with PDF4me.",
   "private": true,
   "type": "module",

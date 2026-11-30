@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hover",
+  "name": "@tama/hover",
   "description": "Hover 3D property models: jobs, capture requests, measurements, images, webhooks, wallets and users.",
   "private": true,
   "type": "module",

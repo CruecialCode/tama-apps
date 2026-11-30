@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/linear",
+  "name": "@tama/linear",
   "description": "Issues, projects, cycles, teams and comments through Linear's MCP server, plus its GraphQL API for API-key accounts.",
   "private": true,
   "type": "module",

@@ -1,6 +1,7 @@
-// Builds the catalog feed Executor's Add app page reads: one index of the packages listed in
+// Builds the catalog feed Tama's Add app page reads: one index of the packages listed in
 // catalog/apps.json (in that order), each package's source files, and its icons as files. Serve the output directory from any static host
-// and point EXECUTOR_CATALOG_URL at its index.json.
+// (.github/workflows/pages.yml deploys it to this repository's GitHub Pages site) and point the Tama server's
+// EXECUTOR_CATALOG_URL setting at its index.json.
 // Usage: bun scripts/feed.ts [--out <dir>]   (default .local/feed; Bun resolves the packages'
 // "./icon.js" imports to their .ts files, which Node does not.)
 //
@@ -105,7 +106,7 @@ for (const { id, category } of listings) {
       description?: string;
       executor?: { title?: string };
     };
-    if (manifest.name !== `@executor.sh/${id}`) throw new Error(`package.json name is ${manifest.name}`);
+    if (manifest.name !== `@tama/${id}`) throw new Error(`package.json name is ${manifest.name}`);
     const title = manifest.executor?.title;
     if (!title) throw new Error("package.json has no executor.title");
     const paths = files(dir).sort();

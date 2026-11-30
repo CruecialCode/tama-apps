@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ambee",
+  "name": "@tama/ambee",
   "description": "Hyperlocal environmental data from Ambee: air quality, pollen, weather, wildfires and fire risk, natural disasters, influenza-like illness forecasts, elevation and geocoding.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/erpnext",
+  "name": "@tama/erpnext",
   "description": "ERPNext (Frappe) customers, suppliers, items, sales and purchase documents, accounting, stock, HR and projects through the Frappe REST API.",
   "private": true,
   "type": "module",

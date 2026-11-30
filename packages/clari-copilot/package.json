@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clari-copilot",
+  "name": "@tama/clari-copilot",
   "description": "Clari Copilot: calls, call details, scorecards, topics, users and CRM accounts, contacts and deals, through the Clari Copilot REST API.",
   "private": true,
   "type": "module",

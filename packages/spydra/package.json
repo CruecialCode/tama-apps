@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/spydra",
+  "name": "@tama/spydra",
   "description": "Manage Spydra OpenRWA token stores: assets, tokens, token sales, investors, investments, payouts and chains.",
   "private": true,
   "type": "module",

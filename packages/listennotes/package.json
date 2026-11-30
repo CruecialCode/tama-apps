@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/listennotes",
+  "name": "@tama/listennotes",
   "description": "Search podcasts and episodes, browse the directory, and manage playlists with the Listen Notes API.",
   "private": true,
   "type": "module",

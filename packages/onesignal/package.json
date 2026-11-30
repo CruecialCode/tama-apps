@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/onesignal",
+  "name": "@tama/onesignal",
   "description": "Send push notifications, email and SMS with OneSignal and manage apps, users, subscriptions, segments and live activities.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/talenthr",
+  "name": "@tama/talenthr",
   "description": "HR with TalentHR: employees, time off, job positions and applicants, assets, documents, surveys, time tracking and reports.",
   "private": true,
   "type": "module",

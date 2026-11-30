@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/onenote",
+  "name": "@tama/onenote",
   "description": "OneNote notebooks, section groups, sections and pages through Microsoft Graph.",
   "private": true,
   "type": "module",

@@ -17,7 +17,7 @@ apis.io are third-party and generated from the docs, so they are not used).
 - **Secret API key**: copy it from <https://wakatime.com/settings/api-key>. Sent as
   HTTP Basic (`base64(key)`), as WakaTime documents.
 - **OAuth 2.0**: create an app at <https://wakatime.com/apps> and enter its client
-  id and secret on the connect page. Add Executor's callback URL as the app's
+  id and secret on the connect page. Add Tama's callback URL as the app's
   redirect URI. Scopes requested: `email`, `read_summaries`, `read_stats`,
   `read_goals`, `read_orgs`, `read_private_leaderboards`, `read_heartbeats`,
   `write_heartbeats`. Tokens last 365 days; refresh tokens are supported.

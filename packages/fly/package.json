@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fly",
+  "name": "@tama/fly",
   "description": "Run apps on Fly.io: apps, Machines, volumes, secrets, certificates, IPs and Postgres via the Machines API.",
   "private": true,
   "type": "module",

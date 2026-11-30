@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/datarobot",
+  "name": "@tama/datarobot",
   "description": "DataRobot machine learning platform: projects, models, datasets, deployments, predictions, monitoring, registry and governance.",
   "private": true,
   "type": "module",

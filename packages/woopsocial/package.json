@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/woopsocial",
+  "name": "@tama/woopsocial",
   "description": "Schedule and publish social media posts with WoopSocial: posts, projects, social accounts, media and webhooks.",
   "private": true,
   "type": "module",

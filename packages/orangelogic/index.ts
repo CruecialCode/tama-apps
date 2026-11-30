@@ -25,7 +25,7 @@ type Fields = { host: string; clientId: string; clientSecret: string };
 
 // OrangeDAM is hosted per customer (https://<environment>.orangelogic.com), so the host is part of the account.
 // The provider declares `hosts: ["*.orangelogic.com"]`, so credentials reach app code only as handles that
-// Executor substitutes on requests to Orange Logic cloud hosts. Every request is built from the validated origin.
+// Tama substitutes on requests to Orange Logic cloud hosts. Every request is built from the validated origin.
 function originOf(raw: string): string {
   const text = raw.trim();
   let url: URL;

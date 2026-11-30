@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/honeycomb",
+  "name": "@tama/honeycomb",
   "description": "Honeycomb observability: datasets, queries, boards, SLOs, triggers, markers and API keys, plus Honeycomb's MCP server.",
   "private": true,
   "type": "module",

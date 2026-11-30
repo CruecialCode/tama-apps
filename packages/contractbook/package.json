@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/contractbook",
+  "name": "@tama/contractbook",
   "description": "Create, send and sign contracts with Contractbook: documents, templates, spaces, automations and file uploads.",
   "private": true,
   "type": "module",

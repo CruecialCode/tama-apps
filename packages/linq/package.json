@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/linq",
+  "name": "@tama/linq",
   "description": "Send and manage iMessage, RCS and SMS conversations with the Linq Partner API: chats, messages, attachments, phone numbers, webhooks and payments.",
   "private": true,
   "type": "module",

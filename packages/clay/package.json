@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clay",
+  "name": "@tama/clay",
   "description": "Run Clay routines, searches, table queries and workflow-run queries through the Clay public API, plus research and enrichment through Clay's MCP server.",
   "private": true,
   "type": "module",

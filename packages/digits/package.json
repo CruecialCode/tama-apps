@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/digits",
+  "name": "@tama/digits",
   "description": "Digits accounting ledger, transactions and reports, through Digits' official MCP server.",
   "private": true,
   "type": "module",

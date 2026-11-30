@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tisane",
+  "name": "@tama/tisane",
   "description": "Analyze text with Tisane: problematic-content detection, sentiment, entities, topics, language detection, similarity, translation and language model lookups.",
   "private": true,
   "type": "module",

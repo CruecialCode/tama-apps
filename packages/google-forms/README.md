@@ -14,7 +14,7 @@ Requests go to `https://forms.googleapis.com`. Mutations require approval.
 
 **Auth:** OAuth 2.0 with your own Google OAuth client (Google has no dynamic client registration).
 In the Google Cloud console, enable the Google Forms API, configure the OAuth consent screen, and
-create an OAuth client ID of type "Web application". Add the redirect URI shown on Executor's
+create an OAuth client ID of type "Web application". Add the redirect URI shown on Tama's
 connect page to the client's authorized redirect URIs, then paste the client ID and secret into the
 connect page. Scopes requested: `forms.body` and `forms.responses.readonly` (plus `openid email
 profile` to identify the account); the app asks for offline access so it receives a refresh token.

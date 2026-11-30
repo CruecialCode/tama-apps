@@ -6,4 +6,4 @@ Typecast AI voice platform: text to speech (including streaming and word/charact
 
 **Auth:** API key (`X-API-KEY` header). Create one in the Typecast API console at https://studio.typecast.ai/developers/api. Typecast offers no user-created OAuth apps. The health check reads `/v1/users/me/subscription`.
 
-**Known gaps:** The spec also lists a Bearer JWT scheme used by Typecast's own web app; it is not offered. Binary audio responses depend on how Executor handles non-JSON bodies.
+**Known gaps:** The spec also lists a Bearer JWT scheme used by Typecast's own web app; it is not offered. Binary audio responses depend on how Tama handles non-JSON bodies.

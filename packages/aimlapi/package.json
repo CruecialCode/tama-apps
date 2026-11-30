@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/aimlapi",
+  "name": "@tama/aimlapi",
   "description": "AI/ML API: one API for hundreds of AI models, covering chat, responses, embeddings, images, speech, video, audio, OCR and batches.",
   "private": true,
   "type": "module",

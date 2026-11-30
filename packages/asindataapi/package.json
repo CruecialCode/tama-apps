@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/asindataapi",
+  "name": "@tama/asindataapi",
   "description": "Real-time Amazon product data from ASIN Data API: product details, offers, category listings and keyword search across Amazon marketplaces, plus account credit usage.",
   "private": true,
   "type": "module",

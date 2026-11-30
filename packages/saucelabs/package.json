@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/saucelabs",
+  "name": "@tama/saucelabs",
   "description": "Sauce Labs: test jobs, builds, real devices, Sauce Connect tunnels, app storage, teams, users, usage and Insights analytics.",
   "private": true,
   "type": "module",

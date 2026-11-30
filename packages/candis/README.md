@@ -8,7 +8,7 @@ OpenAPI, 27 operations, all on `https://api.candis.io`. Candis publishes no comb
 
 ## Auth
 
-OAuth 2.0 authorization code flow (the only method Candis offers). Create credentials in the Candis app under Settings > Candis API > Credentials > Generate new, and add the Executor callback as one of the redirect URLs (up to 5 allowed). The client secret is shown only once. Endpoints come from OIDC discovery of `https://id.my.candis.io/auth/realms/candis`; the client authenticates with HTTP Basic. Scopes requested: `offline_access` (long-lived refresh), `core_data` and `exports`.
+OAuth 2.0 authorization code flow (the only method Candis offers). Create credentials in the Candis app under Settings > Candis API > Credentials > Generate new, and add the Tama callback as one of the redirect URLs (up to 5 allowed). The client secret is shown only once. Endpoints come from OIDC discovery of `https://id.my.candis.io/auth/realms/candis`; the client authenticates with HTTP Basic. Scopes requested: `offline_access` (long-lived refresh), `core_data` and `exports`.
 
 ## Known gaps
 

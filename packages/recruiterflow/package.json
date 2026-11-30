@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/recruiterflow",
+  "name": "@tama/recruiterflow",
   "description": "Recruiting CRM and ATS: candidates, jobs, clients, contacts, pipelines, activities, notes and users.",
   "private": true,
   "type": "module",

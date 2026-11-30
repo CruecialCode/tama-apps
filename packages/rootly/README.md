@@ -11,7 +11,7 @@ OpenAPI, from the document Rootly publishes at https://rootly-heroku.s3.amazonaw
 Two methods, both sent as `Authorization: Bearer` to `api.rootly.com`.
 
 - API key: create one in Rootly under Organization dropdown > Organization Settings > API Keys (Global, Team or Personal).
-- OAuth 2.0: Rootly publishes metadata at https://rootly.com/.well-known/oauth-authorization-server (authorization `https://rootly.com/oauth/authorize`, token `https://rootly.com/oauth/token`). Create an OAuth app under Organization Settings > OAuth Applications, or register a client through the dynamic registration endpoint (`https://rootly.com/oauth/register`, RFC 7591). Set the app's redirect URI to the callback URL shown on Executor's connect page. The requested scope is `all`, Rootly's non-admin scope covering the incident and on-call APIs the tools use; narrower `ir.*` and `oc.*` scopes exist if you want to restrict it.
+- OAuth 2.0: Rootly publishes metadata at https://rootly.com/.well-known/oauth-authorization-server (authorization `https://rootly.com/oauth/authorize`, token `https://rootly.com/oauth/token`). Create an OAuth app under Organization Settings > OAuth Applications, or register a client through the dynamic registration endpoint (`https://rootly.com/oauth/register`, RFC 7591). Set the app's redirect URI to the callback URL shown on Tama's connect page. The requested scope is `all`, Rootly's non-admin scope covering the incident and on-call APIs the tools use; narrower `ir.*` and `oc.*` scopes exist if you want to restrict it.
 
 Credentials also go to `rootly.com`, which hosts the OAuth token endpoint.
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bigdata",
+  "name": "@tama/bigdata",
   "description": "Financial news, transcripts, filings and entity research from Bigdata.com, through Bigdata.com's official MCP server.",
   "private": true,
   "type": "module",

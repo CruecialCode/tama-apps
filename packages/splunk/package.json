@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/splunk",
+  "name": "@tama/splunk",
   "description": "Run Splunk searches and manage saved searches, indexes, apps, users, roles, KV store collections and inputs on a Splunk Enterprise or Splunk Cloud Platform instance.",
   "private": true,
   "type": "module",

@@ -1,6 +1,6 @@
 # Retell AI
 
-Build and manage Retell AI voice agents from Executor: agents, phone and web calls, phone numbers, Retell LLMs, conversation flows, knowledge bases, voices, batch calls, chat and tests.
+Build and manage Retell AI voice agents from Tama: agents, phone and web calls, phone numbers, Retell LLMs, conversation flows, knowledge bases, voices, batch calls, chat and tests.
 
 **Interface:** OpenAPI, Retell's official document at https://docs.retellai.com/openapi.yaml (server `https://api.retellai.com`). Every mutation asks for approval; read-only search and list endpoints that Retell exposes as POST (list agents, chats, calls, contacts, community voices, app tool schema) do not.
 

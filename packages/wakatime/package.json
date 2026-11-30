@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wakatime",
+  "name": "@tama/wakatime",
   "description": "Coding time summaries, stats, durations, heartbeats, goals, projects, organizations and leaderboards from WakaTime.",
   "private": true,
   "type": "module",

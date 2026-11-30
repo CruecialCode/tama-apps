@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-analytics",
+  "name": "@tama/google-analytics",
   "description": "Google Analytics 4 reports, realtime data, audience exports, and property administration.",
   "private": true,
   "type": "module",

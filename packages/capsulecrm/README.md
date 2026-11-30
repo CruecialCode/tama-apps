@@ -17,7 +17,7 @@ Auth:
 - OAuth (`oauth`): Capsule publishes no metadata or dynamic registration, so create an OAuth
   app at `https://developer.capsulecrm.com/clients/new` (the developer site, GitHub login; the
   app is created there, not per subdomain, as a web application so it gets a client secret) and enter its client ID and secret on the connect page. Set the app's redirect URI to
-  Executor's redirect URI shown on the connect page; it must match exactly. Scopes requested:
+  Tama's redirect URI shown on the connect page; it must match exactly. Scopes requested:
   `read write` (the `user_preference` scope is not requested).
 
 Approvals: every mutation asks for approval.

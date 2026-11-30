@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/aweber",
+  "name": "@tama/aweber",
   "description": "AWeber email marketing through AWeber's official remote MCP server: lists, subscribers, tags, custom fields, segments, broadcasts and stats.",
   "private": true,
   "type": "module",

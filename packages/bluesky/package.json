@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bluesky",
+  "name": "@tama/bluesky",
   "description": "Bluesky and the AT Protocol: read feeds and profiles, post, like, follow, manage lists, send chat messages and run repo and moderation calls.",
   "private": true,
   "type": "module",

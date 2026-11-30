@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/asyncinterview",
+  "name": "@tama/asyncinterview",
   "description": "List, update and delete Async Interview jobs and list candidate interview responses.",
   "private": true,
   "type": "module",

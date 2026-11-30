@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/workday",
+  "name": "@tama/workday",
   "description": "Workday workers, supervisory organizations, custom reports and any REST endpoint for a tenant.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/securitytrails",
+  "name": "@tama/securitytrails",
   "description": "Domain, DNS, WHOIS, subdomain, SSL and IP intelligence from SecurityTrails, plus Attack Surface Intelligence projects and assets.",
   "private": true,
   "type": "module",

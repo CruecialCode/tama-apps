@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailercloud",
+  "name": "@tama/mailercloud",
   "description": "Mailercloud email marketing: campaigns, contacts, lists, segments, tags, templates, webhooks, automations and transactional email.",
   "private": true,
   "type": "module",

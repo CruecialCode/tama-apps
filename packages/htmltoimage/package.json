@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/htmltoimage",
+  "name": "@tama/htmltoimage",
   "description": "Render HTML, CSS, public URLs and templates into PNG images or PDFs with html2img.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/quiltt",
+  "name": "@tama/quiltt",
   "description": "Quiltt financial data aggregation: Profiles, connections, accounts, transactions and statements.",
   "private": true,
   "type": "module",

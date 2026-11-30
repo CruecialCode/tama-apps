@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/timetastic",
+  "name": "@tama/timetastic",
   "description": "Manage Timetastic leave: absences, holidays, users, departments, leave types, allowances, locked dates and public holidays.",
   "private": true,
   "type": "module",

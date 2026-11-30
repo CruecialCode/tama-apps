@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/newrelic",
+  "name": "@tama/newrelic",
   "description": "Query telemetry with NRQL, manage alerts, entities, dashboards and accounts through New Relic's NerdGraph GraphQL API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/textrazor",
+  "name": "@tama/textrazor",
   "description": "TextRazor natural language processing: extract entities, topics, relations and more from text or URLs, classify content, and manage custom entity dictionaries and classifiers.",
   "private": true,
   "type": "module",

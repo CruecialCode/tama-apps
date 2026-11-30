@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ipinfoio",
+  "name": "@tama/ipinfoio",
   "description": "IP intelligence from IPinfo: geolocation, ASN, company, carrier, privacy and proxy detection, ranges, hosted domains and WHOIS.",
   "private": true,
   "type": "module",

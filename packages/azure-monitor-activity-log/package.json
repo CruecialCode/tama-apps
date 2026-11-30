@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/azure-monitor-activity-log",
+  "name": "@tama/azure-monitor-activity-log",
   "description": "Query Azure Monitor Activity Log events for a subscription or tenant and list event categories.",
   "private": true,
   "type": "module",

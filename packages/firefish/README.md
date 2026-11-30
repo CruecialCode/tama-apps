@@ -14,9 +14,9 @@ placements; v1.2 bookings; v1.0 elsewhere). Deprecated v1.0 job search/profile a
 
 **Auth:** OAuth 2.0 client credentials (no user sign-in). In Firefish, open API Settings and
 create a Custom API: it gives a Client ID and Client Secret and lets you grant scopes
-(Firefish Help Centre: "Firefish API Documentation"). Paste both on the Executor connect page.
+(Firefish Help Centre: "Firefish API Documentation"). Paste both on the Tama connect page.
 The token endpoint is `https://api.firefishsoftware.com/authorization/token`; tokens last about
-10 minutes and Executor renews them. Executor requests all 16 standard scopes (partner-only Behaviour scopes omitted)
+10 minutes and Tama renews them. Tama requests all 16 standard scopes (partner-only Behaviour scopes omitted)
 (`candidatesAPI-read/write`, `contactsAPI-read/write`, `companiesAPI-read/write`,
 `placementdetailsAPI-read/write`, `jobsAPI-read/write`, `actionsAPI-read`, `advertsAPI-read`,
 `commsAPI-readWrite`, `usersAPI-read`, `leadsAPI-readWrite`, `teamsAPI-read`), so grant all of them to the Custom API

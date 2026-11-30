@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/scavio",
+  "name": "@tama/scavio",
   "description": "Real-time search and structured data from Google, YouTube, TikTok, Instagram, X, retail and more, plus URL extraction, through Scavio's official MCP server.",
   "private": true,
   "type": "module",

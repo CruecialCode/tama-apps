@@ -11,4 +11,4 @@ Interface: OpenAPI 3, Getty's official document at https://api.gettyimages.com/s
 
 ## Known gaps
 
-- Getty requires the API key (the OAuth client id) on every call alongside the bearer token. The Executor OAuth flow does not expose the client id to tool calls, so no `oauth2` method is offered; paste a token instead. Getty access tokens are short lived, so reconnect when one expires.
+- Getty requires the API key (the OAuth client id) on every call alongside the bearer token. The Tama OAuth flow does not expose the client id to tool calls, so no `oauth2` method is offered; paste a token instead. Getty access tokens are short lived, so reconnect when one expires.

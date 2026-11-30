@@ -21,7 +21,7 @@ Regions: the analytics specs publish `/eu`, `/au` and `/ca` servers. An OAuth ac
 Official specs not mounted:
 
 - `contact_center_call_api.json`, `contact_center_agent_status_api.json`, `8x8_contact_center_dynamic_campaigns.json`: servers are per-tenant `vcc-*.8x8.com` / `odcc2.bell.ca` hosts (dozens of them), not `api.8x8.com`, so they need a different `hosts` list and a tenant host that is not known up front.
-- `contact-center-chat-gateway-v1.oas.yml`: same host and API key, but the Executor OpenAPI compiler rejects the YAML at its URL (`invalid_definition`). The Chat API v2 mount covers the same product; `contactcenter/8x8_contact_center_chat_api.json` is an older copy of it.
+- `contact-center-chat-gateway-v1.oas.yml`: same host and API key, but the Tama OpenAPI compiler rejects the YAML at its URL (`invalid_definition`). The Chat API v2 mount covers the same product; `contactcenter/8x8_contact_center_chat_api.json` is an older copy of it.
 - `work_analytics*.json`: every operation requires a bearer token (`bearerAuth`) while the spec only documents an `8x8-apikey` header; how that token is issued is not documented, so not mounted.
 - `quality_management_and_speech_analytics_api.json`, `cloud_storage_service_public_api.json`: bearer tokens with `{region}/{apiversion}` server variables and an unclear credential; not mounted.
 - Converse (`conversation`, `messaging`, `reporting`, `setup`, `bot_response`): hosted on `*.moobidesk.com` with their own credentials.

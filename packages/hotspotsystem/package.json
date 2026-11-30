@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hotspotsystem",
+  "name": "@tama/hotspotsystem",
   "description": "Read HotspotSystem Wi-Fi hotspot data: locations, customers, subscribers, vouchers and transactions.",
   "private": true,
   "type": "module",

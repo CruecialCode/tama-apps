@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chartly",
+  "name": "@tama/chartly",
   "description": "Render Chart.js configurations as PNG or SVG images with Chartly and create permanent shareable chart URLs.",
   "private": true,
   "type": "module",

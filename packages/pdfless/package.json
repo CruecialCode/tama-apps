@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pdfless",
+  "name": "@tama/pdfless",
   "description": "Generate PDF documents from Pdfless HTML/CSS templates and JSON data.",
   "private": true,
   "type": "module",

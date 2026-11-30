@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/minelead",
+  "name": "@tama/minelead",
   "description": "Find and verify professional emails with Minelead: domain search, find by name, verification, lead enrichment, buying intent, social email finder and disposable email detection.",
   "private": true,
   "type": "module",

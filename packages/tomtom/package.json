@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tomtom",
+  "name": "@tama/tomtom",
   "description": "TomTom location APIs: geocoding and search, routing and reachable range, map tiles, static images and copyrights.",
   "private": true,
   "type": "module",

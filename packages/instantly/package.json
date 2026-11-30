@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/instantly",
+  "name": "@tama/instantly",
   "description": "Instantly cold email outreach: campaigns, leads, sending accounts, emails, analytics and webhooks.",
   "private": true,
   "type": "module",

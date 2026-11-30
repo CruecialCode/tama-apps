@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/agenty",
+  "name": "@tama/agenty",
   "description": "Run Agenty web scraping and browser automation agents: agents, jobs, lists, inputs, schedules, workflows, connections and team users.",
   "private": true,
   "type": "module",

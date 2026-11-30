@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bandwidth",
+  "name": "@tama/bandwidth",
   "description": "Bandwidth messaging, voice, multi-factor authentication, number lookup, toll-free verification, 10DLC campaigns, accounts and applications.",
   "private": true,
   "type": "module",

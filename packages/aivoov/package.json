@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/aivoov",
+  "name": "@tama/aivoov",
   "description": "AiVOOV text-to-speech: list voices across 150+ languages and synthesize multi-voice speech audio.",
   "private": true,
   "type": "module",

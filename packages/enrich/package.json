@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/enrich",
+  "name": "@tama/enrich",
   "description": "Validate and find emails and phones, look up professional profiles, search leads and people, and manage credits with Enrich.",
   "private": true,
   "type": "module",

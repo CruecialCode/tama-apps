@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/countdownapi",
+  "name": "@tama/countdownapi",
   "description": "Countdown API by Traject Data: real-time eBay search results, product data, reviews, seller profiles and seller feedback.",
   "private": true,
   "type": "module",

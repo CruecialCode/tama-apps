@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/youtube-transcript",
+  "name": "@tama/youtube-transcript",
   "description": "Fetch and store YouTube transcripts with YouTubeTranscript.dev: single and batch transcription, stored transcripts, languages, translation, playlists, channels and search.",
   "private": true,
   "type": "module",

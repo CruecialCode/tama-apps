@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/loyverse",
+  "name": "@tama/loyverse",
   "description": "Loyverse point of sale: items, inventory, receipts, customers, stores, employees, shifts and more.",
   "private": true,
   "type": "module",

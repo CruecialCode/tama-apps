@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/diffbot",
+  "name": "@tama/diffbot",
   "description": "Diffbot web data extraction and Knowledge Graph: extract articles, products, jobs and more from any URL, crawl and bulk-process sites, query the Knowledge Graph with DQL, enhance entities and read account usage.",
   "private": true,
   "type": "module",

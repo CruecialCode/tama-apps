@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/aiwyntax",
+  "name": "@tama/aiwyntax",
   "description": "Estimate US federal and state taxes with Aiwyn Tax (formerly Column Tax), through Aiwyn's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/manatal",
+  "name": "@tama/manatal",
   "description": "Manatal recruitment CRM and ATS: candidates, jobs, matches, organizations, contacts, notes, attachments and reference data.",
   "private": true,
   "type": "module",

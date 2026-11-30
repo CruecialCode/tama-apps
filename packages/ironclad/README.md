@@ -6,7 +6,7 @@ Interface: OpenAPI 3.1, Ironclad's official Public API description at https://de
 
 Auth:
 - API token (`apiKey`): create a token in Ironclad under Company Settings > API, then enter it with your environment (`na1`, `eu1` or `demo`). This is Ironclad's legacy bearer-token mode.
-- OAuth (`oauth`, North America) and OAuth EU (`oauthEu`): authorization code flow with an OAuth client you create in Company Settings > API. Register the redirect URI Executor shows on the connect page as the client's redirect URI. Ironclad's authorize and token URLs differ per environment, so each environment is its own method; Demo is reachable with an API token only.
+- OAuth (`oauth`, North America) and OAuth EU (`oauthEu`): authorization code flow with an OAuth client you create in Company Settings > API. Register the redirect URI Tama shows on the connect page as the client's redirect URI. Ironclad's authorize and token URLs differ per environment, so each environment is its own method; Demo is reachable with an API token only.
 
 Known gaps:
 - Ironclad's official spec uses the bare `ironcladapp.com` host for the authorize and token URLs, which this package follows. API calls still go to `na1.ironcladapp.com`.

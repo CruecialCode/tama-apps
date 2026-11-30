@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wildapricot",
+  "name": "@tama/wildapricot",
   "description": "WildApricot contacts, membership levels, events, invoices, payments, email and the rest of the Admin API.",
   "private": true,
   "type": "module",

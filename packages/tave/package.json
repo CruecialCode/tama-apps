@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tave",
+  "name": "@tama/tave",
   "description": "Tave (VSCO Workspace) studio management for photographers: clients, jobs, events, orders, payments, invoices and more.",
   "private": true,
   "type": "module",

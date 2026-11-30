@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wordpresscom",
+  "name": "@tama/wordpresscom",
   "description": "Manage WordPress.com and Jetpack-connected sites, posts, pages, media, comments and stats through the official WordPress.com MCP server.",
   "private": true,
   "type": "module",

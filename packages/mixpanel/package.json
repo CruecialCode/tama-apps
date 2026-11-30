@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mixpanel",
+  "name": "@tama/mixpanel",
   "description": "Mixpanel product analytics (insights, funnels, retention, flows, cohorts, dashboards, data definitions), through Mixpanel's official MCP server.",
   "private": true,
   "type": "module",

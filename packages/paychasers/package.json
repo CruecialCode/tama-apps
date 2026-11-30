@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/paychasers",
+  "name": "@tama/paychasers",
   "description": "Create payment chases and clients, send follow-ups and mark chases paid with PayChasers.",
   "private": true,
   "type": "module",

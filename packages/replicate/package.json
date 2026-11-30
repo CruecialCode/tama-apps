@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/replicate",
+  "name": "@tama/replicate",
   "description": "Run AI models on Replicate: predictions, models, versions, deployments, trainings, collections and hardware.",
   "private": true,
   "type": "module",

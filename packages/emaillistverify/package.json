@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/emaillistverify",
+  "name": "@tama/emaillistverify",
   "description": "Verify email addresses with EmailListVerify: single and bulk verification, contact finding, disposable and blacklist checks, inbox placement tests and credits.",
   "private": true,
   "type": "module",

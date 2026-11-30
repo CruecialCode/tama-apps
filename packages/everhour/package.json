@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/everhour",
+  "name": "@tama/everhour",
   "description": "Time tracking with Everhour: projects, tasks, time records, timers, clients, invoices, expenses, resource planning, timesheets, reports and webhooks.",
   "private": true,
   "type": "module",

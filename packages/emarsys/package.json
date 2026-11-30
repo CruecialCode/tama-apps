@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/emarsys",
+  "name": "@tama/emarsys",
   "description": "SAP Emarsys marketing platform: contacts, fields, contact lists, segments, email campaigns, reports, external events, programs and exports.",
   "private": true,
   "type": "module",

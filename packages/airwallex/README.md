@@ -28,7 +28,7 @@ Auth:
   connect form. `x-login-as` (for platform accounts acting for a connected
   account) is not supported.
 - OAuth (`oauth`, MCP only): the server publishes RFC 8414 metadata (issuer
-  `https://mcp.airwallex.com/mcp`) with dynamic client registration, so Executor
+  `https://mcp.airwallex.com/mcp`) with dynamic client registration, so Tama
   registers its own client; no manual OAuth app is needed. The OAuth token is
   for the MCP server, not the REST API. Only the read (`r:`) scopes are
   requested, because omitting `scopes` requests every advertised scope including

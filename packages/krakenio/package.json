@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/krakenio",
+  "name": "@tama/krakenio",
   "description": "Kraken.io image optimization: compress, resize and convert images from a URL or uploaded data, and check account quota.",
   "private": true,
   "type": "module",

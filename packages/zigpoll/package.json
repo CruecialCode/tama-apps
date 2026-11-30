@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zigpoll",
+  "name": "@tama/zigpoll",
   "description": "Surveys, questions, responses, participants and analytics in Zigpoll, through Zigpoll's official MCP server.",
   "private": true,
   "type": "module",

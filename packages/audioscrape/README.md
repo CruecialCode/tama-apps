@@ -14,7 +14,7 @@ require approval. OAuth requests the scopes `mcp:search mcp:read profile`.
 
 - OAuth 2.1 with PKCE and dynamic client registration, discovered from the
   server's metadata. No OAuth app needs to be created by hand; add the redirect
-  URI Executor shows if the server asks for one.
+  URI Tama shows if the server asks for one.
 - API key sent as a bearer token (the vendor's documented path for headless
   agents). A workspace admin opens the workspace on
   <https://www.audioscrape.com>, goes to the API Keys tab and selects Create

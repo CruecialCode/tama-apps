@@ -8,4 +8,4 @@ Auth: one method, "API key and OAuth access token". Etsy requires both on nearly
 - `apiKey`: the `x-api-key` header, in the form `keystring:shared_secret`. Create an app at https://www.etsy.com/developers/your-apps; both values are on its page.
 - `accessToken`: an OAuth 2.0 bearer token for the shop owner, obtained with the authorization code + PKCE flow (https://developers.etsy.com/documentation/essentials/authentication). Register the app's redirect URI when you run that flow yourself.
 
-Known gaps: there is no in-Executor OAuth sign-in, because Etsy's `x-api-key` header must carry the app's client secret alongside the user's bearer token, which an Executor OAuth account cannot supply. Etsy access tokens expire after one hour, so the access token must be refreshed (refresh tokens last 90 days) and the account's value updated.
+Known gaps: there is no in-Tama OAuth sign-in, because Etsy's `x-api-key` header must carry the app's client secret alongside the user's bearer token, which a Tama OAuth account cannot supply. Etsy access tokens expire after one hour, so the access token must be refreshed (refresh tokens last 90 days) and the account's value updated.

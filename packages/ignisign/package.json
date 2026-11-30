@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ignisign",
+  "name": "@tama/ignisign",
   "description": "Electronic signatures with IgniSign: signature requests, documents, signers, signer profiles, webhooks, signature proofs, seals and log capsules.",
   "private": true,
   "type": "module",

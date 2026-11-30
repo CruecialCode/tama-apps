@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bamboohr",
+  "name": "@tama/bamboohr",
   "description": "BambooHR employees, time off, time tracking, benefits, training, applicant tracking, files and company settings through the official BambooHR REST API.",
   "private": true,
   "type": "module",

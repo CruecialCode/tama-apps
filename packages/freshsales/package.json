@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/freshsales",
+  "name": "@tama/freshsales",
   "description": "Freshsales (Freshworks CRM): contacts, accounts, deals, lists, notes, tasks, appointments, sales activities, search and configuration.",
   "private": true,
   "type": "module",

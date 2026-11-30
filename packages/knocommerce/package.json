@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/knocommerce",
+  "name": "@tama/knocommerce",
   "description": "Kno Commerce post-purchase surveys: surveys, responses, webhooks, benchmark questions and attribution.",
   "private": true,
   "type": "module",

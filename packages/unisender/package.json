@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/unisender",
+  "name": "@tama/unisender",
   "description": "Unisender email and SMS marketing: contact lists, contacts, messages, campaigns, templates, custom fields, tags, notes and statistics.",
   "private": true,
   "type": "module",

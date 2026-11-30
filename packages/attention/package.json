@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/attention",
+  "name": "@tama/attention",
   "description": "Attention sales conversation intelligence: calls and transcripts, teams, users, scorecards, labels, CRM, snippets and the super agent.",
   "private": true,
   "type": "module",

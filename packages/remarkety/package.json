@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/remarkety",
+  "name": "@tama/remarkety",
   "description": "Read Remarkety customers and send e-commerce events (customers, orders, products, carts, newsletter consent) to Remarkety.",
   "private": true,
   "type": "module",

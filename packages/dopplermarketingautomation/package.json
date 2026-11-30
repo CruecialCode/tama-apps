@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dopplermarketingautomation",
+  "name": "@tama/dopplermarketingautomation",
   "description": "Doppler email marketing: campaigns, lists, subscribers, fields, segments, templates, automations and reports.",
   "private": true,
   "type": "module",

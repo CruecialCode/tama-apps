@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/myob",
+  "name": "@tama/myob",
   "description": "MYOB AccountRight accounting: chart of accounts, customers, suppliers, invoices, bills, payments, inventory, banking and journals.",
   "private": true,
   "type": "module",

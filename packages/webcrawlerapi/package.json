@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/webcrawlerapi",
+  "name": "@tama/webcrawlerapi",
   "description": "Crawl and scrape websites into LLM-ready markdown, run the crawling agent and manage monitored feeds with WebCrawlerAPI.",
   "private": true,
   "type": "module",

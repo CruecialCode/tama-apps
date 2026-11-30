@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/airwallex",
+  "name": "@tama/airwallex",
   "description": "Airwallex balances, payments, transfers, cards, billing and spend, through Airwallex's official AgentOS MCP server.",
   "private": true,
   "type": "module",

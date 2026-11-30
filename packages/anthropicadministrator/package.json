@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/anthropicadministrator",
+  "name": "@tama/anthropicadministrator",
   "description": "Manage an Anthropic organization with the Admin API: members, invites, workspaces, workspace members, API keys, usage and cost reports, Claude Code analytics and rate limits.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/archiveorg",
+  "name": "@tama/archiveorg",
   "description": "Search the Internet Archive, read item metadata, query the Wayback Machine, and manage items, files, reviews and tasks.",
   "private": true,
   "type": "module",

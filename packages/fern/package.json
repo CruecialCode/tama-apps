@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fern",
+  "name": "@tama/fern",
   "description": "Fern docs site Public API: JWT from a Fern API key, Algolia search credentials and current-user info.",
   "private": true,
   "type": "module",

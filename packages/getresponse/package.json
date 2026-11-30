@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/getresponse",
+  "name": "@tama/getresponse",
   "description": "Email marketing with GetResponse: contacts, lists, newsletters, autoresponders, automation, landing pages, webinars and ecommerce.",
   "private": true,
   "type": "module",

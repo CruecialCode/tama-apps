@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/commonroom",
+  "name": "@tama/commonroom",
   "description": "Common Room contacts, organizations, activities and segments, through Common Room's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/scrollstash",
+  "name": "@tama/scrollstash",
   "description": "ScrollStash competitor ad intelligence (Meta Ad Library brands, ads and landing pages), through ScrollStash's official remote MCP server.",
   "private": true,
   "type": "module",

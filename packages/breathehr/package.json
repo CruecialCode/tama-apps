@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/breathehr",
+  "name": "@tama/breathehr",
   "description": "Breathe HR: employees, absences, leave requests, sickness, expenses, salaries, benefits, departments and company setup.",
   "private": true,
   "type": "module",

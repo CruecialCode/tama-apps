@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lodgify",
+  "name": "@tama/lodgify",
   "description": "Manage vacation rentals with Lodgify: properties, rooms, availability, rates, quotes, bookings, messaging threads and webhooks.",
   "private": true,
   "type": "module",

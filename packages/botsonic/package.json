@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/botsonic",
+  "name": "@tama/botsonic",
   "description": "Manage Botsonic AI chatbots: bots, knowledge base data, FAQs, starter questions, conversations and chat responses.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pinterest",
+  "name": "@tama/pinterest",
   "description": "Pins, boards, ads, catalogs, analytics and conversions through the Pinterest REST API v5.",
   "private": true,
   "type": "module",

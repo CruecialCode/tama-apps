@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cloudsmith",
+  "name": "@tama/cloudsmith",
   "description": "Manage Cloudsmith repositories, packages, entitlements, vulnerabilities, policies and teams across workspaces.",
   "private": true,
   "type": "module",

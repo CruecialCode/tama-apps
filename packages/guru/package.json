@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/guru",
+  "name": "@tama/guru",
   "description": "Search and manage Guru knowledge: cards, collections, boards, groups, members, teams and analytics.",
   "private": true,
   "type": "module",

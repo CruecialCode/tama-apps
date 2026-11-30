@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/daytona",
+  "name": "@tama/daytona",
   "description": "Daytona cloud sandboxes: create, start, stop and manage sandboxes, snapshots, volumes, runners, organizations and API keys.",
   "private": true,
   "type": "module",

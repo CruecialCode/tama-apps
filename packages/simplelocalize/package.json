@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/simplelocalize",
+  "name": "@tama/simplelocalize",
   "description": "Manage SimpleLocalize translation projects: translation keys, translations, languages, imports, exports, environments, jobs and auto-translation.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/geoapify",
+  "name": "@tama/geoapify",
   "description": "Geoapify location APIs: geocoding, autocomplete, places, routing, isolines, route matrix, boundaries, postcodes, elevation, IP geolocation and geometry.",
   "private": true,
   "type": "module",

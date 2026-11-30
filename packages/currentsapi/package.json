@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/currentsapi",
+  "name": "@tama/currentsapi",
   "description": "News headlines and search from Currents API: latest news, article search, and the available categories, languages and regions.",
   "private": true,
   "type": "module",

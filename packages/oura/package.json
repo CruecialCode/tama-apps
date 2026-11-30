@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/oura",
+  "name": "@tama/oura",
   "description": "Sleep, readiness, activity, heart rate, workouts and other health data from the Oura Ring API.",
   "private": true,
   "type": "module",

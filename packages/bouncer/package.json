@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bouncer",
+  "name": "@tama/bouncer",
   "description": "Verify email addresses and domains with Bouncer: real-time, batch and synchronous batch verification, toxicity lists and credits.",
   "private": true,
   "type": "module",

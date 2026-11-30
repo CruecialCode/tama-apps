@@ -15,7 +15,7 @@ https://raw.githubusercontent.com/klaviyo/openapi/main/openapi/stable.json (revi
   (https://developers.klaviyo.com/en/docs/authenticate_#private-key-authentication).
   Sent as `Authorization: Klaviyo-API-Key <key>`. Scope the key to the access you want.
 - **OAuth 2.0**: create an OAuth app in the Klaviyo developer portal
-  (https://developers.klaviyo.com/en/docs/set_up_oauth), register Executor's redirect URI
+  (https://developers.klaviyo.com/en/docs/set_up_oauth), register Tama's redirect URI
   as the app's redirect URL, then enter its client ID and secret on the connect page.
   Tokens are sent as bearer tokens. The requested scopes are all 46 declared by the vendor spec (x-klaviyo-scopes), covering the generated tools without
   admin-only scopes; Klaviyo only grants the scopes the OAuth app is configured with.

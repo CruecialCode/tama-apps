@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lessonspace",
+  "name": "@tama/lessonspace",
   "description": "Launch Lessonspace virtual classroom spaces and manage sessions, recordings, transcripts and users.",
   "private": true,
   "type": "module",

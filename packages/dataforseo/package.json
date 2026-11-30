@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dataforseo",
+  "name": "@tama/dataforseo",
   "description": "SEO data with DataForSEO: SERP, keywords, backlinks, on-page, domain analytics, labs, merchant, business data and AI optimization.",
   "private": true,
   "type": "module",

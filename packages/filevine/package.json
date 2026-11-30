@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/filevine",
+  "name": "@tama/filevine",
   "description": "Projects, contacts, notes, tasks, deadlines, documents and webhooks in Filevine legal case management.",
   "private": true,
   "type": "module",

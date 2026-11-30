@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/line",
+  "name": "@tama/line",
   "description": "LINE Official Account Messaging API: send messages, rich menus, audiences, insights and LIFF apps.",
   "private": true,
   "type": "module",

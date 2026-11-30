@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/stormglassio",
+  "name": "@tama/stormglassio",
   "description": "Stormglass weather and marine data: forecasts, historical weather, bio, tides, astronomy, solar and elevation.",
   "private": true,
   "type": "module",

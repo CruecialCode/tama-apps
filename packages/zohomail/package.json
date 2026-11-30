@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zohomail",
+  "name": "@tama/zohomail",
   "description": "Zoho Mail: send, read, search and organize email, folders, labels, notes and tasks.",
   "private": true,
   "type": "module",

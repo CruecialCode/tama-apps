@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gettranscribe",
+  "name": "@tama/gettranscribe",
   "description": "Transcribe Instagram, TikTok, YouTube and other public video links with GetTranscribe: jobs, transcripts, folders and download links.",
   "private": true,
   "type": "module",

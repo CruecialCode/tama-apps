@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/revolt",
+  "name": "@tama/revolt",
   "description": "Revolt (now Stoat) chat platform: servers, channels, messages, members, roles, emoji, bots, invites and user relationships.",
   "private": true,
   "type": "module",

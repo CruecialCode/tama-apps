@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/promptlayer",
+  "name": "@tama/promptlayer",
   "description": "Manage prompts, requests, traces, datasets, evaluations and tools in PromptLayer.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/contentstack",
+  "name": "@tama/contentstack",
   "description": "Contentstack Content Management API: stacks, content types, entries, assets, environments, releases, workflows, webhooks and users.",
   "private": true,
   "type": "module",

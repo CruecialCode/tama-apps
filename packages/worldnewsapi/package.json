@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/worldnewsapi",
+  "name": "@tama/worldnewsapi",
   "description": "Search and retrieve news from thousands of sources, top news, article extraction, news sources and geocoding with World News API.",
   "private": true,
   "type": "module",

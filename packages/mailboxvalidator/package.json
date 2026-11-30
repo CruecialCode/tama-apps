@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailboxvalidator",
+  "name": "@tama/mailboxvalidator",
   "description": "MailboxValidator email verification: syntax, MX and SMTP checks, mailbox existence, disposable, free, role and catch-all detection.",
   "private": true,
   "type": "module",

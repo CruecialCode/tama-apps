@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dope-security",
+  "name": "@tama/dope-security",
   "description": "Manage dope.security Flightdeck: endpoints, policies, bypass lists, SSL inspection and custom URL categories.",
   "private": true,
   "type": "module",

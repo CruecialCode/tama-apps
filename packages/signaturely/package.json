@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/signaturely",
+  "name": "@tama/signaturely",
   "description": "E-signature platform: documents, signers, templates, signing requests, folders, team members and webhooks.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/arizeax",
+  "name": "@tama/arizeax",
   "description": "Arize AX AI observability: projects, spans, datasets, experiments, evaluators, prompts, annotations and account administration.",
   "private": true,
   "type": "module",

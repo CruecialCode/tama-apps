@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/spoki",
+  "name": "@tama/spoki",
   "description": "Spoki WhatsApp messaging: send messages and templates, manage contacts, lists, campaigns, automations, tickets, channels and webhooks.",
   "private": true,
   "type": "module",

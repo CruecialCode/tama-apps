@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/scrapedo",
+  "name": "@tama/scrapedo",
   "description": "Scrape any web page through Scrape.do's anti-bot proxies, run its structured Amazon, Google, Walmart and other scraper APIs, and manage async jobs.",
   "private": true,
   "type": "module",

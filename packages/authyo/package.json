@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/authyo",
+  "name": "@tama/authyo",
   "description": "Send and verify OTPs, validate and revoke user sessions, and send order and invoice notifications with Authyo.",
   "private": true,
   "type": "module",

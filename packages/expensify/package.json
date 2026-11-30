@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/expensify",
+  "name": "@tama/expensify",
   "description": "Expensify Integration Server: policies, categories, tags, reports, expenses, report exports, reconciliation and downloads.",
   "private": true,
   "type": "module",

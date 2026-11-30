@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pdfmunk",
+  "name": "@tama/pdfmunk",
   "description": "Generate, convert, OCR, merge, split, compress, watermark and password-protect PDFs and images with PDF Munk.",
   "private": true,
   "type": "module",

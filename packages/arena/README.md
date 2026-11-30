@@ -7,7 +7,7 @@ Interface: OpenAPI, built from Are.na's official v3 document at https://api.are.
 ## Auth
 
 - Personal access token: create one at https://www.are.na/developers/personal-access-tokens. Choose the `write` scope for write tools; the default `read` scope returns 403 on mutations.
-- OAuth 2.0: register an application at https://www.are.na/developers/oauth/applications and enter its client ID and secret on the connect page. Set the application's redirect URI to the Executor callback URL shown there. The authorize endpoint is on `www.are.na`, the token endpoint on `api.are.na/v3/oauth/token`; the app requests the `write` scope (access tokens do not expire).
+- OAuth 2.0: register an application at https://www.are.na/developers/oauth/applications and enter its client ID and secret on the connect page. Set the application's redirect URI to the Tama callback URL shown there. The authorize endpoint is on `www.are.na`, the token endpoint on `api.are.na/v3/oauth/token`; the app requests the `write` scope (access tokens do not expire).
 
 ## Known gaps
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/freshbooks",
+  "name": "@tama/freshbooks",
   "description": "Invoices, clients, expenses, payments, estimates, bills, projects, time entries and reports in FreshBooks.",
   "private": true,
   "type": "module",

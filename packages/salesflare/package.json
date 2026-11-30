@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/salesflare",
+  "name": "@tama/salesflare",
   "description": "Salesflare CRM: contacts, accounts, opportunities, tasks, workflows, tags and more.",
   "private": true,
   "type": "module",

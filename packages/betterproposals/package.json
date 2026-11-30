@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/betterproposals",
+  "name": "@tama/betterproposals",
   "description": "Create and track proposals, quotes, companies, templates and document types in Better Proposals.",
   "private": true,
   "type": "module",

@@ -21,8 +21,8 @@ available as tool inputs.
 
 OAuth 2.0 (Microsoft Entra, v2 endpoint, discovered from
 `https://login.microsoftonline.com/common/v2.0`). Register an app in the Entra admin center
-(App registrations), add a Web redirect URI matching the one Executor shows on the connect page,
-create a client secret, and enter the client ID and secret in Executor. Scopes: `offline_access`,
+(App registrations), add a Web redirect URI matching the one Tama shows on the connect page,
+create a client secret, and enter the client ID and secret in Tama. Scopes: `offline_access`,
 `User.Read`, `Mail.ReadWrite`, `Mail.Send`, `MailboxSettings.ReadWrite`, `Calendars.ReadWrite`,
 `Contacts.ReadWrite`. No admin consent is required for personal or work accounts; a tenant may
 still restrict user consent. Register the app with supported account types "Accounts in any organizational directory and

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/personio",
+  "name": "@tama/personio",
   "description": "Personio HR: persons, employments, absences, attendances, org units, documents, recruiting, webhooks and reports via the Personio API v2.",
   "private": true,
   "type": "module",

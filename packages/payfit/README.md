@@ -6,7 +6,7 @@ Company, collaborators, contracts, payslips, absences, accounting data, payment 
 
 **Auth**
 - API key: a PayFit admin creates one at https://app.payfit.com/integrations/hub/api ("Create a key"), choosing its scopes. It only reaches that admin's own company. Sent as a bearer token.
-- OAuth: PayFit issues OAuth clients only to partners (https://developers.payfit.io/docs/how-to-become-a-partner), with a whitelist of scopes and a registered redirect URI. Register the Executor redirect URI shown on the connect page when requesting the partnership. Endpoints: `https://oauth.payfit.com/authorize` and `https://oauth.payfit.com/token`. Each company can hold one token per client id; reconnecting replaces the previous token.
+- OAuth: PayFit issues OAuth clients only to partners (https://developers.payfit.io/docs/how-to-become-a-partner), with a whitelist of scopes and a registered redirect URI. Register the Tama redirect URI shown on the connect page when requesting the partnership. Endpoints: `https://oauth.payfit.com/authorize` and `https://oauth.payfit.com/token`. Each company can hold one token per client id; reconnecting replaces the previous token.
 
 The account's external id is the company id, fetched from `https://oauth.payfit.com/introspect`. Most tools take it as `companyId`.
 

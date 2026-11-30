@@ -13,7 +13,7 @@ Auth:
 
 - OAuth (`oauth`): the server publishes OAuth metadata (authorization server
   `https://accounts.salesloft.com/mcp`) and dynamic client registration with PKCE
-  S256, so Executor registers its own client. No API-key option is offered: Salesloft
+  S256, so Tama registers its own client. No API-key option is offered: Salesloft
   API keys work for the REST API, not documented for the MCP server.
 
 Approvals: every tool the server does not mark read-only asks for approval.

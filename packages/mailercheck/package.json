@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailercheck",
+  "name": "@tama/mailercheck",
   "description": "Verify email addresses and email lists with MailerCheck: real-time and async checks, list upload, verification, results and credit balance.",
   "private": true,
   "type": "module",

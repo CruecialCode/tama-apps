@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cats",
+  "name": "@tama/cats",
   "description": "TheCatAPI: cat images, breeds, facts, favourites, votes, pets and health tips.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/peopledatalabs",
+  "name": "@tama/peopledatalabs",
   "description": "B2B data enrichment with People Data Labs: person and company enrichment, search, identify, cleaners, autocomplete, IP, job title and skill enrichment.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/box",
+  "name": "@tama/box",
   "description": "Files, folders, collaborations, comments, tasks, metadata, search, shared links and the rest of the Box Platform API.",
   "private": true,
   "type": "module",

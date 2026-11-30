@@ -7,7 +7,7 @@ Sites, CMS collections and items, pages, assets, forms, custom code, e-commerce 
 ## Auth
 
 - **API token** (`token`): create a site token in Site settings > Apps & integrations > API access, or a workspace token in Workspace settings > Apps & integrations. Sent as a bearer token.
-- **OAuth** (`oauth`): register a Data client app in Workspace settings > Apps & Integrations tab > App Development section, then enter its client ID and secret on the connect page. Add Executor's redirect URI to the app's redirect URIs. Authorization is `https://webflow.com/oauth/authorize`, the token exchange is `https://api.webflow.com/oauth/access_token` (JSON body, client credentials in the body), and scopes are space separated. The requested scopes cover sites, pages, CMS, assets, forms, custom code, e-commerce, components, comments, users, site configuration, site activity and workspace creation.
+- **OAuth** (`oauth`): register a Data client app in Workspace settings > Apps & Integrations tab > App Development section, then enter its client ID and secret on the connect page. Add Tama's redirect URI to the app's redirect URIs. Authorization is `https://webflow.com/oauth/authorize`, the token exchange is `https://api.webflow.com/oauth/access_token` (JSON body, client credentials in the body), and scopes are space separated. The requested scopes cover sites, pages, CMS, assets, forms, custom code, e-commerce, components, comments, users, site configuration, site activity and workspace creation.
 
 ## Notes and gaps
 

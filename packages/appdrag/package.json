@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/appdrag",
+  "name": "@tama/appdrag",
   "description": "AppDrag Cloud Backend: SQL against the project's cloud database, file storage, email, and the project's own API functions.",
   "private": true,
   "type": "module",

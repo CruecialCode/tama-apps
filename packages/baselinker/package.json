@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/baselinker",
+  "name": "@tama/baselinker",
   "description": "BaseLinker e-commerce hub: orders, returns, inventory, stock, invoices, couriers and packages.",
   "private": true,
   "type": "module",

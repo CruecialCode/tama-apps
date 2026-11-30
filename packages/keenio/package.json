@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/keenio",
+  "name": "@tama/keenio",
   "description": "Keen.io event analytics: record events, run counts, aggregations, funnels and extractions, and manage saved queries, cached datasets and access keys.",
   "private": true,
   "type": "module",

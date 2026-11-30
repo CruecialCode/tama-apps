@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/expofp",
+  "name": "@tama/expofp",
   "description": "Manage ExpoFP interactive floor plans: expos, exhibitors, booths, categories, extras, sessions, session tracks and speakers, and DXF conversion.",
   "private": true,
   "type": "module",

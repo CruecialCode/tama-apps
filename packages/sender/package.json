@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sender",
+  "name": "@tama/sender",
   "description": "Subscribers, groups, segments, email campaigns and automations in Sender, through Sender's official MCP server.",
   "private": true,
   "type": "module",

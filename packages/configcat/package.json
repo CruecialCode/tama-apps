@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/configcat",
+  "name": "@tama/configcat",
   "description": "Manage ConfigCat feature flags: products, configs, environments, settings, targeting rules, segments, tags and members.",
   "private": true,
   "type": "module",

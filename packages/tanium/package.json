@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tanium",
+  "name": "@tama/tanium",
   "description": "Query endpoints and run actions on a Tanium platform: sensors, questions, saved questions, groups, packages, actions, users and the Gateway GraphQL API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/strale",
+  "name": "@tama/strale",
   "description": "Run Strale's tested data and compliance capabilities and manage its EUR wallet and audit records.",
   "private": true,
   "type": "module",

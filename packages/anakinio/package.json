@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/anakinio",
+  "name": "@tama/anakinio",
   "description": "Anakin web data for agents: scrape, search, map, crawl, agentic research, Wire site actions, monitors and AI visibility, through Anakin's official MCP server.",
   "private": true,
   "type": "module",

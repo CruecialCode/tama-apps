@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ngram",
+  "name": "@tama/ngram",
   "description": "ngram AI video and image generation, render jobs, voices, styles and brand kits, through ngram's official remote MCP server.",
   "private": true,
   "type": "module",

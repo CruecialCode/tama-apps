@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/supersaas",
+  "name": "@tama/supersaas",
   "description": "Online appointment scheduling with SuperSaaS: schedules, appointments, availability, capacity slots, users, forms and promotions.",
   "private": true,
   "type": "module",

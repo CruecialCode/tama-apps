@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/missive",
+  "name": "@tama/missive",
   "description": "Conversations, drafts, messages, posts, contacts, tasks, teams, labels and responses in Missive, the collaborative email and chat inbox.",
   "private": true,
   "type": "module",

@@ -8,7 +8,7 @@ OpenAPI (Swagger 2.0). DataTrails publishes one document per API in its official
 
 ## Auth
 
-App registration (OAuth 2.0 client credentials). In the DataTrails app, open Integrations, choose Custom (Owner role required) and create an integration. Copy the client ID and secret, which is shown once. Enter them on the connect page; Executor exchanges them at `https://app.datatrails.ai/archivist/iam/v1/appidp/token`, with no browser redirect. A new app registration has no permissions: add an access policy whose subject is the client ID, otherwise lists come back empty.
+App registration (OAuth 2.0 client credentials). In the DataTrails app, open Integrations, choose Custom (Owner role required) and create an integration. Copy the client ID and secret, which is shown once. Enter them on the connect page; Tama exchanges them at `https://app.datatrails.ai/archivist/iam/v1/appidp/token`, with no browser redirect. A new app registration has no permissions: add an access policy whose subject is the client ID, otherwise lists come back empty.
 
 ## Known gaps
 

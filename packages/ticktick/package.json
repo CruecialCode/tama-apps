@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ticktick",
+  "name": "@tama/ticktick",
   "description": "TickTick projects and tasks: list, create, update, complete, move, delete and filter.",
   "private": true,
   "type": "module",

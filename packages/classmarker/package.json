@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/classmarker",
+  "name": "@tama/classmarker",
   "description": "Online quizzes and exams with ClassMarker: groups, links and tests, recent results, access codes, categories and the question bank.",
   "private": true,
   "type": "module",

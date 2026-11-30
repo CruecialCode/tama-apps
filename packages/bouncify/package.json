@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bouncify",
+  "name": "@tama/bouncify",
   "description": "Bouncify email verification: single address checks, bulk list upload, verification, status, results download and credit balance.",
   "private": true,
   "type": "module",

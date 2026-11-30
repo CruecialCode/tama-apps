@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-calendar",
+  "name": "@tama/google-calendar",
   "description": "Calendars, events, attendees, free/busy availability, sharing and settings in Google Calendar through the Calendar API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bonsai",
+  "name": "@tama/bonsai",
   "description": "Bonsai managed Elasticsearch and OpenSearch hosting: list, create, resize and destroy clusters, and browse plans, regions and releases.",
   "private": true,
   "type": "module",

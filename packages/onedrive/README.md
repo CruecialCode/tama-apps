@@ -8,7 +8,7 @@ OpenAPI. `graph-onedrive.json` is Microsoft's official Microsoft Graph v1.0 docu
 
 ## Auth
 
-OAuth 2.0 (Microsoft Entra, v2 endpoint, discovered from `https://login.microsoftonline.com/common/v2.0`). Register an app in the Entra admin center (App registrations), add a Web redirect URI equal to the redirect URI Executor shows on the connect page, create a client secret, and enter the client ID and secret in Executor. Choose supported account types "Accounts in any organizational directory and personal Microsoft accounts" so both OneDrive for Business and personal OneDrive work. Delegated scopes: `offline_access`, `User.Read`, `Files.ReadWrite.All`. None require admin consent, though a tenant may restrict user consent.
+OAuth 2.0 (Microsoft Entra, v2 endpoint, discovered from `https://login.microsoftonline.com/common/v2.0`). Register an app in the Entra admin center (App registrations), add a Web redirect URI equal to the redirect URI Tama shows on the connect page, create a client secret, and enter the client ID and secret in Tama. Choose supported account types "Accounts in any organizational directory and personal Microsoft accounts" so both OneDrive for Business and personal OneDrive work. Delegated scopes: `offline_access`, `User.Read`, `Files.ReadWrite.All`. None require admin consent, though a tenant may restrict user consent.
 
 ## Known gaps
 

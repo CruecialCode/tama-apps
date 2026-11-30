@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/melo",
+  "name": "@tama/melo",
   "description": "Search deduplicated French real estate listings and market indicators with the Melo (Stream Estate) API.",
   "private": true,
   "type": "module",

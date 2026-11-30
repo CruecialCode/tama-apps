@@ -50,7 +50,7 @@ const esputnik = defineProvider({
 });
 
 const restHeaders = (token: string) => ({
-  Authorization: `Basic ${btoa(`executor:${token}`)}`,
+  Authorization: `Basic ${btoa(`tama:${token}`)}`,
   Accept: "application/json",
 });
 

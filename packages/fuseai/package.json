@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fuseai",
+  "name": "@tama/fuseai",
   "description": "Prospect and company search, lists, enrichment, smart columns, campaigns, exports and analytics in FuseAI.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/moco",
+  "name": "@tama/moco",
   "description": "MOCO business management: projects, time tracking, invoices, offers, expenses, planning, contacts and staff.",
   "private": true,
   "type": "module",

@@ -7,11 +7,11 @@ Tasks, lists, folders, spaces, comments, checklists, custom fields, views, tags,
 **Auth**
 
 - Personal API token: in ClickUp, open Settings, Apps, and generate an API token (`pk_...`). It is sent as the raw `Authorization` header value.
-- OAuth 2.0: create an app under Settings, Apps, Create new app (https://developer.clickup.com/docs/authentication); copy its client ID and secret into the connect page and set the app's redirect URL to Executor's redirect URI. ClickUp has no scopes and its access tokens do not expire, so there is no refresh token. The token request is sent as JSON; the access token is sent as `Authorization: Bearer ...`.
+- OAuth 2.0: create an app under Settings, Apps, Create new app (https://developer.clickup.com/docs/authentication); copy its client ID and secret into the connect page and set the app's redirect URL to Tama's redirect URI. ClickUp has no scopes and its access tokens do not expire, so there is no refresh token. The token request is sent as JSON; the access token is sent as `Authorization: Bearer ...`.
 
 **Known gaps and notes**
 
-- The document refers to many schemas by JSON-pointer paths into other operations, which Executor's compiler does not accept. `openapi.ts` replaces those schemas (mostly response bodies) with an open schema, so the affected tools return untyped JSON. `POST /v2/comment/{comment_id}/reply` has its request body written out by hand.
-- `POST /v2/oauth/token` (OAuth code exchange) is intentionally not exposed as a tool; Executor performs that exchange itself.
+- The document refers to many schemas by JSON-pointer paths into other operations, which Tama's compiler does not accept. `openapi.ts` replaces those schemas (mostly response bodies) with an open schema, so the affected tools return untyped JSON. `POST /v2/comment/{comment_id}/reply` has its request body written out by hand.
+- `POST /v2/oauth/token` (OAuth code exchange) is intentionally not exposed as a tool; Tama performs that exchange itself.
 - The ClickUp API v3 is not covered: Docs (docs and pages), Chat (channels, messages, reactions, replies), attachments, ACLs, audit logs and comment subtypes exist only in v3 (35 operations, https://developer.clickup.com/openapi/ClickUp_PUBLIC_API_V3.yaml). Only the v2 document is a source.
 - ClickUp's separate remote MCP server (`https://mcp.clickup.com/mcp`) is not covered.

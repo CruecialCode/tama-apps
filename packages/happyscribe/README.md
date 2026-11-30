@@ -13,5 +13,5 @@ Order machine or human transcription, subtitles and translation with Happy Scrib
 - Most tools need an organization (workspace) id; call `organizations.list` first.
 - Orders with `confirm: true` start work and billing at once, so every mutation asks for approval.
 - Happy Scribe limits the transcription creation endpoint (`POST /orders` here) to 200 requests per hour by default. Over the limit it answers 429 with a `retry_in_seconds` field in the body; no rate-limit headers are documented.
-- Uploading a local file is two steps: `uploads.signedUrl`, then PUT the bytes to the signed URL outside Executor, then use that URL as the order `url`.
+- Uploading a local file is two steps: `uploads.signedUrl`, then PUT the bytes to the signed URL outside Tama, then use that URL as the order `url`.
 - The Intelligence API (companies and people) is private beta and not included.

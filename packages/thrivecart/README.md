@@ -7,7 +7,7 @@ Interface: hand-written tools over ThriveCart's REST API at `https://thrivecart.
 ## Auth
 
 - API key: in ThriveCart go to Settings > API & Webhooks and generate a key (format `XXXXXXXX-XXXXXXXXXX-XXXXXXXX-XXXXXXXX`). Sent as `Authorization: Bearer <key>`.
-- OAuth: register an app at https://developers.thrivecart.com/apps/create/ and enter its client ID and secret. Authorization `https://thrivecart.com/authorization/new`, token `https://thrivecart.com/authorization/token`. Add Executor's redirect URI shown on the connect page to the app. ThriveCart documents no scopes, so none are requested.
+- OAuth: register an app at https://developers.thrivecart.com/apps/create/ and enter its client ID and secret. Authorization `https://thrivecart.com/authorization/new`, token `https://thrivecart.com/authorization/token`. Add Tama's redirect URI shown on the connect page to the app. ThriveCart documents no scopes, so none are requested.
 
 The `mode` input on order-related tools selects live or test orders (`X-TC-Mode` header). Requests are limited to 60 per minute per account.
 

@@ -25,8 +25,8 @@ const omnisend = defineProvider({
   auth: {
     // The MCP server's protected-resource metadata names https://mcp.omnisend.com as the
     // authorization server, but the metadata served there reports issuer https://app.omnisend.com.
-    // RFC 8414 discovery (which the Executor runtime enforces) rejects that mismatch, so the
-    // endpoints are declared. Executor does not register a client for declared endpoints; the
+    // RFC 8414 discovery (which the Tama runtime enforces) rejects that mismatch, so the
+    // endpoints are declared. Tama does not register a client for declared endpoints; the
     // operator registers one at https://app.omnisend.com/oauth2/register (open DCR).
     oauth: oauth2({
       authorizationUrl: "https://app.omnisend.com/oauth2/authorize",

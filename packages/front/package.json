@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/front",
+  "name": "@tama/front",
   "description": "Conversations, messages, inboxes, contacts, tags, teammates and the rest of the Front Core API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zep",
+  "name": "@tama/zep",
   "description": "Zep context graphs and agent memory: users, threads, messages, graph search, nodes, edges, episodes and context templates.",
   "private": true,
   "type": "module",

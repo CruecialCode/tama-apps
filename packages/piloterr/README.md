@@ -9,7 +9,7 @@ Piloterr's official remote MCP server, `https://mcp.piloterr.com/` (Streamable H
 ## Auth
 
 - **API key** (`apiKey`): sent in the `x-api-key` header. Create it in the dashboard at https://app.piloterr.com under API keys (see https://docs.piloterr.com/api-keys).
-- **OAuth** (`oauth`): the server advertises OAuth with dynamic client registration (issuer `https://app.piloterr.com`, scope `piloterr`, PKCE S256), so no OAuth app needs to be created. Use the redirect URI Executor shows when connecting.
+- **OAuth** (`oauth`): the server advertises OAuth with dynamic client registration (issuer `https://app.piloterr.com`, scope `piloterr`, PKCE S256), so no OAuth app needs to be created. Use the redirect URI Tama shows when connecting.
 
 ## Known gaps
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/reamaze",
+  "name": "@tama/reamaze",
   "description": "Re:amaze customer support: conversations, messages, contacts, notes, help articles, channels, response templates, staff, reports, satisfaction ratings and status page incidents.",
   "private": true,
   "type": "module",

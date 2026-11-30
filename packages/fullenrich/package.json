@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fullenrich",
+  "name": "@tama/fullenrich",
   "description": "Find work emails and phone numbers, search people and companies, and check credits with FullEnrich.",
   "private": true,
   "type": "module",

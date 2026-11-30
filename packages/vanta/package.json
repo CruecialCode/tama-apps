@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vanta",
+  "name": "@tama/vanta",
   "description": "Controls, tests, documents, vendors, people, risks, vulnerabilities and resources in a Vanta compliance tenant via the Manage Vanta API.",
   "private": true,
   "type": "module",

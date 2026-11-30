@@ -8,7 +8,7 @@ Hand-written tools over Google's official Data Studio API, `https://datastudio.g
 
 ## Auth
 
-OAuth 2.0 only, discovery from `https://accounts.google.com`, scopes `openid email profile https://www.googleapis.com/auth/datastudio` with `access_type=offline` and `prompt=consent`. Google has no dynamic client registration: in Google Cloud Console enable the Data Studio API, create an OAuth client ID of type "Web application" and add the redirect URI shown on Executor's connect page.
+OAuth 2.0 only, discovery from `https://accounts.google.com`, scopes `openid email profile https://www.googleapis.com/auth/datastudio` with `access_type=offline` and `prompt=consent`. Google has no dynamic client registration: in Google Cloud Console enable the Data Studio API, create an OAuth client ID of type "Web application" and add the redirect URI shown on Tama's connect page.
 
 The API is only available to users in a Google Workspace or Cloud Identity organization, and a Workspace admin must authorize the OAuth client ID with the `datastudio` scope through domain-wide delegation in the Admin console (https://support.google.com/a/answer/162106). Without that, sign-in fails with `invalid_scope`.
 

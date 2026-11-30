@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/braintree",
+  "name": "@tama/braintree",
   "description": "Braintree payments: transactions, vaulted payment methods, customers, refunds, disputes and reports through the GraphQL API.",
   "private": true,
   "type": "module",

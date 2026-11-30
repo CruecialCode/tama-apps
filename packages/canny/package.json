@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/canny",
+  "name": "@tama/canny",
   "description": "Canny customer feedback: boards, posts, comments, votes, tags, categories, users, companies, changelog entries and more.",
   "private": true,
   "type": "module",

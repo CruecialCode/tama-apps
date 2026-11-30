@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/checkcherry",
+  "name": "@tama/checkcherry",
   "description": "Run a photography or event business on Check Cherry: leads, bookings, appointments, proposals, payments, packages, add-ons, questionnaires and reports.",
   "private": true,
   "type": "module",

@@ -64,7 +64,7 @@ const storyblok = defineProvider({
       jsonrpc: "2.0",
       id: 1,
       method: "initialize",
-      params: { protocolVersion: "2025-03-26", capabilities: {}, clientInfo: { name: "executor", version: "1" } },
+      params: { protocolVersion: "2025-03-26", capabilities: {}, clientInfo: { name: "tama", version: "1" } },
     });
     await rpc({ jsonrpc: "2.0", method: "notifications/initialized" }, init.session);
     // getCurrentUser is region-dependent and the account has no region, so try each region until

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/omni",
+  "name": "@tama/omni",
   "description": "Omni business intelligence: query the semantic layer, manage documents, models, connections, schedules, users, groups, AI and content.",
   "private": true,
   "type": "module",

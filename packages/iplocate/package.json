@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/iplocate",
+  "name": "@tama/iplocate",
   "description": "Look up geolocation, ASN, company, privacy, hosting and abuse contact data for any IP address with IPLocate.",
   "private": true,
   "type": "module",

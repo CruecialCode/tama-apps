@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pivotaltracker",
+  "name": "@tama/pivotaltracker",
   "description": "Manage Pivotal Tracker projects, stories, epics, labels, tasks, comments, iterations, memberships and webhooks.",
   "private": true,
   "type": "module",

@@ -14,5 +14,5 @@ API token (`apiKey`): in PRTG open Setup > My Account > API Keys and create a ke
 
 - Adding sensors, devices and groups (`addsensor`, `adddevice`) and the sensor tree XML are not exposed.
 - Action endpoints answer with a redirect, so they return `{ ok: true }` without the new state; read it back with the list or get tools.
-- PRTG servers must be reachable over HTTPS from Executor.
+- PRTG servers must be reachable over HTTPS from Tama.
 - This covers PRTG's Classic API; the newer PRTG API v2 is a separate product surface.

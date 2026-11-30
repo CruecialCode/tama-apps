@@ -8,7 +8,7 @@ HTML/CSS to Image's official remote MCP server, `https://mcp.hcti.io` (Streamabl
 
 ## Auth
 
-OAuth 2.0 only. The server advertises dynamic client registration and PKCE through `https://htmlcsstoimage.com`, so no OAuth app needs to be created by hand. Executor registers its own callback as the redirect URI during that registration, so there is nothing for you to allow-list; connect, then choose the organization and permissions in the browser sign-in page (extra management access is under "More Permissions"). The package requests all published scopes (images, templates, proxies, storage destinations, OG configs, usage); trim the scope list in `index.ts` for a narrower grant.
+OAuth 2.0 only. The server advertises dynamic client registration and PKCE through `https://htmlcsstoimage.com`, so no OAuth app needs to be created by hand. Tama registers its own callback as the redirect URI during that registration, so there is nothing for you to allow-list; connect, then choose the organization and permissions in the browser sign-in page (extra management access is under "More Permissions"). The package requests all published scopes (images, templates, proxies, storage destinations, OG configs, usage); trim the scope list in `index.ts` for a narrower grant.
 
 ## Known gaps
 

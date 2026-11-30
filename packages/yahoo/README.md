@@ -6,7 +6,7 @@ Interface: hand-written tools over the Fantasy Sports REST API (`https://fantasy
 
 ## Auth
 
-OAuth 2.0 only; Yahoo issues no API keys. Create an app at https://developer.yahoo.com/apps/, enable the Fantasy Sports permission (Read/Write), and enter its client ID and secret on the connect page. Add Executor's redirect URI shown on that page to the app's redirect URIs (Yahoo requires https). Scope requested: `fspt-w` (read and write fantasy sports; apps limited to read-only Fantasy permission cannot use this package). Token requests use HTTP Basic client authentication.
+OAuth 2.0 only; Yahoo issues no API keys. Create an app at https://developer.yahoo.com/apps/, enable the Fantasy Sports permission (Read/Write), and enter its client ID and secret on the connect page. Add Tama's redirect URI shown on that page to the app's redirect URIs (Yahoo requires https). Scope requested: `fspt-w` (read and write fantasy sports; apps limited to read-only Fantasy permission cannot use this package). Token requests use HTTP Basic client authentication.
 
 ## Known gaps
 

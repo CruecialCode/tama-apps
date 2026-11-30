@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/recallai",
+  "name": "@tama/recallai",
   "description": "Recall.ai meeting bots and conversation data: bots, recordings, transcripts, calendars, Zoom OAuth apps and Google logins.",
   "private": true,
   "type": "module",

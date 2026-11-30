@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/smartsheet",
+  "name": "@tama/smartsheet",
   "description": "Sheets, rows, columns, workspaces, reports, dashboards, users, sharing and webhooks in Smartsheet.",
   "private": true,
   "type": "module",

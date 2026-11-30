@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docuware",
+  "name": "@tama/docuware",
   "description": "DocuWare Cloud document management: organizations and users, file cabinets and trays, dialogs, document search, create, index update and delete, plus any Platform REST resource.",
   "private": true,
   "type": "module",

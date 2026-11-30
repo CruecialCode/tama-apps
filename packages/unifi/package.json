@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/unifi",
+  "name": "@tama/unifi",
   "description": "Monitor UniFi Site Manager inventory: hosts, sites, devices, ISP metrics and SD-WAN configurations.",
   "private": true,
   "type": "module",

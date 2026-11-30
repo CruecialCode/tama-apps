@@ -4,7 +4,7 @@ Covers the whole public Payhip API: list, retrieve and create discount coupons, 
 
 **Interface:** hand-written tools over the official REST API v2 documented at https://payhip.com/api-reference (base `https://payhip.com/api/v2`). Payhip publishes no OpenAPI document, so the tools are written by hand.
 
-**Auth:** two secrets-backed connections, both created through Executor's secure connection links (no secret is ever a tool argument).
+**Auth:** two secrets-backed connections, both created through Tama's secure connection links (no secret is ever a tool argument).
 - *Payhip* (`account` tools: coupons): the account API key (`payhip-api-key` header), found in Payhip under Settings > Developer. Health check lists one coupon and decodes `data.coupons`.
 - *Payhip product license* (`license` tools): the per-product secret key shown on a product's edit page once license keys are enabled, sent only as the `product-secret-key` header. Connect one account per product; the tool call selects the account. No health check, since Payhip offers no side-effect-free read that does not need a real license key.
 Payhip offers no OAuth.

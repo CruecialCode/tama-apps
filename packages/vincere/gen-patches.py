@@ -1,5 +1,5 @@
 # Regenerates patches.json from the official document (python3 gen-patches.py vapi.yaml > patches.json).
-# The executor OpenAPI compiler only follows $refs of the form #/components/schemas/<name>; Vincere's document
+# The Tama OpenAPI compiler only follows $refs of the form #/components/schemas/<name>; Vincere's document
 # also points at single properties (#/components/schemas/<name>/properties/<prop>). Each such reference is
 # replaced by the property schema it names.
 import copy, json, re, sys, yaml

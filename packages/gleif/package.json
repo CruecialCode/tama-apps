@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gleif",
+  "name": "@tama/gleif",
   "description": "Look up Legal Entity Identifier (LEI) records, ownership relationships, issuers and reference data from the public GLEIF API.",
   "private": true,
   "type": "module",

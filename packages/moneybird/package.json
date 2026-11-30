@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/moneybird",
+  "name": "@tama/moneybird",
   "description": "Contacts, sales invoices, estimates, purchase documents, bank accounts, products, time entries and the rest of the Moneybird accounting API.",
   "private": true,
   "type": "module",

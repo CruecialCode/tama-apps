@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vibe",
+  "name": "@tama/vibe",
   "description": "Launch, manage and measure Connected TV campaigns with Vibe: accounts, advertisers, audiences, campaigns, strategies, creatives, targeting catalog, billing and reports.",
   "private": true,
   "type": "module",

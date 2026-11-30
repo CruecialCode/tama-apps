@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/arena",
+  "name": "@tama/arena",
   "description": "Are.na channels, blocks, connections, comments, groups, users and search.",
   "private": true,
   "type": "module",

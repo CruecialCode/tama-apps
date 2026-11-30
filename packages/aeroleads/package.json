@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/aeroleads",
+  "name": "@tama/aeroleads",
   "description": "Look up B2B prospect profiles, business emails and phone numbers from a LinkedIn URL, and verify email addresses, with AeroLeads.",
   "private": true,
   "type": "module",

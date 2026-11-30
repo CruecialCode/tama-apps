@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/yandex",
+  "name": "@tama/yandex",
   "description": "Yandex Disk files, folders, public links and trash, plus read access to Yandex Metrica.",
   "private": true,
   "type": "module",

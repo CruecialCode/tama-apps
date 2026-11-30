@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ably",
+  "name": "@tama/ably",
   "description": "Realtime messaging with Ably: publish and read channel messages, presence, push notifications and stats, plus account, app, key and integration rule management through the Control API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mopinion",
+  "name": "@tama/mopinion",
   "description": "Read Mopinion customer feedback: account, deployments, datasets, reports, fields and individual feedback items.",
   "private": true,
   "type": "module",

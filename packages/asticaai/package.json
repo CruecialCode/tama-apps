@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/asticaai",
+  "name": "@tama/asticaai",
   "description": "astica AI cognitive APIs: vision, speech to text, text to speech, image generation and GPT-S text generation.",
   "private": true,
   "type": "module",

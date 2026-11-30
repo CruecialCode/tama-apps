@@ -22,6 +22,6 @@ Follow-up: if OneDesk confirms the filter POSTs are read-only, set them to "quer
 through the same `kinds` option.
 
 Spec note: OneDesk's published document nests each tag's schemas and references them
-with paths Executor cannot resolve, so `spec.ts` is a copy of that document with the
+with paths Tama cannot resolve, so `spec.ts` is a copy of that document with the
 schemas hoisted to `#/components/schemas/<tag>__<Name>`. Nothing else is changed.
 Regenerate it with `node packages/onedesk/build-spec.mjs` when OneDesk updates the API.

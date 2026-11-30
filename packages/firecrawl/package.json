@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/firecrawl",
+  "name": "@tama/firecrawl",
   "description": "Scrape, crawl, map, search and extract web data with Firecrawl: scrapes, crawls, batch scrapes, agents, interactive sessions, monitors and team usage.",
   "private": true,
   "type": "module",

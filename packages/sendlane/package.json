@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sendlane",
+  "name": "@tama/sendlane",
   "description": "Email and SMS marketing with Sendlane: contacts, lists, tags, segments, custom fields, campaigns, SMS messages, senders, suppression and ecommerce tracking events.",
   "private": true,
   "type": "module",

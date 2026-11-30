@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/stytch",
+  "name": "@tama/stytch",
   "description": "Stytch authentication APIs (users, B2B organizations, sessions, passwords, OAuth, fraud) and workspace management through Stytch's official MCP server.",
   "private": true,
   "type": "module",

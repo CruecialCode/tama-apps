@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/maildroppa",
+  "name": "@tama/maildroppa",
   "description": "Manage Maildroppa email marketing: subscribers, tags, fields, segments, RSS newsletters, events, transactional email and webhooks.",
   "private": true,
   "type": "module",

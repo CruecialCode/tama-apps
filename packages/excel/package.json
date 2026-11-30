@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/excel",
+  "name": "@tama/excel",
   "description": "Excel workbooks in OneDrive and SharePoint (worksheets, ranges, tables, charts, names) through Microsoft Graph.",
   "private": true,
   "type": "module",

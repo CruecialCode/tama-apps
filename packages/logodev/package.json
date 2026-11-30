@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/logodev",
+  "name": "@tama/logodev",
   "description": "Look up company brands, logos and brandmarks, search brands by name and manage brand webhooks with Logo.dev.",
   "private": true,
   "type": "module",

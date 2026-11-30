@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sellsy",
+  "name": "@tama/sellsy",
   "description": "Sellsy CRM and invoicing: companies, contacts, opportunities, estimates, invoices, orders, products, tasks and more through the Sellsy API v2.",
   "private": true,
   "type": "module",

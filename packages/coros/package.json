@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/coros",
+  "name": "@tama/coros",
   "description": "Activities, training metrics, sleep, workouts and training plans in COROS, through COROS's official MCP server.",
   "private": true,
   "type": "module",

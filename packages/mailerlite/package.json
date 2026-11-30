@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailerlite",
+  "name": "@tama/mailerlite",
   "description": "Manage MailerLite subscribers, groups, segments, campaigns, automations, forms and e-commerce through MailerLite's official MCP server.",
   "private": true,
   "type": "module",

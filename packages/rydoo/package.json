@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rydoo",
+  "name": "@tama/rydoo",
   "description": "Rydoo expense management: expenses, users, groups, branches, projects, transactions, custom fields, categories, trips, reimbursements and approval workflows.",
   "private": true,
   "type": "module",

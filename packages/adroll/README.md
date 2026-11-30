@@ -7,7 +7,7 @@ Covers the AdRoll (NextRoll) CRUD API: advertisables, organizations, campaigns, 
 ## Auth
 
 - **Personal access token** (`token`): create a token in the AdRoll dashboard settings page and a client ID by registering an app at https://developers.nextroll.com (My Apps, Add New App). The token goes in `Authorization: Token ...` and the client ID in the `apikey` query parameter.
-- **OAuth 2.0** (`oauth`): register an app at https://developers.nextroll.com, then enter its client ID and secret on the connect page. Endpoints are `https://services.adroll.com/auth/authorize` and `/auth/token`, with client credentials in the form body. The only scope AdRoll offers is `all`. Set the app's redirect URI to Executor's OAuth callback URL, which the connect page shows. Access tokens last 24 hours; refresh tokens are single-use and rotate.
+- **OAuth 2.0** (`oauth`): register an app at https://developers.nextroll.com, then enter its client ID and secret on the connect page. Endpoints are `https://services.adroll.com/auth/authorize` and `/auth/token`, with client credentials in the form body. The only scope AdRoll offers is `all`. Set the app's redirect URI to Tama's OAuth callback URL, which the connect page shows. Access tokens last 24 hours; refresh tokens are single-use and rotate.
 
 The current get-started guide publishes a default quota of 100 requests per service per day; the API key migration guide describes a Basic tier of 10,000 calls per day. Check your app's tier in the developer portal.
 

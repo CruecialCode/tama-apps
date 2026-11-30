@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/openweatherapi",
+  "name": "@tama/openweatherapi",
   "description": "OpenWeather: current weather, forecasts, One Call 3.0, air pollution and geocoding.",
   "private": true,
   "type": "module",

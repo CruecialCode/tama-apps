@@ -9,7 +9,7 @@ Hand-written tools over the official JSON endpoints of the Bing Webmaster API (`
 ## Auth
 
 - **API key**: sign in at https://www.bing.com/webmasters, open Settings, then API Access, and generate an API key. Sent to `ssl.bing.com` as the `apikey` query parameter.
-- **OAuth 2.0**: in the same API Access page, create an OAuth Client with a name and the Executor redirect URI shown on the connect page, then paste its client ID and client secret. Requests the `webmaster.manage` scope and sends the bearer token to `www.bing.com`. Refresh tokens last until the user revokes access.
+- **OAuth 2.0**: in the same API Access page, create an OAuth Client with a name and the Tama redirect URI shown on the connect page, then paste its client ID and client secret. Requests the `webmaster.manage` scope and sends the bearer token to `www.bing.com`. Refresh tokens last until the user revokes access.
 
 ## Icon
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gainsight-cc",
+  "name": "@tama/gainsight-cc",
   "description": "Gainsight Customer Communities (formerly inSided): topics, questions, articles, ideas, conversations, categories, users, badges, events and search.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dub",
+  "name": "@tama/dub",
   "description": "Create and manage short links, tags, domains, folders, analytics, customers, partners and commissions with Dub.",
   "private": true,
   "type": "module",

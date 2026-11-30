@@ -6,7 +6,7 @@ Reapit Foundations (Agency Cloud) for estate agents: properties, contacts, compa
 
 **Auth**
 - Client credentials (machine to machine): in the Reapit Developer Portal create an app of type "Integration", copy its client ID and client secret, and enter them with the customer ID of the agency (`SBOX` for the sandbox). The package exchanges them with Basic auth at `https://connect.reapit.cloud/token` and caches the token until shortly before it expires.
-- OAuth (authorization code via Reapit Connect): create an app in the Developer Portal with the auth code flow and register the Executor redirect URI as its redirect URI. Resource scopes (for example `agencyCloud/properties.read`) are set on the app in the Developer Portal; the request itself asks for `openid` and `offline_access`. The framework's `oauth2` declaration has no switch to disable PKCE, so that setting is not expressed here.
+- OAuth (authorization code via Reapit Connect): create an app in the Developer Portal with the auth code flow and register the Tama redirect URI as its redirect URI. Resource scopes (for example `agencyCloud/properties.read`) are set on the app in the Developer Portal; the request itself asks for `openid` and `offline_access`. The framework's `oauth2` declaration has no switch to disable PKCE, so that setting is not expressed here.
 
 Health check calls `GET /offices?pageSize=1`.
 

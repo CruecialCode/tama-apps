@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jentic",
+  "name": "@tama/jentic",
   "description": "Search Jentic's catalog of APIs and inspect their operations through Jentic's remote MCP server.",
   "private": true,
   "type": "module",

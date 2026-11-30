@@ -9,11 +9,11 @@ OpenAPI, generated from Google's official Gemini API v1beta Discovery document (
 ## Auth
 
 - API key: create one in Google AI Studio (https://aistudio.google.com/apikey). Sent in the `x-goog-api-key` header, as Google's API key docs (https://ai.google.dev/gemini-api/docs/api-key) describe, so it stays out of URLs and logs. The health check calls `models.list` with that header.
-- OAuth 2.0: discovery from `https://accounts.google.com`, scopes `openid email profile generative-language.retriever`, with `access_type=offline` and `prompt=consent`. Google documents OAuth for this API at https://ai.google.dev/gemini-api/docs/oauth, using the `generative-language.retriever` scope (the broader `cloud-platform` scope appears there only in a gcloud ADC login command and is not requested). Google's guide creates a Desktop app client; here create a "Web application" client instead, because Executor completes the flow through its own redirect: add the OAuth callback URL shown on the connect page as an authorized redirect URI, and enable the Generative Language API. OAuth is included because Google documents it. Whether the retriever scope alone covers every tuned model or corpus call is not stated by Google; if a call is rejected for scope, use an API key.
+- OAuth 2.0: discovery from `https://accounts.google.com`, scopes `openid email profile generative-language.retriever`, with `access_type=offline` and `prompt=consent`. Google documents OAuth for this API at https://ai.google.dev/gemini-api/docs/oauth, using the `generative-language.retriever` scope (the broader `cloud-platform` scope appears there only in a gcloud ADC login command and is not requested). Google's guide creates a Desktop app client; here create a "Web application" client instead, because Tama completes the flow through its own redirect: add the OAuth callback URL shown on the connect page as an authorized redirect URI, and enable the Generative Language API. OAuth is included because Google documents it. Whether the retriever scope alone covers every tuned model or corpus call is not stated by Google; if a call is rejected for scope, use an API key.
 
 ## Known gaps
 
 - `streamGenerateContent` is not exposed (removed from `openapi.json` by `convert-discovery.mjs`); use `generateContent`.
 - File uploads (`media.upload`) use Google's resumable/multipart upload protocol, which the generated tool only partly models.
-- The Live (websocket) API is not covered, and no service account auth (Executor has no JWT-bearer method).
+- The Live (websocket) API is not covered, and no service account auth (Tama has no JWT-bearer method).
 - The Discovery document lists no Gemini-specific OAuth scopes, so the scopes come from Google's OAuth quickstart.

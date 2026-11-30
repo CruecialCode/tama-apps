@@ -8,7 +8,7 @@ OpenAPI (Swagger 2.0), from Labs64's official definition behind the NetLicensing
 
 ## Auth
 
-API key (`apiKey`). Get one from the NetLicensing Management Console or the token service (the vendor's [security page](https://netlicensing.io/wiki/security) does not name a console tab); each key has a role. Executor sends it as HTTP Basic with the literal username `apiKey` and the key as the password. The key's role limits which tools work: Licensee keys only validate, transfer and create shop tokens, Analytics is read-only, Operation and Maintenance manage customers, licenses and product details, Admin can do everything. Use the least privileged role you need.
+API key (`apiKey`). Get one from the NetLicensing Management Console or the token service (the vendor's [security page](https://netlicensing.io/wiki/security) does not name a console tab); each key has a role. Tama sends it as HTTP Basic with the literal username `apiKey` and the key as the password. The key's role limits which tools work: Licensee keys only validate, transfer and create shop tokens, Analytics is read-only, Operation and Maintenance manage customers, licenses and product details, Admin can do everything. Use the least privileged role you need.
 
 HTTP Basic with your account username and password gives super-admin access and is deliberately not offered. NetLicensing has no OAuth, so there is no redirect URI to register.
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/data247",
+  "name": "@tama/data247",
   "description": "Phone, email, address and identity lookups, DNC checks and fraud screening with Data247, through Data247's official MCP server.",
   "private": true,
   "type": "module",

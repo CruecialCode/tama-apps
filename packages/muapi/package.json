@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/muapi",
+  "name": "@tama/muapi",
   "description": "Generate images, video, audio and 3D with MuAPI's 500+ models: submit jobs, poll predictions, manage keys and account credits.",
   "private": true,
   "type": "module",

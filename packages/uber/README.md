@@ -4,7 +4,7 @@ Covers the Uber Riders API (v1.2): product lists, price and time estimates, ride
 
 ## Auth
 
-OAuth 2.0 only. Create an app at https://developer.uber.com/dashboard (a personal Uber account is required; organization accounts are not supported), then enter its client ID and secret on the connect page. Register the Executor redirect URI in the app's Auth settings. Authorization uses `https://auth.uber.com/oauth/v2/authorize` and token requests send client credentials in the body. Scopes requested: `profile history places offline_access request request_receipt`.
+OAuth 2.0 only. Create an app at https://developer.uber.com/dashboard (a personal Uber account is required; organization accounts are not supported), then enter its client ID and secret on the connect page. Register the Tama redirect URI in the app's Auth settings. Authorization uses `https://auth.uber.com/oauth/v2/authorize` and token requests send client credentials in the body. Scopes requested: `profile history places offline_access request request_receipt`.
 
 ## Known gaps
 

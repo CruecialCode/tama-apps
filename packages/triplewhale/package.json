@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/triplewhale",
+  "name": "@tama/triplewhale",
   "description": "Metrics, attribution and store analytics in Triple Whale, through Triple Whale's official MCP server.",
   "private": true,
   "type": "module",

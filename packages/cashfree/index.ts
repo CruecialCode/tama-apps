@@ -44,7 +44,7 @@ const cashfree = defineProvider({
   async health({ account, fetch, signal }) {
     const origin = environments[environmentOf(account.fields.environment)];
     // Read-only lookup of an order id that does not exist: 404 means the keys were accepted.
-    const response = await fetch(`${origin}/pg/orders/executor_health_check`, {
+    const response = await fetch(`${origin}/pg/orders/tama_health_check`, {
       signal,
       headers: {
         "x-api-version": "2026-01-01",

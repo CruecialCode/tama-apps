@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/godaddy",
+  "name": "@tama/godaddy",
   "description": "Search, register and manage domains and DNS records on GoDaddy, with AI domain suggestions.",
   "private": true,
   "type": "module",

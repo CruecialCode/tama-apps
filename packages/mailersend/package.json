@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailersend",
+  "name": "@tama/mailersend",
   "description": "Send and manage transactional email and SMS with MailerSend: messages, domains, templates, webhooks, suppressions, inbound routes and analytics.",
   "private": true,
   "type": "module",

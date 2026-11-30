@@ -19,7 +19,7 @@ Auth:
   server `https://api.app.mrscraper.com`, PKCE S256, dynamic client registration,
   scopes `scrape:read`, `scrape:write`, `account:read`, plus `offline_access` for
   refresh tokens). The OAuth client is registered automatically through dynamic
-  client registration with Executor's own callback URL, so you create no OAuth
+  client registration with Tama's own callback URL, so you create no OAuth
   app and enter no redirect URI; just click connect and approve.
 
 Approvals: every tool the server does not mark read-only asks for approval, and

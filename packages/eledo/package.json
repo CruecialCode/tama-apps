@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/eledo",
+  "name": "@tama/eledo",
   "description": "Eledo PDF: list templates, read template schemas and generate PDF documents from structured data.",
   "private": true,
   "type": "module",

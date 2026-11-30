@@ -20,7 +20,7 @@ import { always } from "apps/operations/approval";
 import { icons } from "./icon.js";
 
 // Every Bubble app has its own host (appname.bubbleapps.io). Apps on a custom domain are not
-// covered: Executor must know the hosts that may receive the API token.
+// covered: Tama must know the hosts that may receive the API token.
 const bubble = defineProvider({
   name: "Bubble",
   hosts: ["*.bubbleapps.io"],

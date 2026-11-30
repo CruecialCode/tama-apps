@@ -25,7 +25,7 @@ All three methods send credentials as request parameters, as the API documents.
 - **OAuth 2.0**: enter the client id and secret of your app on the connect page. Authorization
   goes through `https://stackoverflow.com/oauth`, tokens through the JSON token endpoint
   `https://stackoverflow.com/oauth/access_token/json`. In the app's settings enable the OAuth
-  Domain and add Executor's callback URL. Scopes: `no_expiry` (token does not expire),
+  Domain and add Tama's callback URL. Scopes: `no_expiry` (token does not expire),
   `read_inbox`, `write_access`, `private_info`.
 
 ## Gaps

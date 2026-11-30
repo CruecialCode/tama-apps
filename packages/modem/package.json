@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/modem",
+  "name": "@tama/modem",
   "description": "Modem customer-conversation insights: topics, people, companies, channels, stories and automations, plus Modem's MCP server.",
   "private": true,
   "type": "module",

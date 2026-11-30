@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/shopware",
+  "name": "@tama/shopware",
   "description": "Products, orders, customers, categories, media, stock and the rest of the Shopware 6 Admin API for a Shopware shop.",
   "private": true,
   "type": "module",

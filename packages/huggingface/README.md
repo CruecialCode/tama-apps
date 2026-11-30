@@ -13,7 +13,7 @@ https://huggingface.co/.well-known/openapi.json, loaded live. All operations are
 - User access token: create one at https://huggingface.co/settings/tokens (fine-grained
   or write/read) and paste it when connecting. Sent as a bearer token.
 - OAuth: create an OAuth app at https://huggingface.co/settings/applications/new,
-  register the redirect URI that Executor provides for this connection (Hugging Face
+  register the redirect URI that Tama provides for this connection (Hugging Face
   requires an exact match with the registered URI), and enter its client ID and
   secret. Endpoints come from https://huggingface.co/.well-known/openid-configuration.
   Requested scopes (enable the same ones on the app): `openid profile read-repos

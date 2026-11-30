@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/squarespace",
+  "name": "@tama/squarespace",
   "description": "Squarespace Commerce: orders, products, inventory, contacts, discounts and transactions for a merchant site.",
   "private": true,
   "type": "module",

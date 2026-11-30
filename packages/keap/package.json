@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/keap",
+  "name": "@tama/keap",
   "description": "Contacts, companies, opportunities, orders, products, tags, automations, campaigns, emails and the rest of the Keap CRM REST API.",
   "private": true,
   "type": "module",

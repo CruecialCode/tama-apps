@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gagelist",
+  "name": "@tama/gagelist",
   "description": "GageList calibration management: gage records, calibration records, manufacturers and account status via the GageList API.",
   "private": true,
   "type": "module",

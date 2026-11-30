@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/elorus",
+  "name": "@tama/elorus",
   "description": "Elorus invoicing and time tracking: contacts, invoices, estimates, bills, expenses, payments, projects and time entries.",
   "private": true,
   "type": "module",

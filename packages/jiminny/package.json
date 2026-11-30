@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jiminny",
+  "name": "@tama/jiminny",
   "description": "Jiminny conversation intelligence: activities, transcripts, summaries, action items, questions, triggers, comments, AI scorecards, coaching feedback, users and webhooks.",
   "private": true,
   "type": "module",

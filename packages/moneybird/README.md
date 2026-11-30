@@ -9,7 +9,7 @@ Moneybird also runs official remote MCP servers (`https://moneybird.com/mcp/v1/r
 ## Auth
 
 - **Personal API token** (`token`): create one at https://moneybird.com/user/applications/new, choose "personal API token" and tick the scopes you need. It grants access to the user's whole account.
-- **OAuth** (`oauth`): register an external OAuth application at the same page, then enter its Client ID and Client Secret on the connect page. Add Executor's redirect URI to the application. Requested scopes: `sales_invoices`, `documents`, `estimates`, `bank`, `time_entries`, `settings`.
+- **OAuth** (`oauth`): register an external OAuth application at the same page, then enter its Client ID and Client Secret on the connect page. Add Tama's redirect URI to the application. Requested scopes: `sales_invoices`, `documents`, `estimates`, `bank`, `time_entries`, `settings`.
 
 ## Known gaps
 

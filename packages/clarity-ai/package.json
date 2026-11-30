@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clarity-ai",
+  "name": "@tama/clarity-ai",
   "description": "Simulate SFDR 2.0 fund classifications from fund name, ISIN or CUSIP with Clarity AI, through Clarity AI's official MCP server.",
   "private": true,
   "type": "module",

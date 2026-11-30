@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/carbone",
+  "name": "@tama/carbone",
   "description": "Generate and convert documents with Carbone: manage templates, render DOCX, XLSX, PPTX and HTML templates to PDF and other formats.",
   "private": true,
   "type": "module",

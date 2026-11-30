@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tomba",
+  "name": "@tama/tomba",
   "description": "Find, verify and enrich B2B email addresses, phone numbers and companies, and manage leads, through Tomba's official MCP server.",
   "private": true,
   "type": "module",

@@ -12,7 +12,7 @@ OpenAPI, vendored as `openapi.json`. Google publishes the People API only as a D
 
 ## Auth
 
-OAuth 2.0 only; Google has no user API keys for private contact data. Create an OAuth client of type "Web application" in Google Cloud Console (APIs & Services > Credentials), enable the People API for the project, and configure the consent screen (add test users while the app is unverified). Add Executor's OAuth redirect URI shown on the connect page to the client's authorized redirect URIs. Scopes: `contacts` (read and write), `contacts.other.readonly`, `directory.readonly`, plus `openid email profile` for the health check; `access_type=offline` and `prompt=consent` ensure a refresh token. These are sensitive scopes, so production use needs Google OAuth verification. Discovery is from `https://accounts.google.com`. Not verified with a real account.
+OAuth 2.0 only; Google has no user API keys for private contact data. Create an OAuth client of type "Web application" in Google Cloud Console (APIs & Services > Credentials), enable the People API for the project, and configure the consent screen (add test users while the app is unverified). Add Tama's OAuth redirect URI shown on the connect page to the client's authorized redirect URIs. Scopes: `contacts` (read and write), `contacts.other.readonly`, `directory.readonly`, plus `openid email profile` for the health check; `access_type=offline` and `prompt=consent` ensure a refresh token. These are sensitive scopes, so production use needs Google OAuth verification. Discovery is from `https://accounts.google.com`. Not verified with a real account.
 
 ## Known gaps
 

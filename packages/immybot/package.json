@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/immybot",
+  "name": "@tama/immybot",
   "description": "Tenants, computers, maintenance sessions, software, deployments and people in an ImmyBot instance.",
   "private": true,
   "type": "module",

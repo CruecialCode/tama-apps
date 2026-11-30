@@ -19,7 +19,7 @@ import { icons } from "./icon.js";
 
 const base = "https://api.myob.com/accountright";
 
-// MYOB requires the developer app's API key (its client id) in x-myobapi-key on every request, and Executor does
+// MYOB requires the developer app's API key (its client id) in x-myobapi-key on every request, and Tama does
 // not expose an OAuth account's client id to app code, so the key is its own account requirement.
 const developerApp = defineProvider({
   name: "MYOB developer app key",

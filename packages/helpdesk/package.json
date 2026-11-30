@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/helpdesk",
+  "name": "@tama/helpdesk",
   "description": "HelpDesk.com ticketing: tickets, agents, teams, tags, macros, rules, mailboxes, webhooks and reports.",
   "private": true,
   "type": "module",

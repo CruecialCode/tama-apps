@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docsumo",
+  "name": "@tama/docsumo",
   "description": "Docsumo document AI: upload documents, fetch extracted data, review and manage documents.",
   "private": true,
   "type": "module",

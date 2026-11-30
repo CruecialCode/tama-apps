@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-ads",
+  "name": "@tama/google-ads",
   "description": "Google Ads campaigns, GAQL reporting, mutations, keyword planning and audience insights through the Google Ads API.",
   "private": true,
   "type": "module",

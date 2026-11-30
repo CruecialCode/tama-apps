@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/boldsign",
+  "name": "@tama/boldsign",
   "description": "BoldSign eSignature: send documents for signature, manage templates, contacts, users, teams, brands and sender identities.",
   "private": true,
   "type": "module",

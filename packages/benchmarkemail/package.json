@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/benchmarkemail",
+  "name": "@tama/benchmarkemail",
   "description": "Benchmark Email marketing: contact lists and contacts, segments, emails and templates, automations, A/B tests, reports and webhooks.",
   "private": true,
   "type": "module",

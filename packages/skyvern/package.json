@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/skyvern",
+  "name": "@tama/skyvern",
   "description": "Automate browser workflows with Skyvern AI agents: tasks, workflows, runs, browser sessions, credentials and artifacts.",
   "private": true,
   "type": "module",

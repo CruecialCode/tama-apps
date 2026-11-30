@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/maximizer",
+  "name": "@tama/maximizer",
   "description": "Maximizer CRM contacts and companies, leads, opportunities, tasks, notes, appointments, cases and campaigns through the Octopus API.",
   "private": true,
   "type": "module",

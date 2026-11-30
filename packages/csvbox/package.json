@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/csvbox",
+  "name": "@tama/csvbox",
   "description": "Manage CSVBox importer sheets (columns, validation, destinations, webhooks) and submit spreadsheet files to them through the File API.",
   "private": true,
   "type": "module",

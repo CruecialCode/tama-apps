@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/appointo",
+  "name": "@tama/appointo",
   "description": "Appointo appointment booking for Shopify: products, appointments, availability, bookings and subscription contracts.",
   "private": true,
   "type": "module",

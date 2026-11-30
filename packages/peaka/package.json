@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/peaka",
+  "name": "@tama/peaka",
   "description": "Manage Peaka organizations, projects, data connections, catalogs, queries and semantic catalogs.",
   "private": true,
   "type": "module",

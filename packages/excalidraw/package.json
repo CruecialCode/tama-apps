@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/excalidraw",
+  "name": "@tama/excalidraw",
   "description": "Create hand-drawn style Excalidraw diagrams, export them to shareable links and save checkpoints, through Excalidraw's official MCP server.",
   "private": true,
   "type": "module",

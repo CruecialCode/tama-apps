@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/btcpayserver",
+  "name": "@tama/btcpayserver",
   "description": "Accept Bitcoin payments with a self-hosted BTCPay Server: stores, invoices, payment requests, pull payments, payouts, wallets, apps and webhooks.",
   "private": true,
   "type": "module",

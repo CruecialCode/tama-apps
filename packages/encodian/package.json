@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/encodian",
+  "name": "@tama/encodian",
   "description": "Encodian Flowr document automation: Word, PDF, Excel, PowerPoint, image, barcode and format conversion actions, plus general and utility actions.",
   "private": true,
   "type": "module",

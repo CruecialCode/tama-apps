@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/scrapecreators",
+  "name": "@tama/scrapecreators",
   "description": "Scrape public social media data with ScrapeCreators: profiles, posts, videos, comments and ads across TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Reddit and more.",
   "private": true,
   "type": "module",

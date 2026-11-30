@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apple-calendar",
+  "name": "@tama/apple-calendar",
   "description": "iCloud calendars, events and reminders in Apple Calendar over CalDAV.",
   "private": true,
   "type": "module",

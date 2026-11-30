@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/onshape",
+  "name": "@tama/onshape",
   "description": "Onshape CAD documents, parts, assemblies, drawings, versions, exports, translations and teams through the REST API.",
   "private": true,
   "type": "module",

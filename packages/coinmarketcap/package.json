@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/coinmarketcap",
+  "name": "@tama/coinmarketcap",
   "description": "Cryptocurrency market data from CoinMarketCap: listings, quotes, OHLCV, exchanges, global metrics, DEX data and tools.",
   "private": true,
   "type": "module",

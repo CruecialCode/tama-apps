@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gotable",
+  "name": "@tama/gotable",
   "description": "Manage GoTable restaurant reservations, guests, offers, tables, availability, reviews and webhooks.",
   "private": true,
   "type": "module",

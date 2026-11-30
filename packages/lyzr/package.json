@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lyzr",
+  "name": "@tama/lyzr",
   "description": "Build, run and manage AI agents in Lyzr Agent Studio: agents, sessions, knowledge bases, tools, workflows and more.",
   "private": true,
   "type": "module",

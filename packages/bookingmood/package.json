@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bookingmood",
+  "name": "@tama/bookingmood",
   "description": "Manage a Bookingmood vacation-rental business: products, bookings, contacts, payments, invoices, pricing, coupons, messages, tasks, sites and webhooks, plus availability search and the booking flow.",
   "private": true,
   "type": "module",

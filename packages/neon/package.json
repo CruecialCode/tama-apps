@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/neon",
+  "name": "@tama/neon",
   "description": "Manage Neon serverless Postgres: projects, branches, endpoints, databases, roles, operations, API keys and organizations.",
   "private": true,
   "type": "module",

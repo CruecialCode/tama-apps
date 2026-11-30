@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/exist",
+  "name": "@tama/exist",
   "description": "Read Exist personal analytics (attributes, averages, correlations, insights) and write values to owned attributes.",
   "private": true,
   "type": "module",

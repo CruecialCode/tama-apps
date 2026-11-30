@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/leexi",
+  "name": "@tama/leexi",
   "description": "Leexi AI notetaker: calls, call notes, meeting events, users and teams.",
   "private": true,
   "type": "module",

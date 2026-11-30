@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/npm",
+  "name": "@tama/npm",
   "description": "Search and inspect npm packages, manage dist-tags, access, organizations and teams, read download counts and audit dependencies.",
   "private": true,
   "type": "module",

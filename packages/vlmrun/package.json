@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vlmrun",
+  "name": "@tama/vlmrun",
   "description": "Visual AI for documents, images, video and audio: structured extraction, agents, predictions, files and skills with VLM Run.",
   "private": true,
   "type": "module",

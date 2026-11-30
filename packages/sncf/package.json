@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sncf",
+  "name": "@tama/sncf",
   "description": "SNCF passenger information via the Navitia-based SNCF API: journeys, places, stations, departures, arrivals, lines and disruptions.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/affinity",
+  "name": "@tama/affinity",
   "description": "Affinity relationship intelligence CRM: companies, persons, opportunities, lists, notes, interactions and field data.",
   "private": true,
   "type": "module",

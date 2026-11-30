@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tapclicks",
+  "name": "@tama/tapclicks",
   "description": "TapClicks marketing reporting: clients, client groups, clusters, services and data views, users, roles, executive summaries, leads and orders.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-admin",
+  "name": "@tama/google-admin",
   "description": "Google Workspace Admin SDK: users, groups, org units, devices, roles, domains, audit reports and data transfers.",
   "private": true,
   "type": "module",

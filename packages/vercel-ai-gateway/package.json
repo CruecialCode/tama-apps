@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vercel-ai-gateway",
+  "name": "@tama/vercel-ai-gateway",
   "description": "Vercel AI Gateway: discover models, run chat, messages, responses and embeddings, and check credits, generations and spend.",
   "private": true,
   "type": "module",

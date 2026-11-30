@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/servicem8",
+  "name": "@tama/servicem8",
   "description": "Field service jobs, clients, quotes, invoices, scheduling, staff, assets, attachments and messaging in ServiceM8.",
   "private": true,
   "type": "module",

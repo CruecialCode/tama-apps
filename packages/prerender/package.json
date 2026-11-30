@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/prerender",
+  "name": "@tama/prerender",
   "description": "Prerender.io: recache URLs, search the cache, submit sitemaps, clear cached pages and tune the render queue speed.",
   "private": true,
   "type": "module",

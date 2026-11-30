@@ -111,7 +111,7 @@ const twitch = defineProvider({
 
 type Account = { method: "token"; fields: { token: string } } | { method: "oauth"; fields: { access_token: string } };
 
-// Helix wants the app's Client-Id next to the token. Executor does not hand the OAuth client id to the
+// Helix wants the app's Client-Id next to the token. Tama does not hand the OAuth client id to the
 // app, but Twitch's validate endpoint reports the client a token was issued to.
 async function credentials(account: Account, fetcher: typeof fetch, signal: AbortSignal | undefined) {
   const token = account.method === "oauth" ? account.fields.access_token : account.fields.token;

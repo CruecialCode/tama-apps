@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/optimoroute",
+  "name": "@tama/optimoroute",
   "description": "Route planning and dispatch with OptimoRoute: orders, routes, planning runs, driver parameters and completion details.",
   "private": true,
   "type": "module",

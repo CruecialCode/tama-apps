@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/booqable",
+  "name": "@tama/booqable",
   "description": "Booqable rental software: orders, customers, products, bundles, stock, availability, pricing, payments, documents and webhooks.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gitea",
+  "name": "@tama/gitea",
   "description": "Repositories, issues, pull requests, organizations, releases, Actions and the rest of the Gitea REST API, on gitea.com or a self-hosted instance.",
   "private": true,
   "type": "module",

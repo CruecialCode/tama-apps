@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/perk",
+  "name": "@tama/perk",
   "description": "Trips, flights and hotels, expenses, invoices, reporting, policy and events in Perk (formerly TravelPerk), through Perk's official MCP server.",
   "private": true,
   "type": "module",

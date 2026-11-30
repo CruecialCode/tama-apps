@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/imagerouter",
+  "name": "@tama/imagerouter",
   "description": "Generate images, videos and text with ImageRouter: image and video generation, image edits, chat, responses, models and credits.",
   "private": true,
   "type": "module",

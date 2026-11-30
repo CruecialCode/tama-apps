@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/neuronwriter",
+  "name": "@tama/neuronwriter",
   "description": "NeuronWriter semantic SEO content analysis: projects, keyword queries, term recommendations, content import and scoring.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bitwarden",
+  "name": "@tama/bitwarden",
   "description": "Bitwarden Public API for organizations: members, groups, collections, policies, event logs and directory import.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/uptimerobot",
+  "name": "@tama/uptimerobot",
   "description": "Monitor uptime with UptimeRobot: monitors, incidents, status pages, maintenance windows, alert contacts, tags and integrations.",
   "private": true,
   "type": "module",

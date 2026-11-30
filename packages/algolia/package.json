@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/algolia",
+  "name": "@tama/algolia",
   "description": "Algolia: search and manage indices, records, settings, rules and API keys, plus Recommend, Analytics, A/B testing, Insights, Monitoring, Ingestion, Personalization and Query Suggestions.",
   "private": true,
   "type": "module",

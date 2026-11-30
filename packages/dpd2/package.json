@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dpd2",
+  "name": "@tama/dpd2",
   "description": "DPD (Digital Product Delivery): storefronts, products, purchases, customers and subscribers.",
   "private": true,
   "type": "module",

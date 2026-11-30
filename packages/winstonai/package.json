@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/winstonai",
+  "name": "@tama/winstonai",
   "description": "Detect AI-generated text and images, check plagiarism, fact-check and compare texts with Winston AI.",
   "private": true,
   "type": "module",

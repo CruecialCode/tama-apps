@@ -6,4 +6,4 @@ Interface: hand-written tools over the Discogs REST API at https://api.discogs.c
 
 Auth: personal access token. Create one at https://www.discogs.com/settings/developers ("Generate new token"); it is sent as `Authorization: Discogs token=...`. Health check calls `/oauth/identity`.
 
-Known gaps: Discogs' user-created OAuth apps use OAuth 1.0a, which Executor's OAuth support does not cover, so only the token is offered. Image URLs need authentication and are returned as links only. Database contribution endpoints, release submission and inventory CSV export/upload are not exposed. Discogs rate-limits to 60 requests per minute when authenticated.
+Known gaps: Discogs' user-created OAuth apps use OAuth 1.0a, which Tama's OAuth support does not cover, so only the token is offered. Image URLs need authentication and are returned as links only. Database contribution endpoints, release submission and inventory CSV export/upload are not exposed. Discogs rate-limits to 60 requests per minute when authenticated.

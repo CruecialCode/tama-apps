@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/withpica",
+  "name": "@tama/withpica",
   "description": "Works, recordings, credits, people, agreements and projects in withPICA's music catalogue, through withPICA's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/followupboss",
+  "name": "@tama/followupboss",
   "description": "Follow Up Boss real estate CRM: people, events, deals, tasks, notes, calls, appointments, action plans, automations, pipelines, webhooks and more.",
   "private": true,
   "type": "module",

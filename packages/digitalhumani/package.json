@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/digitalhumani",
+  "name": "@tama/digitalhumani",
   "description": "Plant trees through Digital Humani's reforestation API: browse projects, submit planting requests and read tree counts.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/braze",
+  "name": "@tama/braze",
   "description": "Braze campaigns, Canvases, segments, catalogs, templates, content blocks, events, KPIs and sends, through Braze's official MCP server.",
   "private": true,
   "type": "module",

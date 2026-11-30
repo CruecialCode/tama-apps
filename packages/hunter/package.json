@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hunter",
+  "name": "@tama/hunter",
   "description": "Find and verify professional email addresses with Hunter: domain search, email finder, verifier, leads, campaigns and sequences.",
   "private": true,
   "type": "module",

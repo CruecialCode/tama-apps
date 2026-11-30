@@ -5,7 +5,7 @@ Search the Spotify catalog (tracks, albums, artists, shows, episodes, audiobooks
 **Interface:** OpenAPI. Spotify's official document, https://developer.spotify.com/reference/web-api/open-api-schema.yaml, served against `https://api.spotify.com/v1`.
 
 **Auth:** OAuth 2.0 authorization code only. Spotify issues no personal access tokens, and its client-credentials flow cannot reach user data, so no API key method is offered.
-Create an app at https://developer.spotify.com/dashboard, copy its Client ID and Client Secret into the connect page, and add Executor's callback URL shown there as a Redirect URI on the app (Spotify matches it exactly). Scopes requested cover the generated tools (playlists, library, follow, top items, recently played, playback read and control, image upload); `streaming` and `app-remote-control` are left out because they are for in-app SDK players.
+Create an app at https://developer.spotify.com/dashboard, copy its Client ID and Client Secret into the connect page, and add Tama's callback URL shown there as a Redirect URI on the app (Spotify matches it exactly). Scopes requested cover the generated tools (playlists, library, follow, top items, recently played, playback read and control, image upload); `streaming` and `app-remote-control` are left out because they are for in-app SDK players.
 
 **Known gaps:**
 - Spotify apps in development mode only serve users added under "User Management" in the dashboard, and playback control requires a Premium account.

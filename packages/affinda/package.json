@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/affinda",
+  "name": "@tama/affinda",
   "description": "Affinda document AI: parse resumes, invoices, receipts and custom documents, manage workspaces, collections, data points, search and matching.",
   "private": true,
   "type": "module",

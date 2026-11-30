@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/firefish",
+  "name": "@tama/firefish",
   "description": "Firefish recruitment CRM: candidates, contacts, companies, leads, jobs, placements, shift bookings, timesheets, adverts, actions and call notes.",
   "private": true,
   "type": "module",

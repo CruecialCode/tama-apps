@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/nocrmio",
+  "name": "@tama/nocrmio",
   "description": "noCRM.io lead management: leads, comments, client folders, pipelines, users, teams, prospecting lists and webhooks.",
   "private": true,
   "type": "module",

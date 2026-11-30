@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/nooks",
+  "name": "@tama/nooks",
   "description": "Nooks sales engagement: sequences, steps, prospects, accounts, enrollments, calls, emails, tasks, notes, mailboxes and users.",
   "private": true,
   "type": "module",

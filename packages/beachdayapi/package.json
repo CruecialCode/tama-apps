@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/beachdayapi",
+  "name": "@tama/beachdayapi",
   "description": "Search beaches and get conditions, water quality, tide predictions, rules, amenities, country coverage and Beach Day Scores from Beach Day API.",
   "private": true,
   "type": "module",

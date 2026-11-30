@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mapbox",
+  "name": "@tama/mapbox",
   "description": "Mapbox geocoding, search, routing, isochrones, static maps and geospatial tools, through Mapbox's official hosted MCP server.",
   "private": true,
   "type": "module",

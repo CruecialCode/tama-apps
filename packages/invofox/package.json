@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/invofox",
+  "name": "@tama/invofox",
   "description": "Extract structured data from invoices and business documents with Invofox: uploads, documents, OCR, companies, providers, clients and users.",
   "private": true,
   "type": "module",

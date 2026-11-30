@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/polymarket-us",
+  "name": "@tama/polymarket-us",
   "description": "Polymarket US prediction markets: events, markets, order books, series, sports, search, orders, portfolio, RFQs and combos.",
   "private": true,
   "type": "module",

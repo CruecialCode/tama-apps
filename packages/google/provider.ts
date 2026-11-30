@@ -2,7 +2,7 @@ import { decodeJson, defineProvider, oauth2, object, string } from "apps";
 
 const Profile = object({ emailAddress: string() });
 
-// Every scope here is on Executor for Google's allowlist, so Executor Cloud can offer its hosted
+// Every scope here is on Tama for Google's allowlist, so Tama Cloud can offer its hosted
 // client. Google Chat is left out: its chat.* scopes are not on that list.
 export const google = defineProvider({
   name: "Google",

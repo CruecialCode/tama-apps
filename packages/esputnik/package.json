@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/esputnik",
+  "name": "@tama/esputnik",
   "description": "Contacts, segments, events, message templates, sending, workflows and analytics in eSputnik, through eSputnik's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/debounce",
+  "name": "@tama/debounce",
   "description": "DeBounce email validation: single and bulk validation, reverse lookup, disposable detection, credit balance and usage history.",
   "private": true,
   "type": "module",

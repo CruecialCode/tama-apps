@@ -14,7 +14,7 @@ is the interface.
 Auth:
 
 - OAuth (`oauth`): the server publishes OAuth metadata (scope `api`, requested by the code) and a
-  dynamic client registration endpoint (`/oauth/register`), so Executor registers
+  dynamic client registration endpoint (`/oauth/register`), so Tama registers
   its own client; no manual OAuth app is needed. The redirect URI is shown
   on the connect page.
 

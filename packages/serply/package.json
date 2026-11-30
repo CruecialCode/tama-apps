@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/serply",
+  "name": "@tama/serply",
   "description": "Live Google, Bing, News, Scholar, Maps, Jobs, Reddit and web scraping results through Serply's official hosted MCP server.",
   "private": true,
   "type": "module",

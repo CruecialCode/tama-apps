@@ -17,7 +17,7 @@ import { always } from "apps/operations/approval";
 import { icons } from "./icon.js";
 
 const base = "https://api.ln.ht/v1";
-const userAgent = "executor-linkhut/0.0.1";
+const userAgent = "tama-linkhut/0.0.1";
 // Linkhut asks for at least one second between requests and to back off on 500/999.
 const minGapMs = 1000;
 const backoffMs = 2000;

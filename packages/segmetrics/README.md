@@ -1,6 +1,6 @@
 # SegMetrics
 
-Query SegMetrics marketing analytics (saved reports, customer journeys and attribution data) from Executor.
+Query SegMetrics marketing analytics (saved reports, customer journeys and attribution data) from Tama.
 
 Interface: SegMetrics' official remote MCP server at `https://app.segmetrics.io/mcp` (read-only, per SegMetrics). The server publishes OAuth metadata and dynamic client registration, so the package uses `oauth2({ discover })` with scopes `mcp:tools` and `mcp:resources`. Tools are listed from the server at runtime; any tool without `readOnlyHint` asks for approval.
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hail",
+  "name": "@tama/hail",
   "description": "Email, SMS and agentic phone calls for AI agents: calls, agents, numbers, emails, domains, SMS, contacts and webhooks.",
   "private": true,
   "type": "module",

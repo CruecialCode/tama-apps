@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/shipengine",
+  "name": "@tama/shipengine",
   "description": "Shipping labels, rates, tracking, address validation, carriers, shipments, batches and warehouses with ShipEngine (ShipStation API).",
   "private": true,
   "type": "module",

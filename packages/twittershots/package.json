@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/twittershots",
+  "name": "@tama/twittershots",
   "description": "TwitterShots: render public X (Twitter) posts as screenshots, fetch post content as Markdown, and check API quota.",
   "private": true,
   "type": "module",

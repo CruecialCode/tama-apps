@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/economic",
+  "name": "@tama/economic",
   "description": "Visma e-conomic accounting: customers, suppliers, products, invoicing and quote-to-cash, journals, accounts, booked entries, accounting years, budgets, dimensions, projects and subscriptions.",
   "private": true,
   "type": "module",

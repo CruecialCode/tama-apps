@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/removebg",
+  "name": "@tama/removebg",
   "description": "Remove image backgrounds with remove.bg: background removal, image improvement and account credit balance.",
   "private": true,
   "type": "module",

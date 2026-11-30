@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/podium",
+  "name": "@tama/podium",
   "description": "Podium messaging, contacts, conversations, reviews, campaigns, payments, appointments and locations.",
   "private": true,
   "type": "module",

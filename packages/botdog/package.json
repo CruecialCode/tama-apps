@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/botdog",
+  "name": "@tama/botdog",
   "description": "Run LinkedIn outreach with Botdog: campaigns, leads, lists, blacklists, snippets, messaging, accounts, webhooks and analytics.",
   "private": true,
   "type": "module",

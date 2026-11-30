@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gorgias",
+  "name": "@tama/gorgias",
   "description": "Gorgias helpdesk: tickets, customers, macros, rules, views, help center, AI Agent setup and reporting, through Gorgias's official MCP server.",
   "private": true,
   "type": "module",

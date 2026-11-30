@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/databox",
+  "name": "@tama/databox",
   "description": "Databox analytics: data sources, datasets, metrics and data ingestion, through Databox's official MCP server.",
   "private": true,
   "type": "module",

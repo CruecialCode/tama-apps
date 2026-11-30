@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kit",
+  "name": "@tama/kit",
   "description": "Kit (formerly ConvertKit): subscribers, tags, forms, sequences, broadcasts, custom fields, purchases and webhooks.",
   "private": true,
   "type": "module",

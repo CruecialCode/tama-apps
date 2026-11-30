@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/peerdom",
+  "name": "@tama/peerdom",
   "description": "Peerdom organization maps: peers, roles, groups, projects, goals, maps, pages, cards and custom fields.",
   "private": true,
   "type": "module",

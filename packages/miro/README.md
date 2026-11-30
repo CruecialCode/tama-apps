@@ -8,8 +8,8 @@ OpenAPI, from Miro's official specification for the REST API v2 in [miroapp/api-
 
 ## Auth
 
-- **Access token** (`token`): create an app at [miro.com/app/settings/user-profile/apps](https://miro.com/app/settings/user-profile/apps), open it and use "Install app and get OAuth token" to get a token for your own team. Paste it into Executor.
-- **OAuth 2.0** (`oauth`): use the same Miro app. In its settings add the redirect URI shown on Executor's connect page, then paste the client id and client secret there. Scopes requested: `boards:read`, `boards:write`, `organizations:read`, `organizations:teams:read`, `organizations:teams:write`. The organization scopes only work for Enterprise plans.
+- **Access token** (`token`): create an app at [miro.com/app/settings/user-profile/apps](https://miro.com/app/settings/user-profile/apps), open it and use "Install app and get OAuth token" to get a token for your own team. Paste it into Tama.
+- **OAuth 2.0** (`oauth`): use the same Miro app. In its settings add the redirect URI shown on Tama's connect page, then paste the client id and client secret there. Scopes requested: `boards:read`, `boards:write`, `organizations:read`, `organizations:teams:read`, `organizations:teams:write`. The organization scopes only work for Enterprise plans.
 
 ## Known gaps
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/connectsecure",
+  "name": "@tama/connectsecure",
   "description": "ConnectSecure vulnerability and compliance management for MSPs: companies, agents, assets, vulnerabilities, patches, reports, compliance, Active Directory, attack surface and external scans.",
   "private": true,
   "type": "module",

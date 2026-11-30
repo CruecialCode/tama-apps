@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zohobooks",
+  "name": "@tama/zohobooks",
   "description": "Zoho Books: invoices, bills, estimates, contacts, items, payments, expenses, banking, journals, projects, taxes and the rest of the Books REST API.",
   "private": true,
   "type": "module",

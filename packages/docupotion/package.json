@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docupotion",
+  "name": "@tama/docupotion",
   "description": "Generate PDF and PNG documents from DocuPotion templates and data, list templates and check usage.",
   "private": true,
   "type": "module",

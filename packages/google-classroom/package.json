@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-classroom",
+  "name": "@tama/google-classroom",
   "description": "Courses, rosters, coursework, announcements, submissions and invitations in Google Classroom.",
   "private": true,
   "type": "module",

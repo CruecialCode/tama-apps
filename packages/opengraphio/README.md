@@ -6,6 +6,6 @@ OpenGraph.io retrieves Open Graph data from websites, even those without proper 
 
 **Auth:**
 - App ID (`apiKey`): create or copy an App ID in the dashboard at https://dashboard.opengraph.io. It is sent as the `x-app-id` header to `mcp.opengraph.io` only, as the vendor documents.
-- OAuth (`oauth`): the server advertises OAuth metadata (authorization server `https://dashboard-api.opengraph.io`, dynamic client registration, PKCE S256, scope `mcp`), so Executor discovers everything from the MCP URL. Sign in with your OpenGraph.io account; register the Executor callback URL if asked for a redirect URI.
+- OAuth (`oauth`): the server advertises OAuth metadata (authorization server `https://dashboard-api.opengraph.io`, dynamic client registration, PKCE S256, scope `mcp`), so Tama discovers everything from the MCP URL. Sign in with your OpenGraph.io account; register the Tama callback URL if asked for a redirect URI.
 
 **Known gaps:** the vendor does not publish the MCP tool list in its docs, so tools could not be enumerated without credentials; the health check only verifies the MCP handshake. The REST-only parameters are available only as far as the MCP tools expose them.

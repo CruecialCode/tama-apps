@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/junipermist",
+  "name": "@tama/junipermist",
   "description": "Juniper Mist cloud-managed networking: organizations, sites, access points, switches, WAN edges, clients, WLANs, alarms and the rest of the Mist REST API.",
   "private": true,
   "type": "module",

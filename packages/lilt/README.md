@@ -10,7 +10,7 @@ LILT also runs a remote MCP server at `https://mcp.lilt.com/mcp` (OAuth with dyn
 
 ## Auth
 
-API key (requires LILT's Business plan). Create it in the LILT web app under the account's API settings. Executor sends it as HTTP Basic auth with the key as both username and password, as the spec describes. The spec's query-parameter `key` scheme is dev-only and is not used. Health check: `GET /v2/memories` (the read-only `getMemory` operation without an id).
+API key (requires LILT's Business plan). Create it in the LILT web app under the account's API settings. Tama sends it as HTTP Basic auth with the key as both username and password, as the spec describes. The spec's query-parameter `key` scheme is dev-only and is not used. Health check: `GET /v2/memories` (the read-only `getMemory` operation without an id).
 
 ## Gaps
 

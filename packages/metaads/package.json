@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/metaads",
+  "name": "@tama/metaads",
   "description": "Meta Ads campaigns, ad sets, ads, creatives, catalogs and insights across Facebook and Instagram, through Meta's official Ads MCP server.",
   "private": true,
   "type": "module",

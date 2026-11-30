@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ipregistry",
+  "name": "@tama/ipregistry",
   "description": "IP geolocation, network, company, carrier, threat, autonomous-system and user-agent intelligence with Ipregistry, through its official MCP server.",
   "private": true,
   "type": "module",

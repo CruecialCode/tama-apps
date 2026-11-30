@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bugherd",
+  "name": "@tama/bugherd",
   "description": "BugHerd projects, tasks, comments, attachments, users and webhooks through the official BugHerd API v2.",
   "private": true,
   "type": "module",

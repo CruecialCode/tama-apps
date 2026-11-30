@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/acuityscheduling",
+  "name": "@tama/acuityscheduling",
   "description": "Appointments, appointment types, availability, calendars, clients, blocks, labels, forms, products, certificates and webhooks in Acuity Scheduling.",
   "private": true,
   "type": "module",

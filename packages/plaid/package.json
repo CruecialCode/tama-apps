@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/plaid",
+  "name": "@tama/plaid",
   "description": "Plaid: the Plaid REST API (Link, Auth, Transactions, Balance, Identity, Transfer and more) plus the Plaid Dashboard MCP server for Item diagnostics and analytics.",
   "private": true,
   "type": "module",

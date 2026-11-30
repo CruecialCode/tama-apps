@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pneumatic",
+  "name": "@tama/pneumatic",
   "description": "Pneumatic workflow management: templates, workflow runs, tasks, users and webhooks.",
   "private": true,
   "type": "module",

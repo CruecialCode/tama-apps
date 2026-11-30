@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/folk",
+  "name": "@tama/folk",
   "description": "Manage people, companies, deals, groups, notes, tasks and interactions in the folk CRM.",
   "private": true,
   "type": "module",

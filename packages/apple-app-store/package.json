@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apple-app-store",
+  "name": "@tama/apple-app-store",
   "description": "Apple App Store Connect: apps, builds, TestFlight, versions, reviews, in-app purchases, subscriptions, users and analytics reports.",
   "private": true,
   "type": "module",

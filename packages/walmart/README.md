@@ -7,7 +7,7 @@ The Walmart Marketplace seller APIs: create and manage items, inventory, prices 
 **Auth:** Client ID and client secret. Create them in Seller Center under Settings, API Key Management (https://seller.walmart.com), or in the Developer Portal for solution providers. The package exchanges them at `POST /v3/token` (client credentials, Basic auth) and sends the 15-minute token as `WM_SEC.ACCESS_TOKEN`, with `WM_SVC.NAME` and a generated `WM_QOS.CORRELATION_ID`, on every request.
 
 **Known gaps:**
-- Walmart's OAuth flow for solution providers (seller-authorized access via `login.account.wal-mart.com`) renames the standard authorize parameters (`clientId`, `redirectUri`, `responseType`), which Executor's OAuth cannot express, so only the client-credentials method is offered.
+- Walmart's OAuth flow for solution providers (seller-authorized access via `login.account.wal-mart.com`) renames the standard authorize parameters (`clientId`, `redirectUri`, `responseType`), which Tama's OAuth cannot express, so only the client-credentials method is offered.
 - Operations whose documented path embeds a query string (for example `/v3/feeds?feedType=PRICE_AND_PROMOTION`) are skipped by the generator: 3 in `prices`, 1 in `promotions` and 2 in `paymentReports`. The same feeds are reachable through the `feeds` upload operation with the `feedType` parameter.
 - Advertising (a separate host and auth), the sandbox origin and the Canada, Mexico and Chile marketplaces are not covered.
 - Marketplace API access requires an approved Walmart seller or solution provider account.

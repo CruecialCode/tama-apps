@@ -12,7 +12,7 @@ Two official sources:
 ## Auth
 
 - API key (key ID and key secret, HTTP Basic). Create one in the ClickHouse Cloud console under the "API Keys" tab in the left menu; see https://clickhouse.com/docs/cloud/manage/openapi. Each operation is gated by the key's permissions (the spec's `x-permission-scopes`), so grant the roles you need. The same key authenticates to the MCP server.
-- OAuth 2.0 via dynamic client registration against the MCP server (`oauth2({ discover })`, scope list from the server metadata). It only reaches the MCP tools; the REST API offers no OAuth for third-party apps. The redirect URI is Executor's own callback.
+- OAuth 2.0 via dynamic client registration against the MCP server (`oauth2({ discover })`, scope list from the server metadata). It only reaches the MCP tools; the REST API offers no OAuth for third-party apps. The redirect URI is Tama's own callback.
 
 ## Gaps
 

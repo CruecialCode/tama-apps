@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/productlane",
+  "name": "@tama/productlane",
   "description": "Manage Productlane threads, contacts, companies, changelogs, help docs, projects, issues, tags and workspace settings.",
   "private": true,
   "type": "module",

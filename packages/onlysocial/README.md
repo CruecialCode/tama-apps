@@ -16,7 +16,7 @@ Auth:
   workspace.
 - OAuth (`oauth`): the server publishes RFC 8414 metadata, supports dynamic
   client registration and PKCE, scope `mcp:use`. No OAuth app needs to be
-  created; add the Executor redirect URI if asked.
+  created; add the Tama redirect URI if asked.
 
 Known gaps: OnlySocial also has a REST API (<https://api.onlysocial.io/>) with
 users, receipts, workspace management and subscriptions endpoints, and group

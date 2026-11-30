@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/baserow",
+  "name": "@tama/baserow",
   "description": "Work with Baserow databases: tables, fields, rows, views, files and the rest of the Baserow REST API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pagevitals",
+  "name": "@tama/pagevitals",
   "description": "PageVitals web performance monitoring: websites, pages, Lighthouse test series, CrUX, multistep tests, performance budgets, opportunities and field (RUM) reports.",
   "private": true,
   "type": "module",

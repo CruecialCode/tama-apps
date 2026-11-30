@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/datto-rmm",
+  "name": "@tama/datto-rmm",
   "description": "Datto RMM sites, devices, alerts, jobs, audits, patches, variables and account settings through the Datto RMM API v2.",
   "private": true,
   "type": "module",

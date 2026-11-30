@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hitpay",
+  "name": "@tama/hitpay",
   "description": "Accept payments and manage payment requests, charges, refunds, invoices, subscriptions, payouts and customers with HitPay.",
   "private": true,
   "type": "module",

@@ -4,7 +4,7 @@ Astro is Astronomer's managed Apache Airflow platform (not the Astro web framewo
 
 Interface: remote MCP at https://api.astronomer.io/v1alpha1/astro/mcp (docs: https://docs.astronomer.io/astro).
 
-Auth: OAuth 2.0 with dynamic client registration and PKCE (S256). Executor discovers the metadata from the server, so there is no OAuth app to create; sign in with your Astro account when connecting. The server requests `offline_access` for refresh tokens.
+Auth: OAuth 2.0 with dynamic client registration and PKCE (S256). Tama discovers the metadata from the server, so there is no OAuth app to create; sign in with your Astro account when connecting. The server requests `offline_access` for refresh tokens.
 
 Approvals: every tool that is not annotated `readOnlyHint` requires approval.
 

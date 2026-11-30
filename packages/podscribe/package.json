@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/podscribe",
+  "name": "@tama/podscribe",
   "description": "Podcast advertising verification and attribution with Podscribe: campaigns, impressions, conversions, reports, show and episode search, transcripts, rankers and advertiser management.",
   "private": true,
   "type": "module",

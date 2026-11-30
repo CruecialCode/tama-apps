@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/finlight",
+  "name": "@tama/finlight",
   "description": "Search Finlight financial news, fetch an article by link and list news sources.",
   "private": true,
   "type": "module",

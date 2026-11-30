@@ -14,10 +14,10 @@ no OpenAPI document and covers far fewer operations, so the MCP server is used.
 Auth:
 
 - OAuth (`oauth`): the MCP server publishes OAuth metadata and dynamic client
-  registration (authorization code with PKCE), so Executor registers its own
+  registration (authorization code with PKCE), so Tama registers its own
   client and the user signs in to Zero in the browser and picks the workspace
   the connection may reach. Scopes: `mcp:tools`, `mcp:read`, `mcp:write`. If
-  registration is refused, use the redirect URI shown on Executor's connect page.
+  registration is refused, use the redirect URI shown on Tama's connect page.
 
 Approvals: every tool the server does not mark read-only asks for approval.
 

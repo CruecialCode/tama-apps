@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/skio",
+  "name": "@tama/skio",
   "description": "Subscriptions, subscribers, products, orders and the rest of Skio's GraphQL API.",
   "private": true,
   "type": "module",

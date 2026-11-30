@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/buffer",
+  "name": "@tama/buffer",
   "description": "Channels, posts, scheduling, ideas, tags and analytics from Buffer's GraphQL API.",
   "private": true,
   "type": "module",

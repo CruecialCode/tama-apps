@@ -10,4 +10,4 @@ Why MCP over the hand-written REST tools: the MCP server covers every REST capab
 
 **Icon:** the Ipregistry mark from the vendor's own site (`https://ipregistry.co/assets/ipregistry.svg`); not in Simple Icons.
 
-**Known gaps:** the REST `fields` filter and `hostname=true` options are not exposed by name (the MCP tools define their own inputs). `ipregistry_my_ip` describes the Executor host, not an end user. The server answers an unauthenticated `initialize`, so the health check only proves reachability; bad keys surface on the first tool call. Tool calls spend Ipregistry credits.
+**Known gaps:** the REST `fields` filter and `hostname=true` options are not exposed by name (the MCP tools define their own inputs). `ipregistry_my_ip` describes the Tama host, not an end user. The server answers an unauthenticated `initialize`, so the health check only proves reachability; bad keys surface on the first tool call. Tool calls spend Ipregistry credits.

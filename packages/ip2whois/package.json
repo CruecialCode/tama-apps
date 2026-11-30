@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ip2whois",
+  "name": "@tama/ip2whois",
   "description": "Look up WHOIS records for domains and the domains hosted on an IP address with IP2WHOIS.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cloudbeds",
+  "name": "@tama/cloudbeds",
   "description": "Hotel property management in Cloudbeds: reservations, guests, rooms, rates, availability, payments, housekeeping and groups.",
   "private": true,
   "type": "module",

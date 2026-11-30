@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kustomer",
+  "name": "@tama/kustomer",
   "description": "Kustomer customer service CRM: customers, conversations, messages, notes, companies, users, teams, queues, tags and custom objects.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gosquared",
+  "name": "@tama/gosquared",
   "description": "GoSquared analytics: real-time Now data, historical Trends, People profiles and smart groups, Chat, account settings, webhooks and event tracking.",
   "private": true,
   "type": "module",

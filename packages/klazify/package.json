@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/klazify",
+  "name": "@tama/klazify",
   "description": "Klazify: classify websites into IAB categories and look up company data, logos, tech stack, social links, traffic and domain expiration.",
   "private": true,
   "type": "module",

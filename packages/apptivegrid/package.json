@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apptivegrid",
+  "name": "@tama/apptivegrid",
   "description": "Manage ApptiveGrid spaces, grids, records, views, forms, flows and webhooks.",
   "private": true,
   "type": "module",

@@ -8,7 +8,7 @@ Hand-written tools over the PingOne REST API (`https://api.pingone.<tld>/v1/...`
 
 ## Auth
 
-Worker application using the OAuth 2.0 client credentials grant. The token endpoint is per environment (`https://auth.pingone.<tld>/<environmentId>/as/token`), so Executor's static OAuth declaration cannot express it; the app exchanges the credentials itself and the secret never leaves the declared hosts. It tries HTTP Basic first (`Client Secret Basic`, the worker app default) and retries once with the credentials in the form body (`Client Secret Post`) if PingOne answers 400 or 401. A worker app whose token endpoint authentication method is `None` cannot use client credentials and will fail health.
+Worker application using the OAuth 2.0 client credentials grant. The token endpoint is per environment (`https://auth.pingone.<tld>/<environmentId>/as/token`), so Tama's static OAuth declaration cannot express it; the app exchanges the credentials itself and the secret never leaves the declared hosts. It tries HTTP Basic first (`Client Secret Basic`, the worker app default) and retries once with the credentials in the form body (`Client Secret Post`) if PingOne answers 400 or 401. A worker app whose token endpoint authentication method is `None` cannot use client credentials and will fail health.
 
 1. In the PingOne admin console, go to Applications, add a Worker application and enable it. Assign it the admin roles it needs (for example Environment Admin, Identity Data Admin) on the environments you want to manage.
 2. Copy the Environment ID (of the environment the worker app lives in), the Client ID and the Client Secret.

@@ -16,5 +16,5 @@ A Personal Access Token (`apiKey`), sent as `Authorization: Bearer <token>` to `
 
 ## Known gaps
 
-- The v3 Domain Lifecycle API (https://developer.godaddy.com/openapi/domains-v3.json) is not mounted: the document is bundled with `#/x-ext` references that Executor's OpenAPI compiler cannot resolve, so it imports no operations.
+- The v3 Domain Lifecycle API (https://developer.godaddy.com/openapi/domains-v3.json) is not mounted: the document is bundled with `#/x-ext` references that Tama's OpenAPI compiler cannot resolve, so it imports no operations.
 - Health check lists domains (`GET /v1/domains?limit=1`), so a token without domain read access shows as unhealthy.

@@ -2,7 +2,7 @@ import type { OpenapiToolNamesOptions } from "apps/openapi";
 import raw from "./spec.json" with { type: "json" };
 
 // Drop non-API plumbing: /webhook-events is documentation only, and the OAuth endpoints are driven
-// by Executor's connect flow (only token/info, used by the health check, stays).
+// by Tama's connect flow (only token/info, used by the health check, stays).
 const keep = (path: string) =>
   path !== "/webhook-events" && (!path.startsWith("/1.1/oauth/") || path === "/1.1/oauth/token/info");
 const spec = {

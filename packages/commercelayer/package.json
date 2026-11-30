@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/commercelayer",
+  "name": "@tama/commercelayer",
   "description": "Orders, customers, SKUs, prices, stock, shipments, payments, promotions and every other resource of the Commerce Layer Core API.",
   "private": true,
   "type": "module",

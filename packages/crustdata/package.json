@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/crustdata",
+  "name": "@tama/crustdata",
   "description": "Crustdata B2B data: company and person search, enrichment and identification, jobs, web search, social posts, batch jobs and watches.",
   "private": true,
   "type": "module",

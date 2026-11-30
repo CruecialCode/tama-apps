@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/parsera",
+  "name": "@tama/parsera",
   "description": "Parsera AI web extraction: extract data from URLs, parse HTML, convert pages to markdown, and manage reusable scrapers and agents.",
   "private": true,
   "type": "module",

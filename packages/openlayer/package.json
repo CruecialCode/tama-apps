@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/openlayer",
+  "name": "@tama/openlayer",
   "description": "Monitor and evaluate AI systems with Openlayer: projects, inference pipelines, tests, commits and traces.",
   "private": true,
   "type": "module",

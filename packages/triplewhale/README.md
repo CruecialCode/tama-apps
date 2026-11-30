@@ -16,7 +16,7 @@ Auth:
   Sent in the `x-api-key` header. The server accepts this header; whether it validates the
   key was not checked with a real key.
 - OAuth (`oauth`): the server publishes OAuth metadata (scopes `moby:read`, `offline_access`)
-  and dynamic client registration, so Executor registers its own client. The shop's plan
+  and dynamic client registration, so Tama registers its own client. The shop's plan
   must include MCP.
 
 Approvals: every tool the server does not mark read-only asks for approval.

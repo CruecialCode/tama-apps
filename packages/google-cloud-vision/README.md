@@ -9,11 +9,11 @@ OpenAPI, generated from Google's official Cloud Vision v1 Discovery document (`h
 ## Auth
 
 - API key: create one in Google Cloud Console under APIs & Services > Credentials and enable the Cloud Vision API on the project. Sent as the `x-goog-api-key` header. Google's Discovery document declares the `key` parameter on every method ("Required unless you provide an OAuth 2.0 token"), so it should apply to all calls, but only the annotate calls are expected to be used this way and this has not been tested with a real key.
-- OAuth 2.0: discovery from `https://accounts.google.com`, scopes `openid email profile https://www.googleapis.com/auth/cloud-vision`, with `access_type=offline` and `prompt=consent` so a refresh token is issued. Use it if the API key is not accepted for Product Search, batch annotation or operations (untested). Create a "Web application" OAuth client in Google Cloud Console and add Executor's OAuth callback URL shown on the connect page as an authorized redirect URI.
+- OAuth 2.0: discovery from `https://accounts.google.com`, scopes `openid email profile https://www.googleapis.com/auth/cloud-vision`, with `access_type=offline` and `prompt=consent` so a refresh token is issued. Use it if the API key is not accepted for Product Search, batch annotation or operations (untested). Create a "Web application" OAuth client in Google Cloud Console and add Tama's OAuth callback URL shown on the connect page as an authorized redirect URI.
 
 ## Known gaps
 
-- No service account auth (Executor has no JWT-bearer method).
+- No service account auth (Tama has no JWT-bearer method).
 - The API key health check sends an empty batch, so it only proves the key is accepted, not that billing is enabled.
 - Uses the `cloud-vision` scope; `cloud-platform` is not requested. Batch annotation reads and writes Cloud Storage; whether the `cloud-vision` scope alone suffices for that is untested (`cloud-platform` is the broader alternative).
 - Google's Product Search documentation says the feature is in maintenance mode (https://docs.cloud.google.com/vision/product-search/docs).

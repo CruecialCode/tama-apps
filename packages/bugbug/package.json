@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bugbug",
+  "name": "@tama/bugbug",
   "description": "Manage and run BugBug browser tests: tests, suites, runs, steps, components, tags and project settings.",
   "private": true,
   "type": "module",

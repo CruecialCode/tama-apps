@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fibery",
+  "name": "@tama/fibery",
   "description": "Fibery workspaces: spaces, databases, entities, documents, views and workflows, through Fibery's official MCP server.",
   "private": true,
   "type": "module",

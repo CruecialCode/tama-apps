@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/itmplatform",
+  "name": "@tama/itmplatform",
   "description": "ITM Platform project, portfolio, task, service, financial and resource management.",
   "private": true,
   "type": "module",

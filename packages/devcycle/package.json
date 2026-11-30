@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/devcycle",
+  "name": "@tama/devcycle",
   "description": "DevCycle feature flags: projects, features, variables, variations, environments, targeting, audiences, overrides and SDK keys.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/detrack",
+  "name": "@tama/detrack",
   "description": "Delivery and collection jobs, depots and route planning in Detrack.",
   "private": true,
   "type": "module",

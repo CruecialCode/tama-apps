@@ -32,7 +32,7 @@ the REST API is used instead.
 OAuth 2.0 only (Google has no user API keys for private Drive data). Create an OAuth client
 of type "Web application" in Google Cloud Console (APIs & Services > Credentials), enable the
 Google Drive API for the project, and configure the consent screen (add test users while it is
-External and unverified). Add Executor's OAuth redirect URI shown on the connect page to the
+External and unverified). Add Tama's OAuth redirect URI shown on the connect page to the
 client's authorized redirect URIs. The app requests the
 `https://www.googleapis.com/auth/drive` scope with `access_type=offline` and `prompt=consent`
 so a refresh token is issued. Discovery is from `https://accounts.google.com`.

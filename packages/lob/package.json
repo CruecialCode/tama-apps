@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lob",
+  "name": "@tama/lob",
   "description": "Lob direct mail and address verification: postcards, letters, checks, self mailers, campaigns, addresses, US and international verification, webhooks and more.",
   "private": true,
   "type": "module",

@@ -9,7 +9,7 @@ https://raw.githubusercontent.com/intercom/Intercom-OpenAPI/main/descriptions/2.
 ## Auth
 
 - **Access token** (`token`): create an app in the Intercom Developer Hub (https://app.intercom.com/a/apps/_/developer-hub), set its permissions, and copy the access token from Authentication. Also enter the workspace data region: `us`, `eu` or `au`.
-- **OAuth** (`oauth`): create an app in the Developer Hub, enable OAuth, and set the redirect URI to the one Executor's connect page shows. Enter the app's client ID and secret. Intercom grants scopes from the app's permissions, not from the authorize request.
+- **OAuth** (`oauth`): create an app in the Developer Hub, enable OAuth, and set the redirect URI to the one Tama's connect page shows. Enter the app's client ID and secret. Intercom grants scopes from the app's permissions, not from the authorize request.
 
 ## Known gaps
 

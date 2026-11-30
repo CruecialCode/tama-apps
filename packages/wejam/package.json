@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wejam",
+  "name": "@tama/wejam",
   "description": "Manage WeJam AI training: assignments, certifications, chats, documents, content drafts, analytics and data exports.",
   "private": true,
   "type": "module",

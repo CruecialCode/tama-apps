@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/adafruitio",
+  "name": "@tama/adafruitio",
   "description": "Adafruit IO: IoT feeds, data, groups, dashboards, blocks, triggers, tokens and webhooks.",
   "private": true,
   "type": "module",

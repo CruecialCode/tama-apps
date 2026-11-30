@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/synthflowai",
+  "name": "@tama/synthflowai",
   "description": "Build and run Synthflow AI voice agents: assistants, calls, batch calls, phone numbers, actions, knowledge bases and subaccounts.",
   "private": true,
   "type": "module",

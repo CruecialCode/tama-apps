@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/blitzapi",
+  "name": "@tama/blitzapi",
   "description": "B2B data from Blitz API: people, company and job search, plus email, phone and company enrichment.",
   "private": true,
   "type": "module",

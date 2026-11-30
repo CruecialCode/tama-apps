@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/flexisign",
+  "name": "@tama/flexisign",
   "description": "List FlexiSign e-signature templates and send documents for signature.",
   "private": true,
   "type": "module",

@@ -3,7 +3,7 @@ import type { OpenapiToolNamesOptions } from "apps/openapi";
 // Domo's official Platform API (https://developer.domo.com), one OpenAPI document per resource from
 // https://github.com/DomoApps/domo-documentation-hub/tree/main/openapi/platform. index.ts mounts each under its own
 // key. Every document uses https://api.domo.com and a bearer token minted by the client credentials grant. The
-// token endpoint's own document (authentication.yaml) is not mounted: Executor handles the grant.
+// token endpoint's own document (authentication.yaml) is not mounted: Tama handles the grant.
 const spec = (name: string) => ({
   url: `https://raw.githubusercontent.com/DomoApps/domo-documentation-hub/main/openapi/platform/${name}.yaml`,
 });

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jev",
+  "name": "@tama/jev",
   "description": "Evaluate text and structured state with Jev, TypeSafe AI's System One model: Noul, Choice and Score questions.",
   "private": true,
   "type": "module",

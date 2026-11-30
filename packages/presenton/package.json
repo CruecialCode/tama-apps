@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/presenton",
+  "name": "@tama/presenton",
   "description": "Generate and export AI presentations with the Presenton Cloud API: decks, outlines, templates, uploads and webhooks.",
   "private": true,
   "type": "module",

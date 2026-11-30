@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/knack",
+  "name": "@tama/knack",
   "description": "Knack no-code databases: manage app structure through Knack's MCP server, or read and write records through the REST API with an app API key.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rocketlane",
+  "name": "@tama/rocketlane",
   "description": "Customer onboarding and implementation projects in Rocketlane: projects, phases, tasks, companies, users, time entries, budgets, invoices and more.",
   "private": true,
   "type": "module",

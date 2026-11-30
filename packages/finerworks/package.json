@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/finerworks",
+  "name": "@tama/finerworks",
   "description": "FinerWorks print-on-demand and custom framing fulfillment: orders, products, pricing, framing, shipping, image library and virtual inventory.",
   "private": true,
   "type": "module",

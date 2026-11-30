@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/postgrid",
+  "name": "@tama/postgrid",
   "description": "PostGrid direct mail and address verification: letters, postcards, cheques, templates, contacts, webhooks, and address verification and autocomplete.",
   "private": true,
   "type": "module",

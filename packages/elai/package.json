@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/elai",
+  "name": "@tama/elai",
   "description": "Elai AI video generation: create, render, translate and personalize presenter-led videos, plus avatars, voices, templates, uploads and webhooks.",
   "private": true,
   "type": "module",

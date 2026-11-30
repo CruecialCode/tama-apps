@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/anchorbrowser",
+  "name": "@tama/anchorbrowser",
   "description": "Cloud browsers for AI agents with Anchor Browser: sessions, browser control, web tasks, screenshots, identities, profiles and recordings.",
   "private": true,
   "type": "module",

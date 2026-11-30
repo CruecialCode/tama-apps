@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/timelink",
+  "name": "@tama/timelink",
   "description": "Manage timelink time tracking: clients, projects, services, time entries, users, company settings and webhooks.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-sheets",
+  "name": "@tama/google-sheets",
   "description": "Create spreadsheets, read and write cell values, and edit sheets, formatting and structure with the Google Sheets API.",
   "private": true,
   "type": "module",

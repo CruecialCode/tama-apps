@@ -8,7 +8,7 @@ OpenAPI, from ZoomInfo's official specifications listed at https://docs.zoominfo
 
 ## Auth
 
-OAuth 2.0 authorization code flow with PKCE. Create an application in the ZoomInfo DevPortal (https://docs.zoominfo.com/docs/standard-app), select the scopes it needs (https://docs.zoominfo.com/docs/zoominfo-oauth-scopes), add Executor's redirect URI shown on the connect page to the app's Sign-in Redirect URIs, and paste the Client ID and Client Secret into the connect page. No scope is sent in the authorize request, so the token carries every scope the app has; a tool whose scope the app lacks returns a 403.
+OAuth 2.0 authorization code flow with PKCE. Create an application in the ZoomInfo DevPortal (https://docs.zoominfo.com/docs/standard-app), select the scopes it needs (https://docs.zoominfo.com/docs/zoominfo-oauth-scopes), add Tama's redirect URI shown on the connect page to the app's Sign-in Redirect URIs, and paste the Client ID and Client Secret into the connect page. No scope is sent in the authorize request, so the token carries every scope the app has; a tool whose scope the app lacks returns a 403.
 
 ## Known gaps
 

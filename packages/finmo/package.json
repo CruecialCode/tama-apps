@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/finmo",
+  "name": "@tama/finmo",
   "description": "Payments with Finmo: payins, payouts, wallets, FX, virtual accounts, customers and checkouts.",
   "private": true,
   "type": "module",

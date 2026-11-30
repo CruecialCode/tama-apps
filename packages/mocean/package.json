@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mocean",
+  "name": "@tama/mocean",
   "description": "Send SMS, verify phone numbers, look up numbers and place voice calls with Mocean.",
   "private": true,
   "type": "module",

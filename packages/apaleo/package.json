@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apaleo",
+  "name": "@tama/apaleo",
   "description": "Apaleo property management: reservations, bookings, folios, invoices, inventory, rates, availability and reports across the Apaleo REST APIs.",
   "private": true,
   "type": "module",

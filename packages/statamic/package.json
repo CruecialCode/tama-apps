@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/statamic",
+  "name": "@tama/statamic",
   "description": "Statamic REST API: read a site's collections, entries, taxonomies, navigation, globals, assets, forms and users.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/u301",
+  "name": "@tama/u301",
   "description": "Shorten links, delete them, list available domains and create QR codes with U301.",
   "private": true,
   "type": "module",

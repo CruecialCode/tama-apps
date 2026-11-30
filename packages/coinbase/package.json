@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/coinbase",
+  "name": "@tama/coinbase",
   "description": "Coinbase Advanced Trade: accounts, orders, fills, products, market data, portfolios, conversions and payment methods.",
   "private": true,
   "type": "module",

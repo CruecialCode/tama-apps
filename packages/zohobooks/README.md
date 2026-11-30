@@ -10,7 +10,7 @@ OpenAPI, from Zoho's own definitions at <https://www.zoho.com/books/api/v3/opena
 
 OAuth 2.0 only. A pasted access token lasts one hour, so no API-key method is offered, and the framework has no secrets-method hook to exchange a refresh token. There is one method per Zoho data center: US, EU, India, Australia, Japan, Canada, Saudi Arabia, the United Arab Emirates and China. Pick the method matching the domain you see in the Zoho Books web app (`books.zoho.eu` is EU).
 
-Create the client in the Zoho API Console for your data center (<https://api-console.zoho.com>, or the `.eu`, `.in`, ... equivalent): a Server-based Application, with Executor's redirect URI shown on the connect page as the authorized redirect URI. Paste its client ID and secret into the connect page. The scopes are the fifteen `ZohoBooks.<module>.ALL` scopes from Zoho's OAuth page, with `access_type=offline` and `prompt=consent` so Zoho returns a refresh token. Tokens go in the `Authorization: Zoho-oauthtoken <token>` header.
+Create the client in the Zoho API Console for your data center (<https://api-console.zoho.com>, or the `.eu`, `.in`, ... equivalent): a Server-based Application, with Tama's redirect URI shown on the connect page as the authorized redirect URI. Paste its client ID and secret into the connect page. The scopes are the fifteen `ZohoBooks.<module>.ALL` scopes from Zoho's OAuth page, with `access_type=offline` and `prompt=consent` so Zoho returns a refresh token. Tokens go in the `Authorization: Zoho-oauthtoken <token>` header.
 
 ## Notes and gaps
 

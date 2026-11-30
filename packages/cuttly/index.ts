@@ -27,7 +27,7 @@ const regular = defineProvider({
   // Stats of a link that does not exist is read-only; a bad key returns 401 and fails decoding.
   async health({ account, fetch, signal }) {
     const response = await fetch(
-      `${regularBase}?${new URLSearchParams({ key: account.fields.token, stats: "https://cutt.ly/executorhealthcheck" })}`,
+      `${regularBase}?${new URLSearchParams({ key: account.fields.token, stats: "https://cutt.ly/tamahealthcheck" })}`,
       { signal },
     );
     await decodeJson(response, object({ stats: object({ status: number() }) }));
@@ -40,7 +40,7 @@ const team = defineProvider({
   auth: { apiKey: secrets({ label: "Team API key (Team edit page)", fields: keyFields }) },
   async health({ account, fetch, signal }) {
     const response = await fetch(
-      `${teamBase}?${new URLSearchParams({ key: account.fields.token, action: "stats", url: "https://cutt.ly/executorhealthcheck" })}`,
+      `${teamBase}?${new URLSearchParams({ key: account.fields.token, action: "stats", url: "https://cutt.ly/tamahealthcheck" })}`,
       { signal },
     );
     await decodeJson(response, object({ stats: object({ status: number() }) }));

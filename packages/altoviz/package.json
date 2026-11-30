@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/altoviz",
+  "name": "@tama/altoviz",
   "description": "Manage Altoviz billing: customers, suppliers, contacts, products, invoices, quotes, credit notes, receipts and statistics.",
   "private": true,
   "type": "module",

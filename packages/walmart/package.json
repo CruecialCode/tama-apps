@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/walmart",
+  "name": "@tama/walmart",
   "description": "Walmart Marketplace: items, inventory, prices, orders, returns, fulfillment, feeds, reports, settings, insights and more.",
   "private": true,
   "type": "module",

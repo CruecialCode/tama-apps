@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pax8",
+  "name": "@tama/pax8",
   "description": "Pax8 cloud marketplace: companies, products, orders, subscriptions, invoices, quotes and webhooks for partners; provisioning and usage for vendors.",
   "private": true,
   "type": "module",

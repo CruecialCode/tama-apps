@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/everflow",
+  "name": "@tama/everflow",
   "description": "Everflow partner marketing platform: offers, partners, advertisers, tracking, conversions and reporting through the Network API.",
   "private": true,
   "type": "module",

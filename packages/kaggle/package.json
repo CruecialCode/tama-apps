@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kaggle",
+  "name": "@tama/kaggle",
   "description": "Kaggle competitions, datasets, notebooks, models, benchmarks, hackathons and forums.",
   "private": true,
   "type": "module",

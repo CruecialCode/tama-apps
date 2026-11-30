@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/passslot",
+  "name": "@tama/passslot",
   "description": "Create and manage Apple Wallet passes with PassSlot: templates, passes, values, status, push updates, pass type IDs and scanners.",
   "private": true,
   "type": "module",

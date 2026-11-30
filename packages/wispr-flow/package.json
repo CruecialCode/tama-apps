@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wispr-flow",
+  "name": "@tama/wispr-flow",
   "description": "Wispr Flow meeting notes, transcripts, scratchpad notes and calendar context, through Wispr's official remote MCP server.",
   "private": true,
   "type": "module",

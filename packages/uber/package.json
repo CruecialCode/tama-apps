@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/uber",
+  "name": "@tama/uber",
   "description": "Uber Riders API: products, price and time estimates, ride requests, trip history, receipts, saved places and payment methods.",
   "private": true,
   "type": "module",

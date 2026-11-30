@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/printify",
+  "name": "@tama/printify",
   "description": "Manage Printify print-on-demand shops: catalog, products, orders, uploads and webhooks.",
   "private": true,
   "type": "module",

@@ -7,6 +7,6 @@ Send rewards and payouts with Tremendous: orders, rewards, products, campaigns, 
 **Auth**
 
 - API key: create one in the Tremendous dashboard under Team settings > Developers. Sent as a bearer token.
-- OAuth: an admin registers an app under Team settings > Developers > Developer apps ("Register app"), then enters the client ID and secret on the connect page. Add the redirect URI Executor shows to the app. Scopes requested: `default`, `team_management`, `fraud_prevention`.
+- OAuth: an admin registers an app under Team settings > Developers > Developer apps ("Register app"), then enters the client ID and secret on the connect page. Add the redirect URI Tama shows to the app. Scopes requested: `default`, `team_management`, `fraud_prevention`.
 
 **Known gaps:** only the production environment is targeted; sandbox (`testflight.tremendous.com`) keys and apps will not work. The invoice PDF and CSV download tools return file content, not parsed data.

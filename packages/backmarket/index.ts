@@ -36,7 +36,8 @@ function originOf(raw: string): string {
 }
 
 // Back Market requires a User-Agent shaped BM-{CompanyName}-{IntegrationName};contact@domain and may refuse others.
-const userAgent = "BM-ExecutorSh-Executor;support@executor.sh";
+// TODO(release): append ";<contact address>" once Tama has one on record.
+const userAgent = "BM-Metafy-Tama";
 
 // Every request to the platform carries it.
 function withUserAgent(fetcher: typeof fetch): typeof fetch {

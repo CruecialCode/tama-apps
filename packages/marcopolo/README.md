@@ -2,7 +2,7 @@
 
 MarcoPolo is an AI data runtime that lets agents query, correlate and analyze authorized data across databases, warehouses, cloud storage and SaaS applications. This package mounts MarcoPolo's official remote MCP server (`https://mcp.marcopolo.dev`, streamable HTTP) and exposes whatever tools it lists for the signed-in workspace.
 
-Auth: OAuth only. The server publishes protected-resource metadata and an authorization server (WorkOS AuthKit) with dynamic client registration, so there is no OAuth app to create; sign in when connecting. Executor's redirect URI is registered automatically through DCR. MarcoPolo also documents workspace API tokens, but the header format is not published, so they are not offered.
+Auth: OAuth only. The server publishes protected-resource metadata and an authorization server (WorkOS AuthKit) with dynamic client registration, so there is no OAuth app to create; sign in when connecting. Tama's redirect URI is registered automatically through DCR. MarcoPolo also documents workspace API tokens, but the header format is not published, so they are not offered.
 
 Approvals: every tool that is not marked `readOnlyHint` requires approval.
 

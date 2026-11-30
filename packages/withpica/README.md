@@ -1,6 +1,6 @@
 # withPICA
 
-Read and manage a withPICA music catalogue (works, recordings, credits, people, agreements, projects, sessions) from Executor.
+Read and manage a withPICA music catalogue (works, recordings, credits, people, agreements, projects, sessions) from Tama.
 
 **Interface:** withPICA's official remote MCP server at `https://withpica.com/api/mcp` (documented at https://withpica.com/connect and https://withpica.com/llms.txt). The vendor states "there is no public REST API for writes" and publishes no OpenAPI document: https://withpica.com/openapi.json, /api/openapi.json and /api/public/directory/openapi.json return 404, and its llms.txt only lists a read-only public-directory REST API (a different, unauthenticated surface that is not packaged here). The vendor's discovery document (https://withpica.com/.well-known/mcp.json) advertises 354 tools. By default the endpoint lists only three meta tools (`pica_discover`, `pica_tool_details`, `pica_execute`); this package requests `?layered=0`, the vendor-documented switch for the full list, so each tool carries its own annotations and tools without `readOnlyHint` need approval. The authenticated tool list was not verified here (no credentials were used), so the exact tool names and that `layered=0` behaves as documented are unconfirmed.
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/liveswitch",
+  "name": "@tama/liveswitch",
   "description": "LiveSwitch contacts, conversations, projects, recordings, documents, webhooks, tags, attributes and Sparks.",
   "private": true,
   "type": "module",

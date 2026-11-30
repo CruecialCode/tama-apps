@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tiktok",
+  "name": "@tama/tiktok",
   "description": "TikTok for creators: profile and stats, the user's videos, and publishing videos and photos through the Display and Content Posting APIs.",
   "private": true,
   "type": "module",

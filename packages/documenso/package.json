@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/documenso",
+  "name": "@tama/documenso",
   "description": "Send and manage e-signature documents with Documenso: documents, templates, recipients, fields, folders and envelopes.",
   "private": true,
   "type": "module",

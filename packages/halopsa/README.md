@@ -10,9 +10,9 @@ Hand-written tools (85) over the Halo REST API at `https://<your host>/api`, doc
 
 - **API application (client credentials).** In Halo open Configuration > Integrations > Halo API > View Applications > New, choose "Client ID and Secret (Services)", pick a login agent, and copy the client id and secret (the secret is shown once). Connect with your hostname (for example `example.halopsa.com`, on a Halo-hosted domain), the client id and the client secret; hosted customers who are asked for a tenant name can fill the optional tenant field. The token is requested from `https://<host>/auth/token` with scope `all`, and what a call may do is bounded by the permissions of the application's agent.
 
-OAuth 2.0 authorization code is not offered: Halo's authorize and token URLs are per instance, and Executor declares OAuth URLs as static strings.
+OAuth 2.0 authorization code is not offered: Halo's authorize and token URLs are per instance, and Tama declares OAuth URLs as static strings.
 
-Credential scope: the provider declares `hosts` `*.halopsa.com`, `*.haloitsm.com` and `*.haloservicedesk.com`, so the client secret is a handle that Executor substitutes only on requests to those domains. Self-hosted Halo domains are not supported (requests to them are refused); supporting one means adding its host to the provider's `hosts` list. The optional `tenant` field is sent as a `?tenant=` query parameter on the token request and applies only to hosted instances on `*.halopsa.com` and `*.haloitsm.com`.
+Credential scope: the provider declares `hosts` `*.halopsa.com`, `*.haloitsm.com` and `*.haloservicedesk.com`, so the client secret is a handle that Tama substitutes only on requests to those domains. Self-hosted Halo domains are not supported (requests to them are refused); supporting one means adding its host to the provider's `hosts` list. The optional `tenant` field is sent as a `?tenant=` query parameter on the token request and applies only to hosted instances on `*.halopsa.com` and `*.haloitsm.com`.
 
 The client id and secret are sent in the token request's form body. This could not be re-verified against Halo's authentication docs (their pages are rendered client-side), so if a tenant rejects the form body, switching to Basic is the fallback.
 

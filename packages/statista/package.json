@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/statista",
+  "name": "@tama/statista",
   "description": "Search Statista statistics, reports and market data through Statista's official MCP server.",
   "private": true,
   "type": "module",

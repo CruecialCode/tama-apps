@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/8x8",
+  "name": "@tama/8x8",
   "description": "8x8 Admin Provisioning (users, sites, ring groups, phone numbers, addresses, operations), Audit records and Contact Center real-time and historical analytics.",
   "private": true,
   "type": "module",

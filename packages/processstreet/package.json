@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/processstreet",
+  "name": "@tama/processstreet",
   "description": "Manage Process Street workflows, workflow runs, tasks, form fields, approvals, comments, folders, pages and data set webhooks.",
   "private": true,
   "type": "module",

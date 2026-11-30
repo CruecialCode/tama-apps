@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/persona",
+  "name": "@tama/persona",
   "description": "Identity verification with Persona: inquiries, verifications, reports, accounts, cases, lists, graph queries, transactions and webhooks.",
   "private": true,
   "type": "module",

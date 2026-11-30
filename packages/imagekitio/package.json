@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/imagekitio",
+  "name": "@tama/imagekitio",
   "description": "Manage ImageKit media: files, folders, versions, tags, metadata, cache purge, bulk jobs, saved extensions, named transformations and account usage.",
   "private": true,
   "type": "module",

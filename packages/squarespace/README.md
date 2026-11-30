@@ -6,7 +6,7 @@ Orders, products and variants, inventory, contacts and address books, discounts,
 
 **Auth**
 - API key: in the site, Settings > Advanced > Developer API Keys > Generate Key (Commerce Advanced plan), choosing a permission per API. The key only reaches that one site.
-- OAuth: create an app at https://account.squarespace.com/developer-apps and register the redirect URI the Executor connect page shows. Scopes: `website.orders`, `website.products`, `website.inventory`, `website.contacts`, `website.discounts`, `website.transactions.read`. Access tokens last 30 minutes and refresh tokens are single use; Executor handles refresh.
+- OAuth: create an app at https://account.squarespace.com/developer-apps and register the redirect URI the Tama connect page shows. Scopes: `website.orders`, `website.products`, `website.inventory`, `website.contacts`, `website.discounts`, `website.transactions.read`. Access tokens last 30 minutes and refresh tokens are single use; Tama handles refresh.
 
 **Known gaps**
 - Product image upload (multipart) is not exposed; image update, delete, reorder and status are.

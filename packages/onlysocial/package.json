@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/onlysocial",
+  "name": "@tama/onlysocial",
   "description": "Manage OnlySocial workspaces, connected accounts, posts, tags and media through OnlySocial's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gemini",
+  "name": "@tama/gemini",
   "description": "Google Gemini API: generate content, embeddings, token counts, files, cached contents, batches, tuned models, file search stores and Veo/Imagen predictions.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ghostcontent",
+  "name": "@tama/ghostcontent",
   "description": "Ghost Content API: read a site's published posts, pages, authors, tags, tiers and settings.",
   "private": true,
   "type": "module",

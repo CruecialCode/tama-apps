@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/icypeas",
+  "name": "@tama/icypeas",
   "description": "Find and verify professional emails, scrape profiles and companies, and search the lead database with Icypeas.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/agilecrm",
+  "name": "@tama/agilecrm",
   "description": "Manage Agile CRM contacts, companies, deals, notes, tasks, events, campaigns, documents and help desk tickets.",
   "private": true,
   "type": "module",

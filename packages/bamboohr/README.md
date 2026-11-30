@@ -8,6 +8,6 @@ Employees and the employee directory, time off, time tracking, benefits, trainin
 
 **Known gaps:**
 
-- OAuth 2.0 is not offered. BambooHR supports user-created OAuth apps (developer portal), but its authorize and token URLs live on each company's own host (`<companyDomain>.bamboohr.com/authorize.php`, `token.php`) and the Executor framework declares `oauth2` `authorizationUrl`/`tokenUrl` as static strings with no per-account templating. Supporting it needs a framework change; until then those operations are unreachable.
+- OAuth 2.0 is not offered. BambooHR supports user-created OAuth apps (developer portal), but its authorize and token URLs live on each company's own host (`<companyDomain>.bamboohr.com/authorize.php`, `token.php`) and the Tama framework declares `oauth2` `authorizationUrl`/`tokenUrl` as static strings with no per-account templating. Supporting it needs a framework change; until then those operations are unreachable.
 - The spec is fetched from an unversioned `latest` URL, so operations may drift between deploys.
 - 128 operations are skipped (`auth_method`). They accept only OAuth, a web session or registration tokens, never an API key, so an API key account cannot call them.

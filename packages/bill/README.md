@@ -6,7 +6,7 @@ Interface: OpenAPI, BILL's own v3 document at https://developer.bill.com/openapi
 
 ## Auth
 
-- **Developer key and BILL sign-in** (`login`): AP, AR and the rest of v3. Create the developer key in the BILL developer portal (Settings, Developer Keys); enter it with the username, password and organization ID of a BILL user. The package calls `POST /v3/login` on first use, sends the returned `sessionId` with the `devKey`, and signs in again when BILL answers 401 (sessions idle out after 35 minutes). The password stays an Executor handle. A user that requires MFA needs a trusted sign-in, which this flow cannot complete.
+- **Developer key and BILL sign-in** (`login`): AP, AR and the rest of v3. Create the developer key in the BILL developer portal (Settings, Developer Keys); enter it with the username, password and organization ID of a BILL user. The package calls `POST /v3/login` on first use, sends the returned `sessionId` with the `devKey`, and signs in again when BILL answers 401 (sessions idle out after 35 minutes). The password stays a Tama handle. A user that requires MFA needs a trusted sign-in, which this flow cannot complete.
 - **Spend & Expense API token** (`spendToken`): a static token created in the BILL web app. It works for `/v3/spend/*` operations only.
 
 There is no OAuth: BILL's Connect API has no user-created OAuth apps.

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cloudlayer",
+  "name": "@tama/cloudlayer",
   "description": "Generate PDFs and images from URLs, HTML and templates, convert DOCX and PDF files, and manage jobs, assets and storage with cloudlayer.io, through its official MCP server.",
   "private": true,
   "type": "module",

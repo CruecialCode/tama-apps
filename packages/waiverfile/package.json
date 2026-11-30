@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/waiverfile",
+  "name": "@tama/waiverfile",
   "description": "Manage WaiverFile digital waivers, waiver forms, events, SMS subscribers and webhook subscriptions.",
   "private": true,
   "type": "module",

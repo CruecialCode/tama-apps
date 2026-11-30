@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zoominfo",
+  "name": "@tama/zoominfo",
   "description": "ZoomInfo: search and enrich companies, contacts, intent, news and scoops, plus account insights, lookalikes, GTM Studio audiences, data quality, marketing audiences and vertical datasets.",
   "private": true,
   "type": "module",

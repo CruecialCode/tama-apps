@@ -6,4 +6,4 @@ SignPath is a code signing service. This package covers certificates (create, im
 
 **Auth:** API token (bearer). In SignPath, open your user (or a CI user) and generate an API token; also copy your organization ID from the organization page URL. The account stores both. The token's role limits which tools succeed.
 
-**Known gaps:** none known; mutations require approval. Binary upload and download operations (signing request submission with artifact files) depend on the executor's handling of multipart and binary bodies.
+**Known gaps:** none known; mutations require approval. Binary upload and download operations (signing request submission with artifact files) depend on Tama's handling of multipart and binary bodies.

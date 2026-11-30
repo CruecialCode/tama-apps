@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/newsapi",
+  "name": "@tama/newsapi",
   "description": "Search news articles, top headlines and news sources from thousands of publishers with NewsAPI.org.",
   "private": true,
   "type": "module",

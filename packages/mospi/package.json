@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mospi",
+  "name": "@tama/mospi",
   "description": "India's official statistics from the Ministry of Statistics and Programme Implementation, through MoSPI's official eSankhyiki MCP server.",
   "private": true,
   "type": "module",

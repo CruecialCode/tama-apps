@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tinyurl",
+  "name": "@tama/tinyurl",
   "description": "Shorten URLs and manage short links with TinyURL: create, update, archive, delete, list, bulk create and analytics.",
   "private": true,
   "type": "module",

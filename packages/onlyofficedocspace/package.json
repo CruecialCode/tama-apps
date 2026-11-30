@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/onlyofficedocspace",
+  "name": "@tama/onlyofficedocspace",
   "description": "Rooms, files, folders, users, groups, sharing and portal settings on an ONLYOFFICE DocSpace portal.",
   "private": true,
   "type": "module",

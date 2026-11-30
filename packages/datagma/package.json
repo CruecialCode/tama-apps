@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/datagma",
+  "name": "@tama/datagma",
   "description": "B2B data enrichment with Datagma: enrich people and companies, find work emails and phone numbers, find people by job title and detect job changes.",
   "private": true,
   "type": "module",

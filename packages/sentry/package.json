@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sentry",
+  "name": "@tama/sentry",
   "description": "Issue and event search, traces and Seer analysis through Sentry's MCP server, plus the Sentry REST API for auth tokens.",
   "private": true,
   "type": "module",

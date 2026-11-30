@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/uploadtourl",
+  "name": "@tama/uploadtourl",
   "description": "Upload files to public CDN URLs, check or delete them, and publish HTML pages with Upload to URL.",
   "private": true,
   "type": "module",

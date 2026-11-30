@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/salesforce",
+  "name": "@tama/salesforce",
   "description": "Salesforce records, flows, invocable actions and API catalog, through Salesforce's official hosted MCP servers.",
   "private": true,
   "type": "module",

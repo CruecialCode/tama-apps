@@ -10,7 +10,7 @@ Google also runs an official remote MCP server (`https://bigquery.googleapis.com
 
 ## Auth
 
-OAuth 2.0 only. Discovery from `https://accounts.google.com`, scopes `openid email profile https://www.googleapis.com/auth/bigquery`, with `access_type=offline` and `prompt=consent` so a refresh token is issued. Service account keys are not offered, since Executor has no JWT-bearer method. The framework takes the OAuth endpoints from OpenID discovery, so `oauth2.googleapis.com` is not listed in the hosts. Choose Executor for Google on Executor Cloud when offered. For a custom client, use Google Cloud Console: enable the BigQuery API on a project, configure the OAuth consent screen, then create a "Web application" OAuth client and add Executor's OAuth callback URL shown on the connect page as an authorized redirect URI. Queries are billed to the project id you pass in each call.
+OAuth 2.0 only. Discovery from `https://accounts.google.com`, scopes `openid email profile https://www.googleapis.com/auth/bigquery`, with `access_type=offline` and `prompt=consent` so a refresh token is issued. Service account keys are not offered, since Tama has no JWT-bearer method. The framework takes the OAuth endpoints from OpenID discovery, so `oauth2.googleapis.com` is not listed in the hosts. Choose Tama for Google on Tama Cloud when offered. For a custom client, use Google Cloud Console: enable the BigQuery API on a project, configure the OAuth consent screen, then create a "Web application" OAuth client and add Tama's OAuth callback URL shown on the connect page as an authorized redirect URI. Queries are billed to the project id you pass in each call.
 
 ## Known gaps
 
@@ -19,4 +19,4 @@ OAuth 2.0 only. Discovery from `https://accounts.google.com`, scopes `openid ema
 - Resumable/multipart media upload on `jobs.insert` is not exposed.
 - The related Connection, Data Transfer, Reservation, Analytics Hub and Data Policy APIs are separate Google APIs (other hosts) and are not included.
 
-Executor Cloud can offer its shared **Executor for Google** OAuth client when the operator has configured it and enabled these scopes. Custom OAuth clients remain available; use the callback URL shown on the connect page. Self-hosted operators configure their own client. Google project API enablement, quotas, billing and account permissions still apply.
+Tama Cloud can offer its shared **Tama for Google** OAuth client when the operator has configured it and enabled these scopes. Custom OAuth clients remain available; use the callback URL shown on the connect page. Self-hosted operators configure their own client. Google project API enablement, quotas, billing and account permissions still apply.

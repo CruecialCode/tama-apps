@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/longbridge",
+  "name": "@tama/longbridge",
   "description": "Market data, research, portfolio, trading and alerts in Longbridge, through Longbridge's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/provenexpert",
+  "name": "@tama/provenexpert",
   "description": "ProvenExpert review platform: rating summary, survey and invitation management, widgets and (Enterprise) profiles and settings.",
   "private": true,
   "type": "module",

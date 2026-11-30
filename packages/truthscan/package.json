@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/truthscan",
+  "name": "@tama/truthscan",
   "description": "Detect AI-generated and manipulated text, images, audio, video and PDFs with TruthScan.",
   "private": true,
   "type": "module",

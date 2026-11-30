@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/brightdata",
+  "name": "@tama/brightdata",
   "description": "Bright Data web access for agents: search engine results, scraping through Web Unlocker, browser automation and structured data from pre-built scrapers, through Bright Data's official MCP server.",
   "private": true,
   "type": "module",

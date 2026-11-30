@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/posthog",
+  "name": "@tama/posthog",
   "description": "Product analytics, HogQL/SQL queries, insights, dashboards, feature flags, experiments, surveys, session replay, error tracking, logs and more through PostHog's official MCP server.",
   "private": true,
   "type": "module",

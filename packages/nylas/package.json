@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/nylas",
+  "name": "@tama/nylas",
   "description": "Email, calendar, contacts, Notetaker, Scheduler and administration through the Nylas v3 API.",
   "private": true,
   "type": "module",

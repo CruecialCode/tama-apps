@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cardclan",
+  "name": "@tama/cardclan",
   "description": "Send personalized digital cards with CardClan: workspaces, cards, email accounts, card URLs, integration configs and workflow cards.",
   "private": true,
   "type": "module",

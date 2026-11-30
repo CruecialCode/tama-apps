@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/eodhdapis",
+  "name": "@tama/eodhdapis",
   "description": "Financial market data from EODHD: end-of-day, intraday and live prices, fundamentals, news, technical indicators, options, screener and macro data.",
   "private": true,
   "type": "module",

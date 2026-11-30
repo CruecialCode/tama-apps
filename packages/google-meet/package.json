@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-meet",
+  "name": "@tama/google-meet",
   "description": "Google Meet spaces, members, conference records, participants, recordings, transcripts and smart notes.",
   "private": true,
   "type": "module",

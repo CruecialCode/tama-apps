@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chilipiper",
+  "name": "@tama/chilipiper",
   "description": "Meeting routing, scheduling, distributions and users in Chili Piper, through Chili Piper's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/xero",
+  "name": "@tama/xero",
   "description": "Xero accounting: invoices, contacts, payments, bank transactions, journals, reports, files, fixed assets, projects and payroll.",
   "private": true,
   "type": "module",

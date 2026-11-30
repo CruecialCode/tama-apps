@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/carbon-voice",
+  "name": "@tama/carbon-voice",
   "description": "Voice messages, conversations and collaboration workflows in Carbon Voice, through Carbon Voice's official MCP server.",
   "private": true,
   "type": "module",

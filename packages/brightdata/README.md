@@ -18,7 +18,7 @@ Auth:
 
 - OAuth (`oauth`): the server publishes protected-resource metadata (scope `mcp`)
   and the authorization server at `https://brightdata.com` supports dynamic client
-  registration with PKCE, so Executor registers its own client; no manual OAuth app
+  registration with PKCE, so Tama registers its own client; no manual OAuth app
   is needed. The authorization server metadata lists
   `token_endpoint_auth_methods_supported: ["none"]`, so the package sets
   `tokenEndpointAuthMethod: "none"` explicitly (public PKCE client) instead of relying

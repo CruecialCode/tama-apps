@@ -8,7 +8,7 @@ OpenAPI, converted from Anthology's official Swagger 2.0 document for Learn (htt
 
 ## Auth
 
-REST application key and secret (`secrets`): the Blackboard host (for example `myschool.blackboard.com`), the application key and the application secret. Register an application at https://developer.anthology.com (Applications), then have the institution's system administrator register it in Learn under System Admin > REST API Integrations with a Learn user whose permissions the integration will act with. Executor exchanges the key and secret for a bearer token (client credentials grant at `https://<host>/learn/api/public/v1/oauth2/token`, token valid about an hour) and refreshes it as needed.
+REST application key and secret (`secrets`): the Blackboard host (for example `myschool.blackboard.com`), the application key and the application secret. Register an application at https://developer.anthology.com (Applications), then have the institution's system administrator register it in Learn under System Admin > REST API Integrations with a Learn user whose permissions the integration will act with. Tama exchanges the key and secret for a bearer token (client credentials grant at `https://<host>/learn/api/public/v1/oauth2/token`, token valid about an hour) and refreshes it as needed.
 
 ## Known gaps
 

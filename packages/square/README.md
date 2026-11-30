@@ -7,7 +7,7 @@ Payments, orders, customers, catalog, inventory, invoices, subscriptions, loyalt
 **Auth**
 
 - Personal access token (`token`): copy it from the Square Developer Console, Applications, your app, Credentials (production access token).
-- OAuth (`oauth`): create an application in the Square Developer Console, open OAuth, and copy the application id (client id) and secret. Add the Executor redirect URI shown on the connect page under Redirect URL. Square token exchange uses a JSON body, and tokens expire after 30 days (refresh tokens are issued).
+- OAuth (`oauth`): create an application in the Square Developer Console, open OAuth, and copy the application id (client id) and secret. Add the Tama redirect URI shown on the connect page under Redirect URL. Square token exchange uses a JSON body, and tokens expire after 30 days (refresh tokens are issued).
 
 The requested OAuth scopes cover the generated tools except those needing administrative or spec-undefined scopes. These tools are PAT-only (or need extra scopes in a custom app): channel create/update (`CHANNELS_CREATE`, `CHANNELS_UPDATE`), device codes (`DEVICE_CREDENTIAL_MANAGEMENT`: ListDeviceCodes, CreateDeviceCode, GetDeviceCode), add-on configurations (`ADDON_CONFIGURATIONS_*`), bank account create/disable (`BANK_ACCOUNTS_WRITE`, not defined in the spec's scope table), and the online-checkout merchant-settings get/update (`PAYMENT_METHODS_READ`, also not in the spec's scope table).
 

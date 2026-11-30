@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/paystack",
+  "name": "@tama/paystack",
   "description": "Accept payments and manage transactions, customers, transfers, plans, subscriptions and refunds with Paystack.",
   "private": true,
   "type": "module",

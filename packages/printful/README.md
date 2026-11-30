@@ -17,5 +17,5 @@ Mutations require approval. Both documents declare only an OAuth scheme; the pac
 
 ## Known gaps
 
-- OAuth for public apps is not offered. Printful's authorize endpoint expects the parameter `redirect_url`, but Executor's OAuth flow sends the reserved name `redirect_uri` and does not allow renaming it. Use a private token instead.
+- OAuth for public apps is not offered. Printful's authorize endpoint expects the parameter `redirect_url`, but Tama's OAuth flow sends the reserved name `redirect_uri` and does not allow renaming it. Use a private token instead.
 - The health check reads the token's scopes (`GET /oauth/scopes`), so the connected account shows a generic name.

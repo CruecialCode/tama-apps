@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/purechecker",
+  "name": "@tama/purechecker",
   "description": "Verify single or bulk email addresses with PureChecker: syntax, domain, mailbox existence, disposable and risk signals.",
   "private": true,
   "type": "module",

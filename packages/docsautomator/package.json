@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docsautomator",
+  "name": "@tama/docsautomator",
   "description": "Generate PDFs and Google Docs from templates, manage automations and e-signature sessions with DocsAutomator.",
   "private": true,
   "type": "module",

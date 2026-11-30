@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/linkhut",
+  "name": "@tama/linkhut",
   "description": "Linkhut bookmarks and tags: add, find, list and delete posts, rename and delete tags.",
   "private": true,
   "type": "module",

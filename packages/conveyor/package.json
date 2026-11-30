@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/conveyor",
+  "name": "@tama/conveyor",
   "description": "Conveyor's official AI Connector (MCP server): knowledge base, questionnaires, Trust Center documents, access requests and analytics.",
   "private": true,
   "type": "module",

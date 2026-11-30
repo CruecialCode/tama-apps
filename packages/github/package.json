@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/github",
+  "name": "@tama/github",
   "description": "Repositories, code search, issues and pull requests through GitHub's MCP server, plus the rest of the GitHub REST API.",
   "private": true,
   "type": "module",

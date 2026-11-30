@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dialpad",
+  "name": "@tama/dialpad",
   "description": "Calls, SMS, users, offices, call centers, contacts, numbers, transcripts and stats from the Dialpad business phone API.",
   "private": true,
   "type": "module",

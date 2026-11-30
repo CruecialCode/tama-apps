@@ -40,7 +40,7 @@ const helpdesk = defineProvider({
         : `Basic ${btoa(`${account.fields.accountId}:${account.fields.token}`)}`;
     const response = await fetch("https://api.helpdesk.com/v1/licenses", {
       signal,
-      headers: { Authorization: authorization, "User-Agent": "executor-helpdesk" },
+      headers: { Authorization: authorization, "User-Agent": "tama-helpdesk" },
     });
     if (response.status === 401) throw new Error("HelpDesk rejected the credentials (401)");
     if (!response.ok && response.status !== 403) throw new Error(`HelpDesk health check failed (${response.status})`);

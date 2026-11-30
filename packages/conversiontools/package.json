@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/conversiontools",
+  "name": "@tama/conversiontools",
   "description": "Convert files between 100+ formats with Conversion Tools: upload files, create conversion tasks, check status and download results.",
   "private": true,
   "type": "module",

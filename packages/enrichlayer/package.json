@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/enrichlayer",
+  "name": "@tama/enrichlayer",
   "description": "Enrich people, companies, jobs and schools with Enrich Layer: profiles, lookups, search, contact emails and phones, credit balance.",
   "private": true,
   "type": "module",

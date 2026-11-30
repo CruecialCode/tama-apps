@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lightspeed",
+  "name": "@tama/lightspeed",
   "description": "Lightspeed Retail (X-Series): products, inventory, sales, customers, registers, outlets, suppliers, gift cards, store credit and more.",
   "private": true,
   "type": "module",

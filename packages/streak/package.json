@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/streak",
+  "name": "@tama/streak",
   "description": "CRM inside Gmail with Streak: pipelines, boxes, contacts, organizations, tasks, comments, meetings and webhooks.",
   "private": true,
   "type": "module",

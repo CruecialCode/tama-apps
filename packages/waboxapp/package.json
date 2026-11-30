@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/waboxapp",
+  "name": "@tama/waboxapp",
   "description": "Send WhatsApp messages (text, images, links, files) and check account status with the waboxapp API.",
   "private": true,
   "type": "module",

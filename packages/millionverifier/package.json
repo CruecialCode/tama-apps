@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/millionverifier",
+  "name": "@tama/millionverifier",
   "description": "Verify email addresses in real time and in bulk with MillionVerifier, and check your credits.",
   "private": true,
   "type": "module",

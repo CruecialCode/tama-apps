@@ -8,10 +8,10 @@ All six mutations require approval.
 
 OAuth uses Google discovery and requests `openid email profile` plus `script.projects`,
 `script.deployments`, `script.processes` and `script.metrics` under
-`https://www.googleapis.com/auth/`. Executor Cloud can offer its shared Executor for Google
+`https://www.googleapis.com/auth/`. Tama Cloud can offer its shared Tama for Google
 client when configured with these scopes. Alternatively create a Google Cloud Web application
 OAuth client, enable the Apps Script API, configure consent and register the callback URL shown
-on Executor's connect page. Self-hosted operators configure their own client. Offline consent
+on Tama's connect page. Self-hosted operators configure their own client. Offline consent
 requests a refresh token. Enable Apps Script API access in your Apps Script user settings:
 https://script.google.com/home/usersettings. The user must have access to each target project.
 

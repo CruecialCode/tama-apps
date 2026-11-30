@@ -5,7 +5,7 @@ Parma CRM (relationships, notes, deals, groups, group memberships and pipeline s
 ## Auth
 
 - **API token** (`apiKey`): create one in Parma at https://app.parma.ai/api. Sent as `Authorization: Bearer <token>`.
-- **OAuth 2.0** (`oauth`): authorization code grant with scope `full`. Parma does not offer self-service client registration: email partner@parma.ai with an app name, a 512px PNG icon and the redirect URI to obtain a `client_id` and `client_secret`, then enter them on the connect page. Use the redirect URI Executor shows for the connection.
+- **OAuth 2.0** (`oauth`): authorization code grant with scope `full`. Parma does not offer self-service client registration: email partner@parma.ai with an app name, a 512px PNG icon and the redirect URI to obtain a `client_id` and `client_secret`, then enter them on the connect page. Use the redirect URI Tama shows for the connection.
 
 ## Known gaps
 

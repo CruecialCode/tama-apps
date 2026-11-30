@@ -22,7 +22,7 @@ select your user, Programmatic access tokens, Generate new token, or with
 [Snowflake's docs](https://docs.snowflake.com/en/user-guide/programmatic-access-tokens)). Enter the token
 and your account hostname, such as `myorg-myaccount.snowflakecomputing.com` (Snowsight: account menu,
 View account details). The token is limited to the `ROLE_RESTRICTION` role when one is set (required by
-default only for service users), and a network policy must allow Executor's egress addresses. The token
+default only for service users), and a network policy must allow Tama's egress addresses. The token
 is sent as `Authorization: Bearer`; Snowflake detects the token type when the optional
 `X-Snowflake-Authorization-Token-Type` header is omitted, so the package never sets it.
 

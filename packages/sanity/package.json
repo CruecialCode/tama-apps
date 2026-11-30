@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sanity",
+  "name": "@tama/sanity",
   "description": "Sanity content, schemas, GROQ queries and releases, through Sanity's official remote MCP server.",
   "private": true,
   "type": "module",

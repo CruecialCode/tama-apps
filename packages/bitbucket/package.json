@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bitbucket",
+  "name": "@tama/bitbucket",
   "description": "Bitbucket Cloud repositories, pull requests, issues, pipelines, commits, branches, snippets, workspaces and webhooks.",
   "private": true,
   "type": "module",

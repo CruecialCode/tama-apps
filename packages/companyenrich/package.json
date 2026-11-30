@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/companyenrich",
+  "name": "@tama/companyenrich",
   "description": "Enrich and search companies and people with CompanyEnrich: enrichment, search, similar companies, emails, lists and reference data.",
   "private": true,
   "type": "module",

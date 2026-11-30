@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/witai",
+  "name": "@tama/witai",
   "description": "Query Wit.ai natural language understanding and manage apps, intents, entities, traits, utterances and voices.",
   "private": true,
   "type": "module",

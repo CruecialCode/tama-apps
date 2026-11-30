@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/goodapi",
+  "name": "@tama/goodapi",
   "description": "Plant trees, rescue plastic bottles and donate to charities with GoodAPI: plantings, refunds, evidence, projects and impact dashboard.",
   "private": true,
   "type": "module",

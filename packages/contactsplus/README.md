@@ -12,7 +12,7 @@ GraphQL schema or MCP server.
 
 ## Auth
 
-OAuth 2.0 only; there are no API keys. Create an OAuth app at https://app.contactsplus.com/apps, register Executor's
+OAuth 2.0 only; there are no API keys. Create an OAuth app at https://app.contactsplus.com/apps, register Tama's
 redirect URI shown on the connect page, and enter the client ID and secret there. The authorize URL
 (`https://app.contactsplus.com/oauth/authorize`) and token URL (`https://api.contactsplus.com/v3/oauth.exchangeAuthCode`)
 come from the vendor's official Node SDK; scopes are comma-separated.
@@ -21,7 +21,7 @@ come from the vendor's official Node SDK; scopes are comma-separated.
 
 - `contacts.uploadPhoto` (multipart) is not exposed.
 - BLOCKED on the platform: Contacts+ access tokens expire (`access_token_expiration`) and refresh at a separate endpoint
-  (`https://api.contactsplus.com/v3/oauth.refreshToken`, form body client_id, client_secret, refresh_token). Executor's
+  (`https://api.contactsplus.com/v3/oauth.refreshToken`, form body client_id, client_secret, refresh_token). Tama's
   `oauth2` config has no refresh-URL option, so renewal will not reach that endpoint and accounts must be reconnected at
   expiry. Declare the refresh URL once the framework supports it; this is not worked around in app code.
 - The vendor docs register apps at https://ui.contactsplus.com/apps; the official SDK and this package use

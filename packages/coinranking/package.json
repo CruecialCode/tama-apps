@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/coinranking",
+  "name": "@tama/coinranking",
   "description": "Cryptocurrency prices, market caps, history, exchanges, markets, futures and indicators from the Coinranking API.",
   "private": true,
   "type": "module",

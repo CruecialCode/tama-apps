@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sympla",
+  "name": "@tama/sympla",
   "description": "Manage Sympla events: events, orders, participants, presentations and participant check-in.",
   "private": true,
   "type": "module",

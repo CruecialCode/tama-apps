@@ -54,7 +54,7 @@ type Keys = { apiKey: string; apiSecret: string; accessToken: string };
 
 // Disqus answers { code, response } with HTTP 200 (code 0) or an error status (400, 401, 403, 404,
 // 408, 500, 503; 415 for bad formats). Non-2xx statuses are turned into errors that carry the
-// envelope's response message. api_secret goes with every request deliberately: Executor runs
+// envelope's response message. api_secret goes with every request deliberately: Tama runs
 // server-side, which is the flow Disqus allows it for.
 function client(keys: Keys, fetcher: Fetch, signal: AbortSignal | undefined) {
   const auth = { api_key: keys.apiKey, api_secret: keys.apiSecret, access_token: keys.accessToken };

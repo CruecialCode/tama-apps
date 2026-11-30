@@ -7,7 +7,7 @@ BoldSign eSignature: send documents for signature, track and download them, mana
 ## Auth
 
 - **API key** (`apiKey`): create one in BoldSign under API > API Key. Sent as the `X-API-KEY` header.
-- **OAuth 2.0** (`oauth`): create an app in BoldSign under API > OAuth Apps > Create App (account admin, plan with API access). Add the Executor redirect URI shown on the connect page as the app's redirect URL, then paste the client ID and secret. Authorization code with PKCE; scopes cover Documents, Templates, Users, Teams and SenderIdentity (`.All`) plus `offline_access` for refresh tokens.
+- **OAuth 2.0** (`oauth`): create an app in BoldSign under API > OAuth Apps > Create App (account admin, plan with API access). Add the Tama redirect URI shown on the connect page as the app's redirect URL, then paste the client ID and secret. Authorization code with PKCE; scopes cover Documents, Templates, Users, Teams and SenderIdentity (`.All`) plus `offline_access` for refresh tokens.
 
 ## Known gaps
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/toneden",
+  "name": "@tama/toneden",
   "description": "ToneDen ad campaigns, smart links, social unlocks, contests, playbooks and user lists.",
   "private": true,
   "type": "module",

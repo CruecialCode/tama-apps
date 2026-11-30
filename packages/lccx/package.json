@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lccx",
+  "name": "@tama/lccx",
   "description": "Create and manage short links, branded domains, tags, click statistics and QR codes in lc.cx (Nemorius).",
   "private": true,
   "type": "module",

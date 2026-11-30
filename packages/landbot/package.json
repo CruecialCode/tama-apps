@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/landbot",
+  "name": "@tama/landbot",
   "description": "Landbot chatbots: customers, conversations, channels, WhatsApp templates, webhooks, bots and AI agents.",
   "private": true,
   "type": "module",

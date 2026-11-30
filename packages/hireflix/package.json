@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hireflix",
+  "name": "@tama/hireflix",
   "description": "One-way video interviews with Hireflix: positions, interviews, candidates, templates, themes, webhooks and company settings.",
   "private": true,
   "type": "module",

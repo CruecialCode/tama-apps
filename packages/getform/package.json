@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/getform",
+  "name": "@tama/getform",
   "description": "Getform (now Forminit) form backend: list form submissions and submit to forms.",
   "private": true,
   "type": "module",

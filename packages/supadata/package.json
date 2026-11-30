@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/supadata",
+  "name": "@tama/supadata",
   "description": "Supadata: video transcripts, metadata and AI extraction, YouTube data, and web scraping, mapping and crawling.",
   "private": true,
   "type": "module",

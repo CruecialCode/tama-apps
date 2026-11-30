@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pophive",
+  "name": "@tama/pophive",
   "description": "Yale PopHIVE harmonized US public health surveillance data (disease, vaccination, health outcomes), through PopHIVE's official MCP server.",
   "private": true,
   "type": "module",

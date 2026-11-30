@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-slides",
+  "name": "@tama/google-slides",
   "description": "Read, create and edit Google Slides presentations: slides, shapes, text, images, tables, thumbnails and batch updates.",
   "private": true,
   "type": "module",

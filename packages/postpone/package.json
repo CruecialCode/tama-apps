@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/postpone",
+  "name": "@tama/postpone",
   "description": "Schedule and analyze social posts across Reddit, X, Instagram, Facebook, TikTok, YouTube and more through Postpone's GraphQL API.",
   "private": true,
   "type": "module",

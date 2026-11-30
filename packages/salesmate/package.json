@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/salesmate",
+  "name": "@tama/salesmate",
   "description": "Salesmate CRM: contacts, companies, deals, activities, products, notes and custom module records.",
   "private": true,
   "type": "module",

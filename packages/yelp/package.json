@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/yelp",
+  "name": "@tama/yelp",
   "description": "Search Yelp businesses, read reviews and categories, find events and ask Yelp AI about local places.",
   "private": true,
   "type": "module",

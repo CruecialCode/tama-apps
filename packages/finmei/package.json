@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/finmei",
+  "name": "@tama/finmei",
   "description": "Create and manage invoices and expenses in Finmei, and read the business profile.",
   "private": true,
   "type": "module",

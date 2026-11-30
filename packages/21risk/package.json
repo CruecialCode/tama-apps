@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/21risk",
+  "name": "@tama/21risk",
   "description": "Sites, boards, audits, actions and insurance data in 21RISK, through 21RISK's official MCP server.",
   "private": true,
   "type": "module",

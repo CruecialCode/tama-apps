@@ -8,7 +8,7 @@ Hand-written tools over the Azure Resource Manager REST API (api-version 2015-04
 
 ## Auth
 
-OAuth 2.0 only (delegated Microsoft Entra ID; Azure has no user API keys). Register an app in Microsoft Entra ID (App registrations), add a Web redirect URI matching the one Executor shows on the connect page, create a client secret, and add the Azure Service Management delegated permission `user_impersonation`. Enter the client id and secret on the connect page. Metadata is discovered from `https://login.microsoftonline.com/common/v2.0`. The signed-in user also needs an Azure RBAC role that can read the activity log (for example Reader or Monitoring Reader) on the subscription.
+OAuth 2.0 only (delegated Microsoft Entra ID; Azure has no user API keys). Register an app in Microsoft Entra ID (App registrations), add a Web redirect URI matching the one Tama shows on the connect page, create a client secret, and add the Azure Service Management delegated permission `user_impersonation`. Enter the client id and secret on the connect page. Metadata is discovered from `https://login.microsoftonline.com/common/v2.0`. The signed-in user also needs an Azure RBAC role that can read the activity log (for example Reader or Monitoring Reader) on the subscription.
 
 ## Known gaps
 

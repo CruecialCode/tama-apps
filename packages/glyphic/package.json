@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/glyphic",
+  "name": "@tama/glyphic",
   "description": "Glyphic (now Airspeed) sales call intelligence: calls, transcripts, snippets, call tags, playbooks and forecasting.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zapier",
+  "name": "@tama/zapier",
   "description": "Run the actions you configure in Zapier MCP across thousands of connected apps.",
   "private": true,
   "type": "module",

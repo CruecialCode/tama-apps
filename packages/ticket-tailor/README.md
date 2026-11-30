@@ -21,7 +21,7 @@ Auth:
   `https://mcp.tickettailor.ai/.well-known/oauth-authorization-server`
   (authorization, token and registration endpoints, scope `mcp.access`, S256
   PKCE, `client_secret_basic`/`client_secret_post`/`none`) and supports dynamic
-  client registration, so Executor registers its own client. Per the vendor's
+  client registration, so Tama registers its own client. Per the vendor's
   authentication page (https://developers.tickettailor.com/docs/mcp/authentication),
   the OAuth prompt asks for a Ticket Tailor API key: create one in Settings >
   API in your box office and enter it in the prompt. The API key is not sent

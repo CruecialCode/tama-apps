@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/extractaai",
+  "name": "@tama/extractaai",
   "description": "Extract structured data from documents and classify them with Extracta.ai: extractions, classifications, file uploads, results and credits.",
   "private": true,
   "type": "module",

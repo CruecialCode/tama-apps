@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/contactout",
+  "name": "@tama/contactout",
   "description": "Find and verify professional contact details with ContactOut: profile enrichment, people and company search, email and phone checks, decision makers, usage stats and campaigns.",
   "private": true,
   "type": "module",

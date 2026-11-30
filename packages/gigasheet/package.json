@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gigasheet",
+  "name": "@tama/gigasheet",
   "description": "Work with big-data spreadsheets in Gigasheet: upload files, filter, group, enrich, export and share datasets.",
   "private": true,
   "type": "module",

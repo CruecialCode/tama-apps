@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/stormboard",
+  "name": "@tama/stormboard",
   "description": "Stormboard online sticky-note whiteboards: Storms, ideas, comments, votes, tags, connectors, chat, folders and templates.",
   "private": true,
   "type": "module",

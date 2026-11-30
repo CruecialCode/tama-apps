@@ -98,7 +98,7 @@ const radarTools = (account: Account, signal: AbortSignal) => {
       ip: query(
         {
           description:
-            "Geocode the IP address of the request to a country, state, city and coordinates, and report whether the IP is a proxy. Note the request comes from Executor's servers, so the result describes that origin.",
+            "Geocode the IP address of the request to a country, state, city and coordinates, and report whether the IP is a proxy. Note the request comes from Tama's servers, so the result describes that origin.",
           input: object({}),
         },
         async ({ fetch }) => decodeJson(await get(fetch, "/geocode/ip"), json()),

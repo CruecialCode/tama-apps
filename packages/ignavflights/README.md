@@ -12,4 +12,4 @@ API key only. Create one by signing up at https://ignav.com/signup; manage it at
 
 ## Known gaps
 
-The fare search endpoints are POSTs, so Executor treats them as mutations and asks for approval before each call, even though they only read data.
+The fare search endpoints are POSTs, so Tama treats them as mutations and asks for approval before each call, even though they only read data.

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dixa",
+  "name": "@tama/dixa",
   "description": "Dixa customer service: conversations, messages, agents, end users, queues, tags, knowledge, analytics and webhooks.",
   "private": true,
   "type": "module",

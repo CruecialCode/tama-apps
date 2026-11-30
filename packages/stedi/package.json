@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/stedi",
+  "name": "@tama/stedi",
   "description": "Stedi healthcare EDI: eligibility checks, claims, payers, enrollments, transactions and event destinations.",
   "private": true,
   "type": "module",

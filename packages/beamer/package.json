@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/beamer",
+  "name": "@tama/beamer",
   "description": "Beamer changelog and notification center: posts, comments, reactions, feature requests, votes, users, NPS and team.",
   "private": true,
   "type": "module",

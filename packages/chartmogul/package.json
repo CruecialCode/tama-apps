@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chartmogul",
+  "name": "@tama/chartmogul",
   "description": "Subscription analytics in ChartMogul: customers, subscriptions, invoices, plans, metrics and CRM data, through ChartMogul's official MCP server.",
   "private": true,
   "type": "module",

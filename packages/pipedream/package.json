@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pipedream",
+  "name": "@tama/pipedream",
   "description": "Pipedream Connect: connected accounts, external users, actions, triggers, projects and the Connect proxy.",
   "private": true,
   "type": "module",

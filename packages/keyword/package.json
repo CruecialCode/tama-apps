@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/keyword",
+  "name": "@tama/keyword",
   "description": "Keyword.com rank tracking and AI visibility (projects, keywords, rankings, share of voice), through Keyword.com's official MCP server.",
   "private": true,
   "type": "module",

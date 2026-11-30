@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/deepwiki",
+  "name": "@tama/deepwiki",
   "description": "Browse and ask questions about GitHub repository documentation through DeepWiki's official MCP server.",
   "private": true,
   "type": "module",

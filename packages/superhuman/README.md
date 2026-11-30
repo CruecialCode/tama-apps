@@ -13,10 +13,10 @@ Auth:
 
 - OAuth (`oauth`): the only method the server accepts. It publishes OAuth
   metadata (`https://mcp.auth.mail.superhuman.com`) with dynamic client
-  registration (authorization code with PKCE), so Executor registers its own
+  registration (authorization code with PKCE), so Tama registers its own
   client and the user signs in with their Superhuman account in the browser.
   Scope: `offline_access`. If registration is refused, use the redirect URI shown
-  on Executor's connect page.
+  on Tama's connect page.
 
 Approvals: every tool the server does not mark read-only asks for approval.
 

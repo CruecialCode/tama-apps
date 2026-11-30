@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/uploadcare",
+  "name": "@tama/uploadcare",
   "description": "Manage Uploadcare files, groups, webhooks, document and video conversions, and project info.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fitbit",
+  "name": "@tama/fitbit",
   "description": "Fitbit and Google Health data through the Google Health API: steps, sleep, heart rate, exercise, weight, nutrition, profile, settings and devices.",
   "private": true,
   "type": "module",

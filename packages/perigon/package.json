@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/perigon",
+  "name": "@tama/perigon",
   "description": "Perigon news and web intelligence: articles, stories, companies, people, journalists, sources, topics, Wikipedia, summaries and monitors.",
   "private": true,
   "type": "module",

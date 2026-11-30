@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/discourse",
+  "name": "@tama/discourse",
   "description": "Manage a Discourse forum: topics, posts, categories, users, groups, badges, tags, search, private messages and site administration.",
   "private": true,
   "type": "module",

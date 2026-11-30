@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/etermin",
+  "name": "@tama/etermin",
   "description": "Manage eTermin appointment scheduling: appointments, contacts, calendars, services, working times and more.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sapsuccessfactors",
+  "name": "@tama/sapsuccessfactors",
   "description": "SAP SuccessFactors Employee Central, Recruiting, foundation objects and any OData v2 entity for one tenant.",
   "private": true,
   "type": "module",

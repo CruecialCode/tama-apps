@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fleetio",
+  "name": "@tama/fleetio",
   "description": "Manage fleet vehicles, equipment, maintenance, inspections, fuel, parts and purchasing in Fleetio.",
   "private": true,
   "type": "module",

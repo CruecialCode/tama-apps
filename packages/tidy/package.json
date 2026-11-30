@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tidy",
+  "name": "@tama/tidy",
   "description": "Manage TIDY cleaning and maintenance automation: addresses, jobs, pros, to-do lists and guest reservations.",
   "private": true,
   "type": "module",

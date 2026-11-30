@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/torii",
+  "name": "@tama/torii",
   "description": "Manage SaaS applications, contracts, users, licenses, workflows and spend in Torii.",
   "private": true,
   "type": "module",

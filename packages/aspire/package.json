@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/aspire",
+  "name": "@tama/aspire",
   "description": "Aspire Software (landscaping and field-service ERP): properties, contacts, opportunities, work tickets, invoices, payments, catalog items, equipment, vendors, receipts and time clock.",
   "private": true,
   "type": "module",

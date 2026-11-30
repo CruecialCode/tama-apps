@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bubble",
+  "name": "@tama/bubble",
   "description": "Bubble apps: read, search, create, update and delete records through the Data API and run backend workflows through the Workflow API.",
   "private": true,
   "type": "module",

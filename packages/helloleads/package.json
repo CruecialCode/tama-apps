@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/helloleads",
+  "name": "@tama/helloleads",
   "description": "List HelloLeads CRM lists and leads and add new leads to a list.",
   "private": true,
   "type": "module",

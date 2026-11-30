@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/amcards",
+  "name": "@tama/amcards",
   "description": "AMcards: send handwritten-style greeting cards and manage contacts, groups, cards, mailings, campaigns, templates and gifts.",
   "private": true,
   "type": "module",

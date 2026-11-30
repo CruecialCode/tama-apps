@@ -56,7 +56,7 @@ const oneup = defineProvider({
     const init = await rpc(1, "initialize", {
       protocolVersion: "2025-03-26",
       capabilities: {},
-      clientInfo: { name: "executor", version: "1.0.0" },
+      clientInfo: { name: "tama", version: "1.0.0" },
     });
     const session = init.headers.get("mcp-session-id") ?? undefined;
     await decodeJson(init, object({ result: object({ serverInfo: object({ name: string() }) }) }));

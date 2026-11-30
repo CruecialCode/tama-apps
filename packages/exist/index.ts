@@ -25,7 +25,7 @@ const exist = defineProvider({
   name: "Exist",
   hosts: ["exist.io"],
   auth: {
-    // Exist "simple token": the user exchanges username and password at POST /api/2/auth/simple-token/ (outside Executor); read access only (writes need OAuth2). Exist may deprecate it.
+    // Exist "simple token": the user exchanges username and password at POST /api/2/auth/simple-token/ (outside Tama); read access only (writes need OAuth2). Exist may deprecate it.
     token: secrets({
       label: "Personal token",
       fields: object({ token: string({ minLength: 1 }) }),

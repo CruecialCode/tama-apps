@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/read-ai",
+  "name": "@tama/read-ai",
   "description": "Meeting transcripts, summaries, action items and analytics in Read AI, through Read AI's official MCP server.",
   "private": true,
   "type": "module",

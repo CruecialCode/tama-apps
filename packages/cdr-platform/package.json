@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cdr-platform",
+  "name": "@tama/cdr-platform",
   "description": "Price and purchase carbon dioxide removal with CDR Platform, and retrieve removal certificates.",
   "private": true,
   "type": "module",

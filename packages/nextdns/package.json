@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/nextdns",
+  "name": "@tama/nextdns",
   "description": "NextDNS: manage DNS profiles, security, privacy, parental control, allow and deny lists, rewrites, settings, analytics and query logs.",
   "private": true,
   "type": "module",

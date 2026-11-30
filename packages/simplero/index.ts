@@ -38,7 +38,8 @@ const simplero = defineProvider({
   },
 });
 
-const USER_AGENT = "Executor (support@executor.sh)";
+// TODO(release): add a Tama contact address to the User-Agent once one is on record.
+const USER_AGENT = "Tama";
 
 export default defineApp(
   { user: { accounts: { simplero: simplero.many() } }, icons },

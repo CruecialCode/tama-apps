@@ -28,7 +28,7 @@ const klazify = defineProvider({
   async health({ account, fetch, signal }) {
     const response = await fetch(`${base}/list-category/v1`, {
       signal,
-      headers: { Authorization: `Bearer ${account.fields.token}`, Accept: "application/json", "User-Agent": "executor" },
+      headers: { Authorization: `Bearer ${account.fields.token}`, Accept: "application/json", "User-Agent": "tama" },
     });
     await decodeJson(response, json());
   },
@@ -52,7 +52,7 @@ export default defineApp(
                   Authorization: `Bearer ${account.fields.token}`,
                   Accept: "application/json",
                   "Content-Type": "application/json",
-                  "User-Agent": "executor",
+                  "User-Agent": "tama",
                 },
                 ...(body ? { body: JSON.stringify(body) } : {}),
               }),

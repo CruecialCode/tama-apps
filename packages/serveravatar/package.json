@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/serveravatar",
+  "name": "@tama/serveravatar",
   "description": "Manage ServerAvatar servers, applications, domains, SSL, databases, cron jobs, firewall rules, supervisors and backups.",
   "private": true,
   "type": "module",

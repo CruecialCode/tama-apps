@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/opensea",
+  "name": "@tama/opensea",
   "description": "Browse and trade NFTs on OpenSea: collections, NFTs, listings, offers, events, accounts, tokens and drops.",
   "private": true,
   "type": "module",

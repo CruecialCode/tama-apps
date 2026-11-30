@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tradingeconomics",
+  "name": "@tama/tradingeconomics",
   "description": "Economic indicators, forecasts, calendar, markets, and news for 196 countries from Trading Economics.",
   "private": true,
   "type": "module",

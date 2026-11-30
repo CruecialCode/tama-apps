@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/parallel",
+  "name": "@tama/parallel",
   "description": "Parallel web research APIs: search, extract, tasks, FindAll, monitors and memory.",
   "private": true,
   "type": "module",

@@ -6,7 +6,7 @@ Chats, messages, tasks, files, members, invite links and contacts in Chatwork: 3
 
 **Auth:** two methods.
 - API token: each user has a personal token under Chatwork's profile menu > Service integration > API. It is sent in the `X-ChatWorkToken` header, never expires and has full access.
-- OAuth 2.0 (authorization code, confidential client): create a client at https://www.chatwork.com/service/packages/chatwork/subpackages/oauth/client_create.php, choose "confidential client", add Executor's redirect URI (HTTPS, up to 5) and enable the scopes below. Enter the client ID and secret when connecting; the token endpoint uses HTTP Basic client auth. Requested scopes: `users.all:read`, `rooms.all:read_write`, `contacts.all:read_write`, `offline_access` (confidential clients only; without it refresh tokens expire after 14 days). Access tokens last 30 minutes and are sent as `Authorization: Bearer`.
+- OAuth 2.0 (authorization code, confidential client): create a client at https://www.chatwork.com/service/packages/chatwork/subpackages/oauth/client_create.php, choose "confidential client", add Tama's redirect URI (HTTPS, up to 5) and enable the scopes below. Enter the client ID and secret when connecting; the token endpoint uses HTTP Basic client auth. Requested scopes: `users.all:read`, `rooms.all:read_write`, `contacts.all:read_write`, `offline_access` (confidential clients only; without it refresh tokens expire after 14 days). Access tokens last 30 minutes and are sent as `Authorization: Bearer`.
 
 **Icon:** the four-petal Chatwork app icon from the vendor's site (https://go.chatwork.com/en/image/common/touch-icon-ipad-retina.png, 152px); it is not in Simple Icons. Its navy petal is low-contrast on dark backgrounds.
 

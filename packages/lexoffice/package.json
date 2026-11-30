@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lexoffice",
+  "name": "@tama/lexoffice",
   "description": "Lexware Office (formerly lexoffice) accounting: contacts, invoices, quotations, order confirmations, credit notes, delivery notes, dunnings, articles, vouchers, payments and event subscriptions.",
   "private": true,
   "type": "module",

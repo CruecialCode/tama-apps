@@ -29,7 +29,7 @@ https://developer.exist.io/reference/.
   and password to `https://exist.io/api/2/auth/simple-token/`, which returns
   `{ "token": ... }` (see https://developer.exist.io/reference/authentication/token/).
   Run that request yourself and paste only the token into the connect page, never
-  through Executor chat. Exist notes this token type may be deprecated. Writes are
+  through Tama chat. Exist notes this token type may be deprecated. Writes are
   OAuth2-only.
 
 ## Known gaps

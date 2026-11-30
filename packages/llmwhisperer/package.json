@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/llmwhisperer",
+  "name": "@tama/llmwhisperer",
   "description": "Convert PDFs, scans, images and Office files to LLM-ready text with LLMWhisperer from Unstract.",
   "private": true,
   "type": "module",

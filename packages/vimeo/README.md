@@ -20,7 +20,7 @@ exposes far more tools.
 - **Personal access token**: create an app at https://developer.vimeo.com/apps,
   open its Authentication tab, and generate a token with the scopes you need.
 - **OAuth**: use your own Vimeo app's client identifier and secret. Add the
-  redirect URI shown on Executor's connect page under the app's callback URLs.
+  redirect URI shown on Tama's connect page under the app's callback URLs.
   Scopes requested: public, private, email, create, edit, delete, interact,
   upload, stats, video_files. Credentials go to `api.vimeo.com` only.
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wildixpbx",
+  "name": "@tama/wildixpbx",
   "description": "Wildix PBX: users and PBX management, call control, call analytics and history, x-bees chats, Kite widgets, voicebots, knowledge bases and Company API keys.",
   "private": true,
   "type": "module",

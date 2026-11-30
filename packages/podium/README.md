@@ -8,7 +8,7 @@ OpenAPI. Podium publishes no downloadable OpenAPI file; its ReadMe developer doc
 
 ## Auth
 
-OAuth 2 only; the Podium API has no personal API key. Register an app in the Podium developer portal (https://developer.podium.com); Podium issues a client id and secret and asks for your redirect URI, which must be HTTPS and match the one Executor shows on the connect page. Authorization is at `https://api.podium.com/oauth/authorize`, tokens at `https://api.podium.com/oauth/token` (JSON body, client credentials in the body). Access tokens last 10 hours and are refreshed with the refresh token. Scopes are space separated and cover each tool's `read_*` or `write_*` scope.
+OAuth 2 only; the Podium API has no personal API key. Register an app in the Podium developer portal (https://developer.podium.com); Podium issues a client id and secret and asks for your redirect URI, which must be HTTPS and match the one Tama shows on the connect page. Authorization is at `https://api.podium.com/oauth/authorize`, tokens at `https://api.podium.com/oauth/token` (JSON body, client credentials in the body). Access tokens last 10 hours and are refreshed with the refresh token. Scopes are space separated and cover each tool's `read_*` or `write_*` scope.
 
 ## Known gaps
 

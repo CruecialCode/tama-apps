@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailslurp",
+  "name": "@tama/mailslurp",
   "description": "Programmable email and SMS inboxes with MailSlurp: create inboxes, send and receive email, wait for messages, webhooks, phone numbers and more.",
   "private": true,
   "type": "module",

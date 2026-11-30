@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/drchrono",
+  "name": "@tama/drchrono",
   "description": "Patients, appointments, clinical records, billing, labs, messages and tasks in the DrChrono EHR and practice management API.",
   "private": true,
   "type": "module",

@@ -8,7 +8,7 @@ Hand-written tools over SMS Alert's REST API at `https://www.smsalert.co.in/api/
 
 ## Auth
 
-API key. Use the API key generated from your SMS Alert account. It is sent as the `apikey` query parameter. The key can be restricted to an IP address in the dashboard; leave it unrestricted or allow Executor's egress. OAuth is not offered by the vendor.
+API key. Use the API key generated from your SMS Alert account. It is sent as the `apikey` query parameter. The key can be restricted to an IP address in the dashboard; leave it unrestricted or allow Tama's egress. OAuth is not offered by the vendor.
 
 ## Known gaps
 

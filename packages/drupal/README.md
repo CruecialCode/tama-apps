@@ -6,7 +6,7 @@ Interface: custom, hand-written tools over the JSON:API module that ships with D
 
 Auth, two methods, both asking for the site address (for example `https://example.com`, https only; a path prefix is kept for subdirectory installs):
 - Username and password: Drupal core's Basic Authentication module must be enabled, and the user needs permission to use JSON:API and to read or write the content involved.
-- Simple OAuth client credentials: install the Simple OAuth contrib module, create a Consumer (Administration > Configuration > Simple OAuth > Consumers) with the Client Credentials grant and a user whose roles apply, then enter the Client ID and secret. Executor exchanges them for a bearer token at `/oauth/token` and renews it. The grant is performed in code because the token endpoint is on the site's own host. There is no `oauth2` redirect flow, so no redirect URI is needed.
+- Simple OAuth client credentials: install the Simple OAuth contrib module, create a Consumer (Administration > Configuration > Simple OAuth > Consumers) with the Client Credentials grant and a user whose roles apply, then enter the Client ID and secret. Tama exchanges them for a bearer token at `/oauth/token` and renews it. The grant is performed in code because the token endpoint is on the site's own host. There is no `oauth2` redirect flow, so no redirect URI is needed.
 
 Credentials are only sent to the origin entered for the account.
 

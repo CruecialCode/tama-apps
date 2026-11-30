@@ -8,7 +8,7 @@ Accounting for freelancers and small businesses: company settings, users, contac
 
 FreeAgent has no personal access tokens; access is OAuth 2.0 only.
 
-- `oauth` (live company): create an app in the FreeAgent Developer Dashboard at https://dev.freeagent.com/apps and enter its client id and secret in the connect page. Register Executor's callback URL as the app's OAuth redirect URI. FreeAgent apps have no scopes; the token carries the authorising user's own permission level.
+- `oauth` (live company): create an app in the FreeAgent Developer Dashboard at https://dev.freeagent.com/apps and enter its client id and secret in the connect page. Register Tama's callback URL as the app's OAuth redirect URI. FreeAgent apps have no scopes; the token carries the authorising user's own permission level.
 - `sandbox`: the same flow against `https://api.sandbox.freeagent.com`, using an app created in the Developer Dashboard for a sandbox account.
 
 **Known gaps**

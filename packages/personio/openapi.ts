@@ -1,7 +1,7 @@
 import type { OpenapiToolNamesOptions } from "apps/openapi";
 
 // Some Personio v2 documents reference JSON Pointers inside other operations (an `_meta` object reused from
-// a list response, a parameter copied from another path). Executor only follows #/components/schemas/<name>,
+// a list response, a parameter copied from another path). Tama only follows #/components/schemas/<name>,
 // so each such reference is replaced by a free-form object (schemas) or the referenced object (parameters and
 // responses); a patch cannot step into an array, so those replace the whole array. Generated from the published documents; the pointers are reapplied to every revision.
 import type { OpenapiToolNamesOptions as Names } from "apps/openapi";

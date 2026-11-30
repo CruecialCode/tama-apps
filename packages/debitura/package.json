@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/debitura",
+  "name": "@tama/debitura",
   "description": "Debitura debt collection: cases, coverage, divisions, payments, tasks and webhooks.",
   "private": true,
   "type": "module",

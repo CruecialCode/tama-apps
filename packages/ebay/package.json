@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ebay",
+  "name": "@tama/ebay",
   "description": "eBay Buy, Commerce, Developer and Sell REST APIs: item search, catalog and taxonomy, orders and fulfillment, listings, marketing and analytics.",
   "private": true,
   "type": "module",

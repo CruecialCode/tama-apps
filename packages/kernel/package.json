@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kernel",
+  "name": "@tama/kernel",
   "description": "Cloud browsers for agents with Kernel: browser sessions, computer controls, profiles, proxies, managed auth, apps, deployments and replays.",
   "private": true,
   "type": "module",

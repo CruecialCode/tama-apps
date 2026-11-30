@@ -6,10 +6,10 @@ Contacts, campaigns, automations, segments, products, events, forms, email templ
 
 ## Auth
 
-- **OAuth only**, as the vendor documents for its MCP servers (OAuth with dynamic client registration). Redirect URI: the one Executor shows when connecting. The vendor's authorization-server metadata advertises the scopes it supports (contacts, products, events, brands, automations, campaigns, analytics, reports, segments, email-templates, images, forms, brand-assets; plus accounts.write and sessions.write, which are not requested); the package requests the read and write scopes for the product areas.
+- **OAuth only**, as the vendor documents for its MCP servers (OAuth with dynamic client registration). Redirect URI: the one Tama shows when connecting. The vendor's authorization-server metadata advertises the scopes it supports (contacts, products, events, brands, automations, campaigns, analytics, reports, segments, email-templates, images, forms, brand-assets; plus accounts.write and sessions.write, which are not requested); the package requests the read and write scopes for the product areas.
 - There is no API-key method. The vendor's MCP docs never mention an API-key header (only the 401 challenge names `X-Api-Key`, which was not verified with a real key), and the REST header `Authorization: Omnisend-API-Key` does not apply to MCP.
 
 ## Known gaps
 
-- OAuth metadata mismatch: the protected-resource metadata names `https://mcp.omnisend.com` as the authorization server, whose metadata reports issuer `https://app.omnisend.com`. RFC 8414 discovery rejects that, so the endpoints are declared explicitly. Executor then does not run dynamic client registration; an operator must register an OAuth client at `https://app.omnisend.com/oauth2/register` (open DCR) and add it to Executor. The connect flow was not exercised (no account).
+- OAuth metadata mismatch: the protected-resource metadata names `https://mcp.omnisend.com` as the authorization server, whose metadata reports issuer `https://app.omnisend.com`. RFC 8414 discovery rejects that, so the endpoints are declared explicitly. Tama then does not run dynamic client registration; an operator must register an OAuth client at `https://app.omnisend.com/oauth2/register` (open DCR) and add it to Tama. The connect flow was not exercised (no account).
 - Individual operations are not listed by `tools/list`; they are reached through `search` and `execute`.

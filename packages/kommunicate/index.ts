@@ -35,7 +35,7 @@ const kommunicate = defineProvider({
       method: "POST",
       signal,
       headers: { "Api-Key": account.fields.token, "Content-Type": "application/json" },
-      body: JSON.stringify({ userIdList: ["executor-health-check"] }),
+      body: JSON.stringify({ userIdList: ["tama-health-check"] }),
     });
     await decodeJson(response, json());
   },

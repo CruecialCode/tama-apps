@@ -4,7 +4,7 @@ Products, orders, customers, inventory, collections, discounts, fulfillment and 
 
 ## Interface
 
-Shopify Admin GraphQL API, version `2026-07`: `https://<shop>.myshopify.com/admin/api/2026-07/graphql.json` (<https://shopify.dev/docs/api/admin-graphql>). The schema is introspected live per shop, so tools match the connected shop and app scopes; check the count after connecting by listing the app's tools (search `shopify` in Executor). Shopify's legacy REST Admin API is not exposed; GraphQL covers it and is Shopify's primary API.
+Shopify Admin GraphQL API, version `2026-07`: `https://<shop>.myshopify.com/admin/api/2026-07/graphql.json` (<https://shopify.dev/docs/api/admin-graphql>). The schema is introspected live per shop, so tools match the connected shop and app scopes; check the count after connecting by listing the app's tools (search `shopify` in Tama). Shopify's legacy REST Admin API is not exposed; GraphQL covers it and is Shopify's primary API.
 
 ## Auth
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/platerecognizer",
+  "name": "@tama/platerecognizer",
   "description": "Plate Recognizer license plate recognition: read plates and vehicles from images, VINs, OCR, usage statistics, and Vision Alert and Stream management.",
   "private": true,
   "type": "module",

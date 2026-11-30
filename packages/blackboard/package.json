@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/blackboard",
+  "name": "@tama/blackboard",
   "description": "Blackboard Learn courses, users, memberships, grades, content, announcements, terms and the rest of the Learn REST API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/remoteretrieval",
+  "name": "@tama/remoteretrieval",
   "description": "Schedule and track IT equipment returns and recycling with Remote Retrieval.",
   "private": true,
   "type": "module",

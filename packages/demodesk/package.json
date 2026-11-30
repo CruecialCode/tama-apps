@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/demodesk",
+  "name": "@tama/demodesk",
   "description": "Demodesk: sales call recordings, transcripts, summaries, scorecards and users.",
   "private": true,
   "type": "module",

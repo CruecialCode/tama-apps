@@ -9,7 +9,7 @@ vidIQ's official remote MCP server, `https://mcp.vidiq.com/mcp` (Streamable HTTP
 ## Auth
 
 - **API key** (`apiKey`): create one in vidIQ at Account Settings > MCP (https://app.vidiq.com/account/settings/mcp). It is sent as `Authorization: Bearer <key>` (unverified, see Known gaps). vidIQ states that write actions (editing video details or thumbnails, publishing Instagram Reels, connecting a channel) do not work with API keys.
-- **OAuth** (`oauth`): the server publishes OAuth metadata and dynamic client registration, so no OAuth app needs to be created. Scope `api`. Redirect URI: use Executor's callback URL shown on the connect page. Sign in with the vidIQ account you want to use.
+- **OAuth** (`oauth`): the server publishes OAuth metadata and dynamic client registration, so no OAuth app needs to be created. Scope `api`. Redirect URI: use Tama's callback URL shown on the connect page. Sign in with the vidIQ account you want to use.
 
 ## Known gaps
 

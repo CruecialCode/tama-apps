@@ -12,5 +12,5 @@ MCP, official: `https://api.bland.ai/v1/mcp` (docs: https://docs.bland.ai/integr
 
 ## Known gaps
 
-- "Sign in with Bland" OAuth is not offered. Bland restricts OAuth to listed clients (ChatGPT, Claude, Claude Code) and documents dynamic client registration as not yet available; clients that only register dynamically "can't complete it yet". The authorization server metadata still advertises a registration endpoint and client ID metadata document support, which Executor could use, so this is a vendor-side limitation. Revisit when Bland opens OAuth to other clients.
+- "Sign in with Bland" OAuth is not offered. Bland restricts OAuth to listed clients (ChatGPT, Claude, Claude Code) and documents dynamic client registration as not yet available; clients that only register dynamically "can't complete it yet". The authorization server metadata still advertises a registration endpoint and client ID metadata document support, which Tama could use, so this is a vendor-side limitation. Revisit when Bland opens OAuth to other clients.
 - The server allows 120 requests per minute per organization.

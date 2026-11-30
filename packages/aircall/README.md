@@ -6,7 +6,7 @@ Calls (history, search, AI transcription, summary, topics, sentiments, action it
 
 **Auth**
 - API key (Basic): in the Aircall Dashboard open Integrations > API Keys, generate a key, and enter the API ID and API token (shown once).
-- OAuth: Aircall issues the OAuth client ID and secret to technology partners on request (the "start building" form on the developer site). Register the Executor redirect URI as the app's redirect URI. Tokens do not expire. Only Aircall admins can install an OAuth integration.
+- OAuth: Aircall issues the OAuth client ID and secret to technology partners on request (the "start building" form on the developer site). Register the Tama redirect URI as the app's redirect URI. Tokens do not expire. Only Aircall admins can install an OAuth integration.
 
 Health check calls `GET /v1/ping`.
 

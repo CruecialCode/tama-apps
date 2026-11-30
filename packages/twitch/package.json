@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/twitch",
+  "name": "@tama/twitch",
   "description": "Twitch channels, streams, chat, moderation, clips, videos, polls, predictions, schedule, subscriptions and the rest of the Helix API.",
   "private": true,
   "type": "module",

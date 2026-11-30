@@ -14,7 +14,7 @@ Google also runs an official remote MCP server (`https://sheetsmcp.googleapis.co
 
 ## Auth
 
-OAuth 2.0 only (Google has no personal API keys for private spreadsheets). Discovery from `https://accounts.google.com`, scopes `openid email profile https://www.googleapis.com/auth/spreadsheets`, with `access_type=offline` and `prompt=consent` so a refresh token is issued. The framework takes the authorization and token endpoints from OpenID discovery, so `oauth2.googleapis.com` is not listed in the hosts. The `spreadsheets` scope is a sensitive scope: Google requires OAuth app verification before users outside your test users can grant it. Create the client in Google Cloud Console: enable the Google Sheets API, configure the OAuth consent screen, then create a "Web application" OAuth client and add Executor's OAuth callback URL shown on the connect page as an authorized redirect URI.
+OAuth 2.0 only (Google has no personal API keys for private spreadsheets). Discovery from `https://accounts.google.com`, scopes `openid email profile https://www.googleapis.com/auth/spreadsheets`, with `access_type=offline` and `prompt=consent` so a refresh token is issued. The framework takes the authorization and token endpoints from OpenID discovery, so `oauth2.googleapis.com` is not listed in the hosts. The `spreadsheets` scope is a sensitive scope: Google requires OAuth app verification before users outside your test users can grant it. Create the client in Google Cloud Console: enable the Google Sheets API, configure the OAuth consent screen, then create a "Web application" OAuth client and add Tama's OAuth callback URL shown on the connect page as an authorized redirect URI.
 
 ## Known gaps
 

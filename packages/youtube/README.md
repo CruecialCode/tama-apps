@@ -19,9 +19,9 @@ operation the conversion invented (PUT commentThreads). Requests go to
   reads public data (search, videos, channels, playlists, playlist items, comments, comment threads,
   subscriptions, activities, channel sections, categories, regions, languages). Write operations and
   anything private are not offered for this method.
-- OAuth 2.0: choose Executor for Google on Executor Cloud when offered. For a custom client (Google has no dynamic client registration), enable the
+- OAuth 2.0: choose Tama for Google on Tama Cloud when offered. For a custom client (Google has no dynamic client registration), enable the
   YouTube Data API v3, configure the OAuth consent screen, and create an OAuth client ID of type "Web
-  application". Add the redirect URI shown on Executor's connect page to the client's authorized redirect
+  application". Add the redirect URI shown on Tama's connect page to the client's authorized redirect
   URIs, then paste the client ID and secret into the connect page. Scopes requested: `youtube` and
   `youtube.force-ssl`; the app asks for offline access so it receives a refresh token. While the consent
   screen's publishing status is "Testing", Google expires refresh tokens after 7 days, so publish the app
@@ -33,4 +33,4 @@ liveChat/messages stream; and liveChat/messages transition. Video and caption fi
 endpoints) and the separate YouTube Analytics and Reporting APIs are not covered. YouTube Data API quota
 (10,000 units/day by default) applies per Google Cloud project. Partner-only scopes are not requested.
 
-Executor Cloud can offer its shared **Executor for Google** OAuth client when the operator has configured it and enabled these scopes. Custom OAuth clients remain available; use the callback URL shown on the connect page. Self-hosted operators configure their own client. Google project API enablement, quotas, billing and account permissions still apply.
+Tama Cloud can offer its shared **Tama for Google** OAuth client when the operator has configured it and enabled these scopes. Custom OAuth clients remain available; use the callback URL shown on the connect page. Self-hosted operators configure their own client. Google project API enablement, quotas, billing and account permissions still apply.

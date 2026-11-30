@@ -1,4 +1,4 @@
-// Probes a remote MCP server without credentials, the way Executor's quick add does:
+// Probes a remote MCP server without credentials, the way Tama's quick add does:
 // initialize, then protected-resource and authorization-server metadata.
 // Usage: node scripts/mcp-probe.ts <url>
 const url = new URL(process.argv[2] ?? "");

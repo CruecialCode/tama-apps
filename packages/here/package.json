@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/here",
+  "name": "@tama/here",
   "description": "HERE location services: geocoding and search, routing, isolines, matrices, traffic, weather, transit, fuel prices, EV charge points, positioning, tour planning and geofencing.",
   "private": true,
   "type": "module",

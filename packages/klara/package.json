@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/klara",
+  "name": "@tama/klara",
   "description": "Manage KLARA (Swiss accounting, payroll and time tracking): customers, invoices, articles, bookings, bank accounts and company data.",
   "private": true,
   "type": "module",

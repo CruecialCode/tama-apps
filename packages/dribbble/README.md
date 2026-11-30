@@ -8,7 +8,7 @@ Hand-written tools over the Dribbble API v2 (`https://api.dribbble.com/v2`), doc
 
 ## Auth
 
-- **OAuth 2** (`oauth`): register an application at https://dribbble.com/account/applications/new and set its callback URL to the redirect URI Executor shows on the connect page. Scopes requested: `public` and `upload`.
+- **OAuth 2** (`oauth`): register an application at https://dribbble.com/account/applications/new and set its callback URL to the redirect URI Tama shows on the connect page. Scopes requested: `public` and `upload`.
 
 ## Known gaps
 

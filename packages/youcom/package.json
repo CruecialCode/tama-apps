@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/youcom",
+  "name": "@tama/youcom",
   "description": "You.com APIs for AI agents: real-time web search, page content extraction, cited answers, deep research, finance research, images and billing balance.",
   "private": true,
   "type": "module",

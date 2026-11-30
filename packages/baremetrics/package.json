@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/baremetrics",
+  "name": "@tama/baremetrics",
   "description": "Subscription analytics in Baremetrics: MRR, churn, customers, plans, subscriptions and revenue metrics.",
   "private": true,
   "type": "module",

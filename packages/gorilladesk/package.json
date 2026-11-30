@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gorilladesk",
+  "name": "@tama/gorilladesk",
   "description": "Manage GorillaDesk field service data: customers, jobs, estimates, invoices, payments, schedules and more.",
   "private": true,
   "type": "module",

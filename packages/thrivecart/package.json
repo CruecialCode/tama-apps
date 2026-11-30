@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/thrivecart",
+  "name": "@tama/thrivecart",
   "description": "Manage a ThriveCart account: products, bumps, upsells, downsells, transactions, customers, refunds, subscriptions, affiliates and event subscriptions.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/agentcard",
+  "name": "@tama/agentcard",
   "description": "Agentcard platform API: connect users, verify identity (KYC), issue and manage cards, and run agent purchases.",
   "private": true,
   "type": "module",

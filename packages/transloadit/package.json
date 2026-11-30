@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/transloadit",
+  "name": "@tama/transloadit",
   "description": "Process files with Transloadit: run, replay and cancel Assemblies, manage Templates and storage Template Credentials, and read billing and queue stats.",
   "private": true,
   "type": "module",

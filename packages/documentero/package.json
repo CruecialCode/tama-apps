@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/documentero",
+  "name": "@tama/documentero",
   "description": "Generate Word, Excel and PDF documents from Documentero templates by merging JSON data, optionally emailing the result.",
   "private": true,
   "type": "module",

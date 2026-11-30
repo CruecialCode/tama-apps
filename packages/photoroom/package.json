@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/photoroom",
+  "name": "@tama/photoroom",
   "description": "Edit images with PhotoRoom: background removal, AI backgrounds, shadows, relighting, upscaling, virtual models and account credit usage.",
   "private": true,
   "type": "module",

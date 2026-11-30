@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/blackbaud",
+  "name": "@tama/blackbaud",
   "description": "Raiser's Edge NXT constituents, gifts, events and donor data, through Blackbaud's official SKY MCP server.",
   "private": true,
   "type": "module",

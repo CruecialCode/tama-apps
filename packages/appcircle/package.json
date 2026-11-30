@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/appcircle",
+  "name": "@tama/appcircle",
   "description": "Appcircle mobile CI/CD: build profiles, builds, distribution, signing identities, publish, Enterprise App Store, reports and webhooks.",
   "private": true,
   "type": "module",

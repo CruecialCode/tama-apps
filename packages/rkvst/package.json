@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rkvst",
+  "name": "@tama/rkvst",
   "description": "DataTrails (formerly RKVST) provenance and evidence management: assets, events, locations, access policies, compliance, SCITT statements, attachments and tenancy administration.",
   "private": true,
   "type": "module",

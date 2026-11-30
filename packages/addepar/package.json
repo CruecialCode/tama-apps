@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/addepar",
+  "name": "@tama/addepar",
   "description": "Portfolio queries, entities, positions, groups, transactions, benchmarks, users and reports in Addepar.",
   "private": true,
   "type": "module",

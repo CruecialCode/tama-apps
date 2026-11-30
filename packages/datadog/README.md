@@ -6,7 +6,7 @@ Search and query Datadog logs, metrics, traces and spans, monitors, incidents, d
 
 Datadog's official remote MCP server ([setup docs](https://docs.datadoghq.com/bits_ai/mcp_server/setup/)), at `https://mcp.<site>/api/unstable/mcp-server/mcp?toolsets=all` for the account's site. `toolsets=all` enables every generally available toolset; without it Datadog exposes only `core`. Preview toolsets (APM, governance, investigator, live debugger, observability pipelines, remote actions) need sign-up and are not requested.
 
-Datadog's v1 and v2 OpenAPI documents (1,891 tools) were used before, but their tool listing is 16.8 MB and fails on hosted Executor (see `catalog/cloudflare-large-specs.md`), so the package now uses the MCP server only.
+Datadog's v1 and v2 OpenAPI documents (1,891 tools) were used before, but their tool listing is 16.8 MB and fails on hosted Tama (see `catalog/cloudflare-large-specs.md`), so the package now uses the MCP server only.
 
 ## Auth
 
@@ -14,7 +14,7 @@ Every method is tied to one Datadog site: `datadoghq.com` (US1), `us3.datadoghq.
 
 - **API key and application key** (`keys`): enter the site and both keys (Organization Settings > API Keys and Application Keys; Datadog suggests a service account's scoped keys). Sent as the `DD_API_KEY` and `DD_APPLICATION_KEY` headers, as Datadog documents for the MCP server.
 - **Access token** (`token`): the site and a Personal Access Token (Personal Settings) or a service account's access token, sent as `Authorization: Bearer`. Datadog's preferred header method.
-- **OAuth** (`oauthUs1`, `oauthUs3`, `oauthUs5`, `oauthEu1`, `oauthAp1`, `oauthAp2`, `oauthUk1`): pick the method for your site. Each site publishes its own authorization server at `mcp.<site>` with dynamic client registration, S256 PKCE and public clients, so Executor registers its client automatically (`tokenEndpointAuthMethod: none`, scope `mcp_all`). Revoke under Personal Settings > Authorized Apps.
+- **OAuth** (`oauthUs1`, `oauthUs3`, `oauthUs5`, `oauthEu1`, `oauthAp1`, `oauthAp2`, `oauthUk1`): pick the method for your site. Each site publishes its own authorization server at `mcp.<site>` with dynamic client registration, S256 PKCE and public clients, so Tama registers its client automatically (`tokenEndpointAuthMethod: none`, scope `mcp_all`). Revoke under Personal Settings > Authorized Apps.
 
 The user needs the `mcp_read` (and for write tools `mcp_write`) permissions, and an org admin must enable MCP Access (and MCP Write Access) in Organization Settings.
 

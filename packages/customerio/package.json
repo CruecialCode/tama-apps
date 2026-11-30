@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/customerio",
+  "name": "@tama/customerio",
   "description": "Customer.io: people, segments, campaigns, broadcasts, newsletters, transactional messages, exports and reporting through the App API.",
   "private": true,
   "type": "module",

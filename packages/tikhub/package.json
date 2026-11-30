@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/tikhub",
+  "name": "@tama/tikhub",
   "description": "Social media data from TikHub: TikTok, Douyin, Instagram, YouTube, Twitter/X, Reddit, Xiaohongshu, Bilibili, Weibo and more.",
   "private": true,
   "type": "module",

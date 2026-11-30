@@ -1,6 +1,6 @@
 # Leiga
 
-Manage Leiga (AI project management) from Executor: projects, issues and subtasks, labour records, epics, sprints, versions, tags, comments, files, webhooks, workflows, organization users and project members.
+Manage Leiga (AI project management) from Tama: projects, issues and subtasks, labour records, epics, sprints, versions, tags, comments, files, webhooks, workflows, organization users and project members.
 
 ## Interface
 
@@ -8,7 +8,7 @@ OpenAPI. Leiga's official API reference is published on Apidog as one OpenAPI fr
 
 ## Auth
 
-API access token (`secrets`, one field). Leiga has no OAuth for third-party apps. Create a personal API key under avatar, My Settings, Personal API Keys (https://guide.leiga.com/personal/key); an organization admin can manage OpenAPI under System Settings, OpenAPI. Paste the resulting token into Executor's secure connection link; Executor sends it in the `accessToken` header.
+API access token (`secrets`, one field). Leiga has no OAuth for third-party apps. Create a personal API key under avatar, My Settings, Personal API Keys (https://guide.leiga.com/personal/key); an organization admin can manage OpenAPI under System Settings, OpenAPI. Paste the resulting token into Tama's secure connection link; Tama sends it in the `accessToken` header.
 
 The `/authorize/*` endpoints (`access-token`, `access-permanent-token`, `refresh-token`) are deliberately not tools: they take the OpenAPI client ID and secret key (and the old refresh token) as request-body arguments, which would route long-lived secrets through agent chat. Call them yourself outside the agent (for example with curl) if you need to mint a token.
 

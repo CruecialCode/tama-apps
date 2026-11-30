@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/apexverify",
+  "name": "@tama/apexverify",
   "description": "Verify and normalize email addresses and phone numbers with ApexVerify, singly or in batches, and check account credits.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jira",
+  "name": "@tama/jira",
   "description": "Jira Cloud issues, projects, search with JQL, users, workflows, fields, filters, dashboards and the rest of the Jira Cloud platform REST API.",
   "private": true,
   "type": "module",

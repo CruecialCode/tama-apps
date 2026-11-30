@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mural",
+  "name": "@tama/mural",
   "description": "Murals, widgets, rooms, workspaces, templates and users from the Mural public API.",
   "private": true,
   "type": "module",

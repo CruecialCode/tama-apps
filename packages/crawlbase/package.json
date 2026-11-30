@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/crawlbase",
+  "name": "@tama/crawlbase",
   "description": "Crawl web pages with Crawlbase: proxy-backed Crawling API, JavaScript rendering, screenshots, Markdown output, Cloud Storage and Enterprise Crawler queues.",
   "private": true,
   "type": "module",

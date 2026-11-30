@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/stitch",
+  "name": "@tama/stitch",
   "description": "Generate and edit UI screens and design systems in Google Stitch, through Stitch's official MCP server.",
   "private": true,
   "type": "module",

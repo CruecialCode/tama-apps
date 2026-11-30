@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/webscrapingai",
+  "name": "@tama/webscrapingai",
   "description": "Scrape web pages with WebScraping.AI: HTML, text, selected elements, Google SERP, structured data and AI question answering and field extraction.",
   "private": true,
   "type": "module",

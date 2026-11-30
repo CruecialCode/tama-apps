@@ -10,5 +10,5 @@ API token (`Token` header). Sign in at https://proxiedmail.com, then obtain the 
 
 ## Known gaps
 
-- `POST /api/v1/auth` and `GET /api/v1/api-token` use the short-lived Bearer scheme, which this package does not inject, so they will not work with a stored API token. Obtain the token once outside Executor.
+- `POST /api/v1/auth` and `GET /api/v1/api-token` use the short-lived Bearer scheme, which this package does not inject, so they will not work with a stored API token. Obtain the token once outside Tama.
 - The spec is vendor-maintained but not versioned at a stable docs URL; it is read from the GitHub repository's default branch.

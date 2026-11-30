@@ -21,7 +21,7 @@ import { options } from "./openapi.js";
 const Me = object({ data: array(object({ id: string() })) });
 
 // Wrike hosts each account in one data center and every call must go to that host's /api/v4
-// (a wrong host answers 401). The OAuth token response names the host, but Executor keeps only
+// (a wrong host answers 401). The OAuth token response names the host, but Tama keeps only
 // the access token of an OAuth grant, so OAuth accounts are fixed to the default US host. A
 // permanent token account enters its host: the address-bar host of the Wrike workspace.
 const defaultHost = "www.wrike.com";

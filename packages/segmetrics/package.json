@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/segmetrics",
+  "name": "@tama/segmetrics",
   "description": "SegMetrics marketing analytics reports and data, through SegMetrics' official MCP server.",
   "private": true,
   "type": "module",

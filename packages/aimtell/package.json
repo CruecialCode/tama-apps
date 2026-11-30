@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/aimtell",
+  "name": "@tama/aimtell",
   "description": "Manage Aimtell web push notifications: websites, campaigns, segments, subscribers, opt-in prompts, pixels, analytics and logs.",
   "private": true,
   "type": "module",

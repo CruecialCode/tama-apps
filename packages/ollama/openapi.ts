@@ -2,7 +2,7 @@ import type { OpenapiToolNamesOptions } from "apps/openapi";
 
 // Ollama's official OpenAPI document (ollama/ollama docs/openapi.yaml), pinned to the v0.40.3
 // release tag so the compiled tool set only changes with this package. It declares the local
-// server http://localhost:11434, which a hosted Executor cannot reach, so every operation is
+// server http://localhost:11434, which a hosted Tama server cannot reach, so every operation is
 // pointed at Ollama Cloud (https://ollama.com) instead.
 export const options = {
   source: { url: "https://raw.githubusercontent.com/ollama/ollama/v0.40.3/docs/openapi.yaml" },

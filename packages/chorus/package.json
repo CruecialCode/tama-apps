@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chorus",
+  "name": "@tama/chorus",
   "description": "Search Chorus (by ZoomInfo) call and meeting recordings, transcripts, emails, scorecards, moments and playlists.",
   "private": true,
   "type": "module",

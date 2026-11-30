@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/eversign",
+  "name": "@tama/eversign",
   "description": "Send documents for e-signature with Xodo Sign (formerly eversign): documents, templates, signers, bulk sends and audit logs.",
   "private": true,
   "type": "module",

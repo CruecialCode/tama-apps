@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/domo",
+  "name": "@tama/domo",
   "description": "Domo: DataSets, streams, data accounts, cards, pages, users, groups, projects and the audit log through the Platform API.",
   "private": true,
   "type": "module",

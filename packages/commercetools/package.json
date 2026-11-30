@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/commercetools",
+  "name": "@tama/commercetools",
   "description": "Carts, orders, customers, products, categories, prices, inventory, discounts and the rest of the commercetools Composable Commerce HTTP API.",
   "private": true,
   "type": "module",

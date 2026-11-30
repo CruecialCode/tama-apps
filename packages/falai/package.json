@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/falai",
+  "name": "@tama/falai",
   "description": "fal.ai: run generative media models through the queue, search models and pricing, and manage usage, API keys, assets and serverless apps.",
   "private": true,
   "type": "module",

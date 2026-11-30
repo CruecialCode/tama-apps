@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chatbotkit",
+  "name": "@tama/chatbotkit",
   "description": "Build and manage ChatBotKit conversational AI: bots, datasets, skillsets, conversations, files, secrets, blueprints and integrations.",
   "private": true,
   "type": "module",

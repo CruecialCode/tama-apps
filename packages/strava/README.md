@@ -16,7 +16,7 @@ package is that description with those definitions copied inline. The only chang
   (six hours) and has only the scopes granted to your own app, so OAuth is better for long use.
 - **OAuth** (`oauth`): register an application at https://www.strava.com/settings/api and enter its
   client ID and secret on the connect page. Set the "Authorization Callback Domain" to the domain
-  of the Executor redirect URI. Scopes are comma-separated; requested: `read`, `read_all`,
+  of the Tama redirect URI. Scopes are comma-separated; requested: `read`, `read_all`,
   `profile:read_all`, `profile:write`, `activity:read_all`, `activity:write`. Refresh tokens are
   used automatically.
 

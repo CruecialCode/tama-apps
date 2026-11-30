@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/openui",
+  "name": "@tama/openui",
   "description": "Generate interactive UI with OpenUI Cloud (Thesys): chat completions, responses, conversations and frontend tokens.",
   "private": true,
   "type": "module",

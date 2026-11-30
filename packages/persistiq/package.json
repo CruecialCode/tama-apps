@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/persistiq",
+  "name": "@tama/persistiq",
   "description": "Manage PersistIQ sales outreach: leads, campaigns, lead fields and statuses, replies, events, tags, do-not-contact domains and users.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/geekflare",
+  "name": "@tama/geekflare",
   "description": "Geekflare web utility APIs: scraping, search, screenshots, PDFs, DNS, TLS, ping, ports, Lighthouse and site checks.",
   "private": true,
   "type": "module",

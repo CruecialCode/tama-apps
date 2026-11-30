@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/eventee",
+  "name": "@tama/eventee",
   "description": "Manage Eventee event content: halls, lectures, speakers, partners, pauses, tracks, registrations, attendees and reviews.",
   "private": true,
   "type": "module",

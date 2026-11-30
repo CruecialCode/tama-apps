@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/canva",
+  "name": "@tama/canva",
   "description": "Designs, assets, folders, exports, comments, brand templates and autofill through the Canva Connect REST API.",
   "private": true,
   "type": "module",

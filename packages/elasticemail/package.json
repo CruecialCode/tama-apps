@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/elasticemail",
+  "name": "@tama/elasticemail",
   "description": "Send and manage email with Elastic Email: transactional email, campaigns, contacts, lists, segments, templates, domains, suppressions, statistics and verification.",
   "private": true,
   "type": "module",

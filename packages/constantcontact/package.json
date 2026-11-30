@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/constantcontact",
+  "name": "@tama/constantcontact",
   "description": "Contacts, lists, tags, custom fields, email campaigns, reports, segments and bulk activities in Constant Contact.",
   "private": true,
   "type": "module",

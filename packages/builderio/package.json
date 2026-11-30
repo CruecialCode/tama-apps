@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/builderio",
+  "name": "@tama/builderio",
   "description": "Builder.io CMS (models, content, schemas) and Builder Code (projects, branches, agent runs, design systems) through Builder's official MCP servers.",
   "private": true,
   "type": "module",

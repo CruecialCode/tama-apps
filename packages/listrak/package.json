@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/listrak",
+  "name": "@tama/listrak",
   "description": "Listrak retail marketing: email lists, contacts, messages, segmentation, reports, SMS short codes and data import.",
   "private": true,
   "type": "module",

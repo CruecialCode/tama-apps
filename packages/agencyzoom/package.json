@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/agencyzoom",
+  "name": "@tama/agencyzoom",
   "description": "Manage insurance agency leads, customers, policies, tasks, service tickets and pipelines in AgencyZoom.",
   "private": true,
   "type": "module",

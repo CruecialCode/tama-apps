@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/streamtime",
+  "name": "@tama/streamtime",
   "description": "Jobs, companies, contacts, invoices, quotes, time tracking and scheduling in Streamtime, through its public v2 API.",
   "private": true,
   "type": "module",

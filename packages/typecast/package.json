@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/typecast",
+  "name": "@tama/typecast",
   "description": "Generate expressive speech and manage voices with Typecast: text to speech, streaming, timestamps, voice discovery, voice cloning and subscription info.",
   "private": true,
   "type": "module",

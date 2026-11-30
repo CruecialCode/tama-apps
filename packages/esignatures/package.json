@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/esignatures",
+  "name": "@tama/esignatures",
   "description": "Send contracts for e-signature with eSignatures.com: contracts, contract links, signers, placeholder fields, templates, collaborators and users.",
   "private": true,
   "type": "module",

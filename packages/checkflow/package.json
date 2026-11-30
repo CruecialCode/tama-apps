@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/checkflow",
+  "name": "@tama/checkflow",
   "description": "Run and build CheckFlow checklists: checklists, tasks, templates, data sets, schedules, webhooks, members, groups and tags.",
   "private": true,
   "type": "module",

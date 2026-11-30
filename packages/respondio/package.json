@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/respondio",
+  "name": "@tama/respondio",
   "description": "Respond.io: contacts, messages, conversations, comments, tags, custom fields, channels and templates.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/capturekit",
+  "name": "@tama/capturekit",
   "description": "CaptureKit screenshots, page content extraction, website crawling and AI page analysis, through CaptureKit's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/marketstack",
+  "name": "@tama/marketstack",
   "description": "Stock market data from Marketstack: end-of-day, intraday and historical prices, tickers, exchanges, splits, dividends, indices, ETFs, bonds, commodities, currencies, timezones and company data.",
   "private": true,
   "type": "module",

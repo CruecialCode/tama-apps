@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lumalabs",
+  "name": "@tama/lumalabs",
   "description": "Generate and edit images and videos with Luma's Agents API: generations, reference file uploads and file management.",
   "private": true,
   "type": "module",

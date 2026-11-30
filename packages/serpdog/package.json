@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/serpdog",
+  "name": "@tama/serpdog",
   "description": "Serpdog search and scraping API: Google Search, Maps, News, Finance, Shopping, Scholar, Jobs, Bing, YouTube, Yelp, Amazon, Walmart, LinkedIn Jobs and a general web scraper.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/linkly",
+  "name": "@tama/linkly",
   "description": "Short links, domains, webhooks and click analytics in Linkly, through Linkly's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/grafana",
+  "name": "@tama/grafana",
   "description": "Grafana dashboards, folders, data sources, alerting, annotations, teams, users and service accounts on Grafana Cloud.",
   "private": true,
   "type": "module",

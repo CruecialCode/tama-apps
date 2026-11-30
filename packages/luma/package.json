@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/luma",
+  "name": "@tama/luma",
   "description": "Manage Luma events: events, guests, hosts, ticket types, coupons, blasts, calendars and contacts.",
   "private": true,
   "type": "module",

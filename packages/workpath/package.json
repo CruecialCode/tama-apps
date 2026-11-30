@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/workpath",
+  "name": "@tama/workpath",
   "description": "Workpath strategy execution: goals, key results, KPIs, initiatives, strategic elements, cycles, teams, users and notes.",
   "private": true,
   "type": "module",

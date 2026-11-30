@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/aws-marketplace",
+  "name": "@tama/aws-marketplace",
   "description": "Discover, evaluate and research AWS Marketplace software, data and service listings, through AWS' official Marketplace MCP server.",
   "private": true,
   "type": "module",

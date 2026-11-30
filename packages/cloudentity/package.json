@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cloudentity",
+  "name": "@tama/cloudentity",
   "description": "Manage a Cloudentity (SecureAuth Connect) tenant: workspaces, clients, identity pools and providers, policies, scopes, consents and more via the Admin API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/passportal",
+  "name": "@tama/passportal",
   "description": "List, read, create and update Passportal (N-able) documentation documents through the Passportal API v2.",
   "private": true,
   "type": "module",

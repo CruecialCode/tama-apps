@@ -7,7 +7,7 @@ Files, folders, collaborations, comments, tasks, metadata, search, shared links,
 ## Auth
 
 - **Developer token** (`token`): create one in the Box Developer Console under your app's Configuration tab. It is valid for one hour, so it suits testing.
-- **OAuth 2.0** (`oauth`): create a Custom App with "User Authentication (OAuth 2.0)" in the Developer Console (https://app.box.com/developers/console). Add the Executor redirect URI shown on the connect page to the app's Redirect URIs, then enter the client ID and secret. Executor sends no `scope` parameter: Box grants the scopes enabled on the Custom App's Configuration tab. Enable "Read and write all files and folders stored in Box" (`root_readwrite`) and any other scopes you need before connecting, and re-authorize after changing them.
+- **OAuth 2.0** (`oauth`): create a Custom App with "User Authentication (OAuth 2.0)" in the Developer Console (https://app.box.com/developers/console). Add the Tama redirect URI shown on the connect page to the app's Redirect URIs, then enter the client ID and secret. Tama sends no `scope` parameter: Box grants the scopes enabled on the Custom App's Configuration tab. Enable "Read and write all files and folders stored in Box" (`root_readwrite`) and any other scopes you need before connecting, and re-authorize after changing them.
 
 ## Known gaps
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pointagram",
+  "name": "@tama/pointagram",
   "description": "Gamification in Pointagram: players, teams, score series, scoring and competitions.",
   "private": true,
   "type": "module",

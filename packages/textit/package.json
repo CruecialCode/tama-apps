@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/textit",
+  "name": "@tama/textit",
   "description": "Messaging flows and contacts in TextIt: contacts, groups, fields, flows, flow starts, broadcasts, messages, runs, campaigns, labels, tickets, topics and resthooks.",
   "private": true,
   "type": "module",

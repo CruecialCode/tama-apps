@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/controld",
+  "name": "@tama/controld",
   "description": "Manage Control D DNS filtering: profiles, restrictions, filters, endpoints (devices) and known IPs.",
   "private": true,
   "type": "module",

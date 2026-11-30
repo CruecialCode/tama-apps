@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dynamics365",
+  "name": "@tama/dynamics365",
   "description": "Dynamics 365 Sales, Customer Service and other Dataverse apps: accounts, contacts, leads, opportunities, cases, activities and any table through the Dataverse Web API.",
   "private": true,
   "type": "module",

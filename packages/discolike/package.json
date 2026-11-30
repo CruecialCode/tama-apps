@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/discolike",
+  "name": "@tama/discolike",
   "description": "Find and enrich B2B companies with DiscoLike: lookalike discovery, firmographics, contacts, email finding, scoring and saved queries.",
   "private": true,
   "type": "module",

@@ -8,7 +8,7 @@ Official remote MCP server, https://api.greptile.com/mcp. Greptile publishes no 
 
 ## Auth
 
-OAuth 2.0 only. The server advertises its metadata at `https://api.greptile.com/.well-known/oauth-protected-resource/mcp` (authorization server `https://auth.greptile.com`, which advertises a `registration_endpoint`, so dynamic client registration is available and no OAuth app needs to be created by hand; Greptile's docs say "You do not need to register an OAuth client"). Executor supplies its own redirect URI when it registers; Greptile's docs do not document a redirect URI. Credentials go to `api.greptile.com` and `auth.greptile.com` (both in `hosts`).
+OAuth 2.0 only. The server advertises its metadata at `https://api.greptile.com/.well-known/oauth-protected-resource/mcp` (authorization server `https://auth.greptile.com`, which advertises a `registration_endpoint`, so dynamic client registration is available and no OAuth app needs to be created by hand; Greptile's docs say "You do not need to register an OAuth client"). Tama supplies its own redirect URI when it registers; Greptile's docs do not document a redirect URI. Credentials go to `api.greptile.com` and `auth.greptile.com` (both in `hosts`).
 
 Scopes requested: `read` and `offline_access`. The authorization server's metadata lists `scopes_supported` as `offline_access`, `offline`, `openid`, `read`; `write` appears only in the protected-resource metadata. Requesting an unadvertised scope could fail sign-in with `invalid_scope`, and Greptile does not document `write`, so it is not requested. If write tools are rejected after sign-in, adding `write` to the scopes in `index.ts` is the follow-up change once Greptile confirms it is accepted.
 

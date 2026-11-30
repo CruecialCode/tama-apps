@@ -15,9 +15,9 @@ Auth:
 
 - OAuth (`oauth`): the only method the MCP server accepts; it has no API-key
   option. The server publishes OAuth metadata and dynamic client registration
-  (authorization code with PKCE), so Executor registers its own client and the
+  (authorization code with PKCE), so Tama registers its own client and the
   user signs in with their 2Chat account in the browser. Scopes: `openid`,
-  `offline_access`. If registration is refused, use Executor's redirect URI shown
+  `offline_access`. If registration is refused, use Tama's redirect URI shown
   on the connect page.
 
 Approvals: every tool the server does not mark read-only asks for approval.

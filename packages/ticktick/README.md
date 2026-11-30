@@ -8,7 +8,7 @@ Hand-written tools over TickTick's official Open API (`https://api.ticktick.com/
 
 ## Auth
 
-OAuth 2.0 only; TickTick has no personal API key. Create an app at https://developer.ticktick.com/manage, set its OAuth redirect URL to the one Executor's connect page shows, and paste the client id and secret. Scopes: `tasks:read tasks:write`. Authorization is `https://ticktick.com/oauth/authorize`, token is `https://ticktick.com/oauth/token` with HTTP Basic client authentication (the vendor reference is followed). Scopes are space separated. The vendor documents only the authorization_code grant, so the access token is not refreshed: reconnect if it expires or is revoked. Token lifetime is undocumented.
+OAuth 2.0 only; TickTick has no personal API key. Create an app at https://developer.ticktick.com/manage, set its OAuth redirect URL to the one Tama's connect page shows, and paste the client id and secret. Scopes: `tasks:read tasks:write`. Authorization is `https://ticktick.com/oauth/authorize`, token is `https://ticktick.com/oauth/token` with HTTP Basic client authentication (the vendor reference is followed). Scopes are space separated. The vendor documents only the authorization_code grant, so the access token is not refreshed: reconnect if it expires or is revoked. Token lifetime is undocumented.
 
 ## Known gaps
 

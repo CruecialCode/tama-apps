@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/paradym",
+  "name": "@tama/paradym",
   "description": "Issue, verify and manage verifiable credentials with Paradym: wallets, templates, credentials, presentations, webhooks and more.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/workiom",
+  "name": "@tama/workiom",
   "description": "Workiom no-code workflow apps: list apps and lists, read list metadata, and query, create and update records.",
   "private": true,
   "type": "module",

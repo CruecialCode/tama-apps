@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/seam",
+  "name": "@tama/seam",
   "description": "Control smart locks, access codes, thermostats, sensors and other connected devices through Seam.",
   "private": true,
   "type": "module",

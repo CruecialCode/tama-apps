@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/devolens",
+  "name": "@tama/devolens",
   "description": "Software licensing in Devolens (formerly Cryptolens): products, license keys, customers and usage analytics, through Devolens's official MCP server.",
   "private": true,
   "type": "module",

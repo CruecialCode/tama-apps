@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/insightoai",
+  "name": "@tama/insightoai",
   "description": "Build and run Insighto.ai conversational AI assistants: conversations, contacts, widgets, forms, data sources, calling and messaging.",
   "private": true,
   "type": "module",

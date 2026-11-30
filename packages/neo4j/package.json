@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/neo4j",
+  "name": "@tama/neo4j",
   "description": "Manage Neo4j Aura: instances, databases, snapshots and backups, projects, organizations, users, IP filters, Graph Analytics sessions and import jobs.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gusto",
+  "name": "@tama/gusto",
   "description": "Employees, contractors, payrolls, pay schedules, time off and company data in Gusto, through Gusto's official MCP server.",
   "private": true,
   "type": "module",

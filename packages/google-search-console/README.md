@@ -10,7 +10,7 @@ Google also hosts an official MCP endpoint at `https://searchconsole.googleapis.
 
 ## Auth
 
-OAuth 2.0 only. Discovery from `https://accounts.google.com`, scopes `openid email profile https://www.googleapis.com/auth/webmasters`, with `access_type=offline` and `prompt=consent` so a refresh token is issued. The `email` and `profile` scopes are kept for consistency with the sibling Google packages, although the health check only reads `sub` from userinfo. Google has no dynamic client registration: in Google Cloud Console enable the Search Console API, configure the OAuth consent screen, create a "Web application" OAuth client and add Executor's OAuth callback URL shown on the connect page as an authorized redirect URI. The connected Google user must be an owner or user of the Search Console properties.
+OAuth 2.0 only. Discovery from `https://accounts.google.com`, scopes `openid email profile https://www.googleapis.com/auth/webmasters`, with `access_type=offline` and `prompt=consent` so a refresh token is issued. The `email` and `profile` scopes are kept for consistency with the sibling Google packages, although the health check only reads `sub` from userinfo. Google has no dynamic client registration: in Google Cloud Console enable the Search Console API, configure the OAuth consent screen, create a "Web application" OAuth client and add Tama's OAuth callback URL shown on the connect page as an authorized redirect URI. The connected Google user must be an owner or user of the Search Console properties.
 
 ## Known gaps
 

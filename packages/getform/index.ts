@@ -33,7 +33,7 @@ const getform = defineProvider({
   },
   // There is no account endpoint. Listing a form that cannot exist answers 404 for a valid key and 401 for an invalid one.
   async health({ account, fetch, signal }) {
-    const response = await fetch(`${api}/v1/forms/executor-health-check`, {
+    const response = await fetch(`${api}/v1/forms/tama-health-check`, {
       signal,
       headers: { "X-API-Key": account.fields.token, Accept: "application/json" },
     });

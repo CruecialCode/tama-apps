@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/paperform",
+  "name": "@tama/paperform",
   "description": "Paperform forms, submissions, products, coupons, webhooks, spaces, translations and Papersign documents.",
   "private": true,
   "type": "module",

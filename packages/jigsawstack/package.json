@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jigsawstack",
+  "name": "@tama/jigsawstack",
   "description": "JigsawStack AI APIs: web search and scraping, OCR, speech, translation, embeddings, classification, validation, file storage and prompt engine.",
   "private": true,
   "type": "module",

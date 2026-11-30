@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/builtwith",
+  "name": "@tama/builtwith",
   "description": "BuiltWith website technology profiling (domain lookups, technology lists, trends, relationships) through BuiltWith's official remote MCP server.",
   "private": true,
   "type": "module",

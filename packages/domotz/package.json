@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/domotz",
+  "name": "@tama/domotz",
   "description": "Monitor and manage networks with Domotz: collectors, devices, alerts, sites, topology and IT operations.",
   "private": true,
   "type": "module",

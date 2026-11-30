@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/humaansio",
+  "name": "@tama/humaansio",
   "description": "Humaans HR platform: people, job roles, time away, timesheets, compensation, documents, equipment, performance, custom fields and webhooks.",
   "private": true,
   "type": "module",

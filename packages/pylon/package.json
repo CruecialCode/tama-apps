@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pylon",
+  "name": "@tama/pylon",
   "description": "Issues, accounts, contacts, knowledge base and tasks in Pylon, through Pylon's official MCP server.",
   "private": true,
   "type": "module",

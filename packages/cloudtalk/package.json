@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cloudtalk",
+  "name": "@tama/cloudtalk",
   "description": "CloudTalk cloud call center: calls, contacts, agents, campaigns, numbers, SMS, tags, notes, call analytics, Conversation Intelligence, VoiceAgents and the Dialer.",
   "private": true,
   "type": "module",

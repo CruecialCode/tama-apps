@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/screenshotfyi",
+  "name": "@tama/screenshotfyi",
   "description": "Capture website screenshots with Screenshot.fyi: viewport size, full page, dark mode, format and cookie-banner removal.",
   "private": true,
   "type": "module",

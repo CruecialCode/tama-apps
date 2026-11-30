@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/captions",
+  "name": "@tama/captions",
   "description": "Captions (Mirage API): generate AI avatar and creator videos, text-to-speech and add styled captions to videos.",
   "private": true,
   "type": "module",

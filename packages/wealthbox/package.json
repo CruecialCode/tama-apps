@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wealthbox",
+  "name": "@tama/wealthbox",
   "description": "Contacts, tasks, events, notes, opportunities, projects, workflows and households in the Wealthbox CRM.",
   "private": true,
   "type": "module",

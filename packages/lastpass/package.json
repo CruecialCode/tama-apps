@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lastpass",
+  "name": "@tama/lastpass",
   "description": "Administer a LastPass Business or Enterprise account: users, groups, shared folders and the activity report.",
   "private": true,
   "type": "module",

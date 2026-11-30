@@ -8,7 +8,7 @@ OpenAPI, loaded live from Microsoft's official Power BI swagger (Swagger 2.0) in
 
 ## Auth
 
-OAuth 2.0 only (Power BI has no API keys). Register an app in Microsoft Entra ID (App registrations), add a Web redirect URI matching the one Executor shows on the connect page, create a client secret, and add the Power BI Service delegated permissions Workspace.ReadWrite.All, Dataset.ReadWrite.All, Report.ReadWrite.All, Dashboard.ReadWrite.All, Dataflow.ReadWrite.All, Content.Create, Capacity.Read.All, App.Read.All and Pipeline.ReadWrite.All (plus offline_access, which Entra grants automatically). Enter the client id and secret on the connect page. Metadata is discovered from `https://login.microsoftonline.com/common/v2.0`; the tenant must allow service use of Power BI APIs.
+OAuth 2.0 only (Power BI has no API keys). Register an app in Microsoft Entra ID (App registrations), add a Web redirect URI matching the one Tama shows on the connect page, create a client secret, and add the Power BI Service delegated permissions Workspace.ReadWrite.All, Dataset.ReadWrite.All, Report.ReadWrite.All, Dashboard.ReadWrite.All, Dataflow.ReadWrite.All, Content.Create, Capacity.Read.All, App.Read.All and Pipeline.ReadWrite.All (plus offline_access, which Entra grants automatically). Enter the client id and secret on the connect page. Metadata is discovered from `https://login.microsoftonline.com/common/v2.0`; the tenant must allow service use of Power BI APIs.
 
 ## Known gaps
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chmeetings",
+  "name": "@tama/chmeetings",
   "description": "Church management with ChMeetings: people, families, groups, events, attendance, giving, accounting and organizations.",
   "private": true,
   "type": "module",

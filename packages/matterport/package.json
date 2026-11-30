@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/matterport",
+  "name": "@tama/matterport",
   "description": "Matterport 3D spaces: search and read models, details, assets, and edit model metadata through the Model GraphQL API.",
   "private": true,
   "type": "module",

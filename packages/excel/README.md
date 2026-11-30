@@ -11,7 +11,7 @@ approval.
 OpenAPI. `graph-excel.json` is a slice of Microsoft's official Microsoft Graph v1.0 document
 ([openapi.yaml at msgraph-metadata commit 15780e9](https://raw.githubusercontent.com/microsoftgraph/msgraph-metadata/15780e98e1082517bc7a39a6b75b356a085326d9/openapi/v1.0/openapi.yaml),
 committed 2026-10-06; about 44 MB for all of Graph), built offline by `scripts/graph-slice.ts excel`
-(source URL and generator recorded in its `info.x-executor-slice`). The slice:
+(source URL and generator recorded in its `info.x-tama-slice`). The slice:
 
 - keeps `/drives/{drive-id}/items/{driveItem-id}/workbook` paths up to five segments below
   `workbook`, without `workbook/functions/*`, `$ref` link operations and the
@@ -25,7 +25,7 @@ committed 2026-10-06; about 44 MB for all of Graph), built offline by `scripts/g
 - drops `discriminator` mappings and unused components, and shortens operationIds that repeat
   path-parameter names so every tool name stays under 100 characters.
 
-Without the depth bound the tool listing is 87.2 MB and fails on hosted Executor; with it, the full
+Without the depth bound the tool listing is 87.2 MB and fails on hosted Tama; with it, the full
 listing is 2.4 MB. Calls go to `https://graph.microsoft.com/v1.0`. Workbook calls need a
 `drive-id` and `driveItem-id`: call the `/me/drive` tool for the drive id, then search the drive or
 list folders with the children tool. To pick up new operations, regenerate with the commands at the
@@ -35,8 +35,8 @@ top of `scripts/graph-slice.ts`.
 
 OAuth 2.0 (Microsoft Entra, v2 endpoint, discovered from
 `https://login.microsoftonline.com/common/v2.0`). Register an app in the Entra admin center
-(App registrations), add a Web redirect URI matching the one Executor shows on the connect page,
-create a client secret, and enter the client ID and secret in Executor. Scopes: `offline_access`,
+(App registrations), add a Web redirect URI matching the one Tama shows on the connect page,
+create a client secret, and enter the client ID and secret in Tama. Scopes: `offline_access`,
 `User.Read`, `Files.ReadWrite.All` (needed for files in shared drives and SharePoint). No admin
 consent is required for personal or work accounts; a tenant may restrict user consent. For a
 single-tenant app registration use the tenant-specific authority rather than `common`.

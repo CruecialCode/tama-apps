@@ -17,7 +17,7 @@ Auth (both methods are created in Nusii under Settings > API):
   (authorization code with PKCE S256, refresh tokens, dynamic client
   registration). Scopes `read` and `write` are requested; Nusii's REST docs say
   `read` allows GET and `write` allows POST, PUT and DELETE. Use the redirect
-  URI shown on Executor's connect page when registering the app. Not tested
+  URI shown on Tama's connect page when registering the app. Not tested
   with a real account: the end-to-end OAuth connect, and whether the OAuth
   server's metadata (written for the `/mcp` resource) issues tokens accepted by
   `/api/v2`, are unverified. Nusii's REST docs describe OAuth for the API, which

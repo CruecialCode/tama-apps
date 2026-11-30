@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/uniswapapi",
+  "name": "@tama/uniswapapi",
   "description": "Uniswap Trading API: quotes, swaps, orders, token approvals, supported chains and tokens.",
   "private": true,
   "type": "module",

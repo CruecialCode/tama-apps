@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rudderstack-transformation",
+  "name": "@tama/rudderstack-transformation",
   "description": "Manage RudderStack transformations and libraries: create, edit, publish, version, delete and connect them to destinations.",
   "private": true,
   "type": "module",

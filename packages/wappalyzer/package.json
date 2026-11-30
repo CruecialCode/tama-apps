@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/wappalyzer",
+  "name": "@tama/wappalyzer",
   "description": "Website technology lookup, lead lists, subdomain discovery, email verification and credit balance.",
   "private": true,
   "type": "module",

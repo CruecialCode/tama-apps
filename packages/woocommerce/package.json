@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/woocommerce",
+  "name": "@tama/woocommerce",
   "description": "WooCommerce store management: products, orders, customers, coupons, shipping, taxes, payment gateways, webhooks, settings and reports.",
   "private": true,
   "type": "module",

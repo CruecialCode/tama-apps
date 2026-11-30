@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clickmeeting",
+  "name": "@tama/clickmeeting",
   "description": "Run online meetings and webinars with ClickMeeting: rooms, invitations, tokens, sessions, registrations, recordings, file library, chats and contacts.",
   "private": true,
   "type": "module",

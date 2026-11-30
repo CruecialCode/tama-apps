@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/instagram",
+  "name": "@tama/instagram",
   "description": "Instagram professional accounts: profile, media, publishing, comments, insights, stories and direct messages through the Instagram API.",
   "private": true,
   "type": "module",

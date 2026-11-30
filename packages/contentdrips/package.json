@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/contentdrips",
+  "name": "@tama/contentdrips",
   "description": "Generate branded graphics and carousels, and manage and schedule social posts, through Contentdrips' official MCP server.",
   "private": true,
   "type": "module",

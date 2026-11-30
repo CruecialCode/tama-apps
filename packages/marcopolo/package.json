@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/marcopolo",
+  "name": "@tama/marcopolo",
   "description": "Query and analyze data across databases, warehouses, cloud storage and SaaS apps through MarcoPolo's MCP server.",
   "private": true,
   "type": "module",

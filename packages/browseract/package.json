@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/browseract",
+  "name": "@tama/browseract",
   "description": "Run BrowserAct browser-automation bots and official templates, and track tasks, bots and proxy regions.",
   "private": true,
   "type": "module",

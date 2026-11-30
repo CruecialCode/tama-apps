@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/consensus",
+  "name": "@tama/consensus",
   "description": "Search 400 million peer-reviewed papers and run the Consensus research agent, through Consensus's official MCP server.",
   "private": true,
   "type": "module",

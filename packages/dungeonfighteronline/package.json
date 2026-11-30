@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dungeonfighteronline",
+  "name": "@tama/dungeonfighteronline",
   "description": "Dungeon Fighter Online (Neople Open API): servers, character search and equipment, fame rankings, items, set items, jobs and skills.",
   "private": true,
   "type": "module",

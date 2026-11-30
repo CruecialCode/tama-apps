@@ -11,8 +11,8 @@ OpenAPI. The tools are generated from Constant Contact's official V3 schema (Swa
 OAuth 2.0 authorization code flow (the only supported method; Constant Contact no longer offers API-key-only access).
 
 1. Create an application at https://app.constantcontact.com/pages/dev-portal/ (V3 developer portal, "My Applications").
-2. Choose the authorization code flow and a client secret. Copy the client id and the secret into Executor's connect page.
-3. Add Executor's OAuth redirect URI shown on the connect page to the application's Redirect URIs.
+2. Choose the authorization code flow and a client secret. Copy the client id and the secret into Tama's connect page.
+3. Add Tama's OAuth redirect URI shown on the connect page to the application's Redirect URIs.
 
 Endpoints: authorization `https://authz.constantcontact.com/oauth2/default/v1/authorize`, token `https://authz.constantcontact.com/oauth2/default/v1/token` (client credentials sent with HTTP Basic). Scopes requested: `account_read`, `account_update`, `contact_data`, `campaign_data`, `offline_access` (refresh tokens).
 

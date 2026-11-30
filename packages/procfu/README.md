@@ -7,7 +7,7 @@ ProcFu adds scripting and automation functions to Podio and Podio Workflow Autom
 **Auth:** an auth token (`apiKey`). Copy it from the Security & Keys page of your ProcFu account (<https://help.procfu.com/security--keys.html>). It is sent as `Authorization: Basic <token>`; paste it with or without the `Basic ` prefix. ProcFu has no OAuth for third-party clients.
 
 **Known gaps:**
-- ProcFu only accepts calls from GlobiFlow servers by default. Add the IP addresses Executor calls from on the Account page of your ProcFu account, or calls fail.
+- ProcFu only accepts calls from GlobiFlow servers by default. Add the IP addresses Tama calls from on the Account page of your ProcFu account, or calls fail.
 - Functions that act on other services (Notion, Google, FTP, S3, MySQL, SMTP) need those connections configured inside ProcFu first, under the names ProcFu expects.
 - The response format is not documented per function; JSON responses are parsed and anything else is returned as text.
 - The health check calls `whoami.pf`, which the vendor documents as returning the account email as plain text; it fails on a non-2xx status or a body that is not an email address.

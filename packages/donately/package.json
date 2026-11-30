@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/donately",
+  "name": "@tama/donately",
   "description": "Donately fundraising: accounts, campaigns, donations, recurring subscriptions, donors, fundraisers, donation forms and webhooks.",
   "private": true,
   "type": "module",

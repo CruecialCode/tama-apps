@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sendgrid",
+  "name": "@tama/sendgrid",
   "description": "Twilio SendGrid: send email, manage marketing contacts, lists and campaigns, templates, suppressions, domain authentication, stats and account settings.",
   "private": true,
   "type": "module",

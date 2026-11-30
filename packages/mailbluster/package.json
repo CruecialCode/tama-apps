@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mailbluster",
+  "name": "@tama/mailbluster",
   "description": "Manage MailBluster leads, custom fields, products and orders for email marketing.",
   "private": true,
   "type": "module",

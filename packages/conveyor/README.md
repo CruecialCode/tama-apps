@@ -9,7 +9,7 @@ Remote MCP server at `https://mcp.conveyor.com/mcp` (official; docs: https://doc
 ## Auth
 
 - API token (`apiKey`): a user with the Superadmin or Conveyor Admin role (or a custom role with the Integrations module at Admin level) creates it in Conveyor under Settings > Integrations > Add Integration > "Conveyor API" (https://app.conveyor.com/settings/organization/integrations) and selects the permissions the key has when creating it. The key is shown once. It is sent as a Bearer token to the MCP server.
-- OAuth 2.1 (`oauth`): the server supports dynamic client registration with PKCE S256, so no OAuth app has to be created. The redirect URI shown by Executor is registered automatically. Requests the `agent` scope advertised by the server; permissions follow the signed-in Conveyor user.
+- OAuth 2.1 (`oauth`): the server supports dynamic client registration with PKCE S256, so no OAuth app has to be created. The redirect URI shown by Tama is registered automatically. Requests the `agent` scope advertised by the server; permissions follow the signed-in Conveyor user.
 
 ## Known gaps
 

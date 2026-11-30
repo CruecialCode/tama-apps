@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/kibana",
+  "name": "@tama/kibana",
   "description": "Kibana dashboards, saved objects, spaces, alerting rules, connectors, Fleet, Security, Observability and the rest of the Kibana REST API on your own deployment.",
   "private": true,
   "type": "module",

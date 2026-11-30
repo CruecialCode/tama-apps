@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/rootly",
+  "name": "@tama/rootly",
   "description": "Manage incidents, alerts, on-call, retrospectives, status pages and workflows in Rootly.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pushinator",
+  "name": "@tama/pushinator",
   "description": "Send push notifications to iPhone, iPad and Android with Pushinator and create notification channels.",
   "private": true,
   "type": "module",

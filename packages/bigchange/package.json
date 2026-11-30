@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bigchange",
+  "name": "@tama/bigchange",
   "description": "BigChange field service and job management: jobs, contacts, resources, finance, stock, assets and webhooks.",
   "private": true,
   "type": "module",

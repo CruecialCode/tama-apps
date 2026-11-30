@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/textus",
+  "name": "@tama/textus",
   "description": "Send and manage business text messages with TextUs: messages, contacts, conversations and account details.",
   "private": true,
   "type": "module",

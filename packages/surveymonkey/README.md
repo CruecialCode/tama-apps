@@ -25,7 +25,7 @@ agent-oriented tool set.
   metadata and RFC 8414 authorization-server metadata, both on
   `mcp.surveymonkey.com`) with S256 PKCE and a dynamic client registration
   endpoint, so no client needs to be created by hand. The expectation is that
-  Executor's redirect URI is registered through dynamic registration; this has
+  Tama's redirect URI is registered through dynamic registration; this has
   not been tested end to end. Scopes offered by the server: `surveys_read`,
   `surveys_write`, `collectors_write`, `responses_read`,
   `responses_read_detail`, `users_read`.

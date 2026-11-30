@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/embat",
+  "name": "@tama/embat",
   "description": "Treasury management with Embat: bank connections, accounts, balances, transactions, payments, operations, accounting entries, budgets and categories.",
   "private": true,
   "type": "module",

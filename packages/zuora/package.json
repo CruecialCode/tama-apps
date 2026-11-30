@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zuora",
+  "name": "@tama/zuora",
   "description": "Zuora subscription billing: accounts, subscriptions, orders, invoices, payments, usage, product catalog, credit memos and the rest of the Zuora REST API.",
   "private": true,
   "type": "module",

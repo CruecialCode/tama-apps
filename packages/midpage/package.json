@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/midpage",
+  "name": "@tama/midpage",
   "description": "Legal research over U.S. case law, statutes and regulations in Midpage, through its official MCP server.",
   "private": true,
   "type": "module",

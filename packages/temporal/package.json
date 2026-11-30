@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/temporal",
+  "name": "@tama/temporal",
   "description": "Manage Temporal Cloud control plane resources: namespaces, users, service accounts, API keys, connectivity rules and audit logs.",
   "private": true,
   "type": "module",

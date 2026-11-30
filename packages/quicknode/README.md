@@ -15,7 +15,7 @@ Every REST mutation requires approval; MCP tools require approval unless marked 
 ## Auth
 
 - **API key (`apiKey`)**: create one in the Quicknode dashboard under Account > API Keys (https://dashboard.quicknode.com/api-keys). Sent as `x-api-key`.
-- **OAuth (`oauth`)**: dynamic client registration against the MCP server, so no OAuth app needs to be created by hand. If prompted for a redirect URI, use the one Executor shows.
+- **OAuth (`oauth`)**: dynamic client registration against the MCP server, so no OAuth app needs to be created by hand. If prompted for a redirect URI, use the one Tama shows.
 
 ## Notes and gaps
 

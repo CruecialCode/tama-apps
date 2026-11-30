@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ip2location",
+  "name": "@tama/ip2location",
   "description": "IP2Location.io: IP geolocation and proxy detection, bulk lookups, domain WHOIS and hosted-domain lookups.",
   "private": true,
   "type": "module",

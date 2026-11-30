@@ -33,7 +33,9 @@ Auth:
 - OAuth (`oauth`): the MCP server publishes OAuth metadata (authorization code,
   PKCE S256, public clients) and dynamic client registration at
   `https://mcp.gocardless.com/register`, so no OAuth app has to be created
-  (registration with `https://executor.sh/_executor/auth/callback` succeeded).
+  (a test registration with an `https://` redirect URI succeeded, so a hosted
+  Tama server's callback, `https://<your-tama-server>/api/oauth/callback`, is
+  expected to register too).
   The environment (Sandbox or Live) is chosen in the browser during sign-in;
   switching environments needs a reconnect. The vendor does not document the
   token lifetime. A third party (Scalekit) reports re-authentication every two

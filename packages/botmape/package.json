@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/botmape",
+  "name": "@tama/botmape",
   "description": "Manage BotMape AI agents, knowledge bases, conversations, messages and analytics.",
   "private": true,
   "type": "module",

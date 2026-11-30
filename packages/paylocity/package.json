@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/paylocity",
+  "name": "@tama/paylocity",
   "description": "Paylocity WebLink API: employees, earnings, deductions, taxes, direct deposit, pay statements, onboarding and company codes.",
   "private": true,
   "type": "module",

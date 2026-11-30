@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cohere",
+  "name": "@tama/cohere",
   "description": "Cohere language models: chat, embeddings, rerank, classification, datasets, connectors, embed jobs and fine-tuning.",
   "private": true,
   "type": "module",

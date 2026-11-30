@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pushalert",
+  "name": "@tama/pushalert",
   "description": "Send web push notifications with PushAlert, manage segments and subscriber attributes, track events and read notification stats.",
   "private": true,
   "type": "module",

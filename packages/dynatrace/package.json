@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dynatrace",
+  "name": "@tama/dynatrace",
   "description": "Problems, entities, metrics, events, logs, SLOs and settings from the Dynatrace Environment API v2.",
   "private": true,
   "type": "module",

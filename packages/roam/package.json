@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/roam",
+  "name": "@tama/roam",
   "description": "Roam HQ virtual office: chats and messages, groups, users and status, meetings and transcripts, magicasts, lobbies, On-Air events and webhooks.",
   "private": true,
   "type": "module",

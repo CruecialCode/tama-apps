@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fidelapi",
+  "name": "@tama/fidelapi",
   "description": "Fidel API: card-linking programs, brands, locations, cards, offers, transactions, webhooks and MIDs.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cleverreach",
+  "name": "@tama/cleverreach",
   "description": "Email marketing with CleverReach: recipients, groups, forms, mailings, reports, segments, attributes and the rest of the REST API v3.",
   "private": true,
   "type": "module",

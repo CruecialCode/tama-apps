@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sensibo",
+  "name": "@tama/sensibo",
   "description": "Control Sensibo smart AC controllers: devices, AC state, timers, schedules, smart mode and historical measurements.",
   "private": true,
   "type": "module",

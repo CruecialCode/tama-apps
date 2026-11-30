@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/roller",
+  "name": "@tama/roller",
   "description": "ROLLER venue management: bookings, products, sessions and availability, guests, gift cards, discounts, plus the Reporting API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bfl",
+  "name": "@tama/bfl",
   "description": "Generate and edit images and videos with Black Forest Labs FLUX models, poll results, manage fine-tunes and check credits.",
   "private": true,
   "type": "module",

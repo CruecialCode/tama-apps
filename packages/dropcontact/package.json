@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dropcontact",
+  "name": "@tama/dropcontact",
   "description": "Find and verify B2B emails and enrich contacts and companies with Dropcontact, through Dropcontact's official MCP server.",
   "private": true,
   "type": "module",

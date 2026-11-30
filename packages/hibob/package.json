@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hibob",
+  "name": "@tama/hibob",
   "description": "Employees, time off, tasks and reports in HiBob (Bob), through HiBob's official MCP server.",
   "private": true,
   "type": "module",

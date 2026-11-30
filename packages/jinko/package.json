@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jinko",
+  "name": "@tama/jinko",
   "description": "Search and book flights, hotels and rental cars with Jinko: trips, checkout, bookings, ancillaries and travel demand data.",
   "private": true,
   "type": "module",

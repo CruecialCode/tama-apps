@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/datadog",
+  "name": "@tama/datadog",
   "description": "Search and query Datadog logs, metrics, traces, monitors, incidents, dashboards, notebooks, RUM, security signals and more through Datadog's official MCP server.",
   "private": true,
   "type": "module",

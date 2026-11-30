@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/userlist",
+  "name": "@tama/userlist",
   "description": "Push users, companies, relationships, events and transactional messages into Userlist, the email automation platform for SaaS.",
   "private": true,
   "type": "module",

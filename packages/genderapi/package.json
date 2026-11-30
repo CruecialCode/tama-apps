@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/genderapi",
+  "name": "@tama/genderapi",
   "description": "Determine gender and country of origin from first names, full names and email addresses with Gender API.",
   "private": true,
   "type": "module",

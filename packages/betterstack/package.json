@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/betterstack",
+  "name": "@tama/betterstack",
   "description": "Uptime monitors, incidents, on-call, logs, metrics, traces and error tracking in Better Stack, through Better Stack's official MCP server.",
   "private": true,
   "type": "module",

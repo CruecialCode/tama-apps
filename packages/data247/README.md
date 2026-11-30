@@ -18,11 +18,11 @@ Auth:
 
 - OAuth (`oauth`): the only method this package offers. The MCP server's 401 challenge advertises OAuth only and the vendor's connector page (https://www.data247.com/connectors) describes OAuth sign-in, not an API key. A bearer REST key was not tested against the MCP server (no credentials were used). It publishes OAuth
   metadata (WorkOS AuthKit) with dynamic client registration and PKCE, so
-  Executor registers its own client and the user signs in with their Data247
+  Tama registers its own client and the user signs in with their Data247
   account in the browser. Scopes: `openid`, `email`, `offline_access`. Create an
   account at https://www.data247.com/register/main; access can be revoked from
   the MCP Access page in the Data247 portal. If registration is refused, use
-  Executor's redirect URI shown on the connect page.
+  Tama's redirect URI shown on the connect page.
 
 Approvals: every tool the server does not mark read-only asks for approval.
 

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docsbotai",
+  "name": "@tama/docsbotai",
   "description": "Administer DocsBot AI teams, bots, sources, conversations, leads and webhooks through DocsBot's official admin MCP server.",
   "private": true,
   "type": "module",

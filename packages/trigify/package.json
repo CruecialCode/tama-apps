@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/trigify",
+  "name": "@tama/trigify",
   "description": "Trigify social listening and signal data, through Trigify's official MCP server.",
   "private": true,
   "type": "module",

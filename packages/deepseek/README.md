@@ -1,6 +1,6 @@
 # DeepSeek
 
-Call DeepSeek models from Executor: chat completions (models `deepseek-flash` and `deepseek-v4-pro`, thinking and reasoning_effort controls, tool-call round trips), fill-in-the-middle completions, the model list and the account balance (4 tools).
+Call DeepSeek models from Tama: chat completions (models `deepseek-flash` and `deepseek-v4-pro`, thinking and reasoning_effort controls, tool-call round trips), fill-in-the-middle completions, the model list and the account balance (4 tools).
 
 ## Interface
 

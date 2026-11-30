@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fluxguard",
+  "name": "@tama/fluxguard",
   "description": "Fluxguard website change monitoring: add pages, trigger crawls, read monitored pages, and manage webhooks, categories and sites.",
   "private": true,
   "type": "module",

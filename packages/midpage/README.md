@@ -10,7 +10,7 @@ Product: https://midpage.ai
 
 **Auth:** two methods, both sent as `Authorization: Bearer <token>` to `app.midpage.ai`.
 - API key: create one in the Developer Portal, https://app.midpage.ai/developers.
-- OAuth: the server publishes protected-resource metadata (scopes `profile`, `email`) and supports dynamic client registration with PKCE S256, so Executor discovers everything from the MCP URL and registers the redirect URI automatically. Each user signs in with their own Midpage account.
+- OAuth: the server publishes protected-resource metadata (scopes `profile`, `email`) and supports dynamic client registration with PKCE S256, so Tama discovers everything from the MCP URL and registers the redirect URI automatically. Each user signs in with their own Midpage account.
 
 The health check calls `GET /api/v1/me`, which accepts both credential types.
 

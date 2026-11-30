@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/deepimage",
+  "name": "@tama/deepimage",
   "description": "Upscale, enhance, resize, remove or generate backgrounds on images with Deep Image's API, and check processing jobs and credits.",
   "private": true,
   "type": "module",

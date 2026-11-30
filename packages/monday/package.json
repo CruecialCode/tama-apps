@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/monday",
+  "name": "@tama/monday",
   "description": "Boards, items, columns, updates, workspaces, users and the rest of monday.com's GraphQL Platform API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/grist",
+  "name": "@tama/grist",
   "description": "Grist relational spreadsheets: organizations, workspaces, documents, tables, records, columns, attachments, webhooks and access.",
   "private": true,
   "type": "module",

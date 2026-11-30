@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/harness",
+  "name": "@tama/harness",
   "description": "Harness software delivery platform: pipelines, executions, services, environments, connectors, secrets, feature flags, cloud costs, security tests and more.",
   "private": true,
   "type": "module",

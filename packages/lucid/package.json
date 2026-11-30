@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lucid",
+  "name": "@tama/lucid",
   "description": "Search, read, create, share and export Lucid documents and diagrams through Lucid's official remote MCP server.",
   "private": true,
   "type": "module",

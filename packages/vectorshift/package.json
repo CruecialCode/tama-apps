@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/vectorshift",
+  "name": "@tama/vectorshift",
   "description": "Run and manage VectorShift pipelines, knowledge bases, chatbots and transformations.",
   "private": true,
   "type": "module",

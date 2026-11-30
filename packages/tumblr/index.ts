@@ -63,7 +63,7 @@ function build(token: string, fetcher: typeof fetch, signal: AbortSignal | undef
       headers: {
         Authorization: `Bearer ${token}`,
         Accept: "application/json",
-        "User-Agent": "Executor",
+        "User-Agent": "Tama",
         ...(body === undefined ? {} : { "Content-Type": "application/json" }),
       },
       ...(body === undefined ? {} : { body: JSON.stringify(body) }),

@@ -8,7 +8,7 @@ Breeze's official remote MCP server, `https://mcp.breeze.pm/mcp` (see https://ww
 
 ## Auth
 
-OAuth 2.0 through Breeze's identity server (`https://id.breeze.pm`), discovered from the MCP server's metadata with dynamic client registration, so no OAuth app needs to be created. Scopes: `read`, `write`, `offline_access`. The connection signs in as the user and follows their Breeze roles. Executor registers itself with Breeze at `https://id.breeze.pm/oauth/register` and supplies its own redirect URI, so there is nothing to enter.
+OAuth 2.0 through Breeze's identity server (`https://id.breeze.pm`), discovered from the MCP server's metadata with dynamic client registration, so no OAuth app needs to be created. Scopes: `read`, `write`, `offline_access`. The connection signs in as the user and follows their Breeze roles. Tama registers itself with Breeze at `https://id.breeze.pm/oauth/register` and supplies its own redirect URI, so there is nothing to enter.
 
 There is no API key method: the MCP server accepts only OAuth.
 

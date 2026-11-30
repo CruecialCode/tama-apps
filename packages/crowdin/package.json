@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/crowdin",
+  "name": "@tama/crowdin",
   "description": "Projects, source files, strings, translations, tasks, glossaries, translation memories, reports and AI in Crowdin's REST API v2.",
   "private": true,
   "type": "module",

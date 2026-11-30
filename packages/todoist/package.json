@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/todoist",
+  "name": "@tama/todoist",
   "description": "Tasks, projects, sections, labels, comments, reminders, filters and workspaces from the Todoist API.",
   "private": true,
   "type": "module",

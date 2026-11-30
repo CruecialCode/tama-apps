@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/twilio",
+  "name": "@tama/twilio",
   "description": "Twilio: SMS and MMS, voice calls, phone numbers, Verify, Lookup, Conversations, Studio, TaskRouter, Sync, Video and more.",
   "private": true,
   "type": "module",

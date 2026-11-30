@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/mattermost",
+  "name": "@tama/mattermost",
   "description": "Mattermost team messaging: users, teams, channels, posts, files, reactions, webhooks, bots, commands and server administration.",
   "private": true,
   "type": "module",

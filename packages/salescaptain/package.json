@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/salescaptain",
+  "name": "@tama/salescaptain",
   "description": "Manage SalesCaptain CRM data: companies, accounts, contacts, tags, custom fields, conversations, messages, SMS templates and call analytics.",
   "private": true,
   "type": "module",

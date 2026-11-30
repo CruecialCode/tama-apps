@@ -15,7 +15,7 @@ here.
 Auth:
 
 - OAuth (`oauth`): the server publishes OAuth metadata (scope `offline_access`)
-  and a dynamic client registration endpoint, so Executor registers its own
+  and a dynamic client registration endpoint, so Tama registers its own
   client; no manual OAuth app is needed. The redirect URI is shown on the
   connect page.
 - API key (`apiKey`): create an API key at

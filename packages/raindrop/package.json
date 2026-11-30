@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/raindrop",
+  "name": "@tama/raindrop",
   "description": "Search, save and organize Raindrop.io bookmarks, collections, tags and highlights, through Raindrop's official MCP server.",
   "private": true,
   "type": "module",

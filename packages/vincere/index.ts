@@ -32,7 +32,7 @@ const vincere = defineProvider({
   hosts: ["*.vincere.io"],
   auth: {
     // Vincere support issues the client ID and API key and registers the callback URL. The refresh token comes from
-    // one run of the authorization code flow and stays valid for ten years, so Executor mints the one-hour id token.
+    // one run of the authorization code flow and stays valid for ten years, so Tama mints the one-hour id token.
     credentials: secrets({
       label: "Tenant, API key, client ID and refresh token",
       fields: object({

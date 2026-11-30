@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/webscraperio",
+  "name": "@tama/webscraperio",
   "description": "Manage Web Scraper Cloud sitemaps, scraping jobs, schedulers and scraped data downloads.",
   "private": true,
   "type": "module",

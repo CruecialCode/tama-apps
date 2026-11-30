@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/similarwebdigitalrankapi",
+  "name": "@tama/similarwebdigitalrankapi",
   "description": "Similarweb Digital Rank API: global website ranks and the top-ranked sites worldwide.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/passcreator",
+  "name": "@tama/passcreator",
   "description": "Create, update, void and deliver Apple Wallet and Google Wallet passes with Passcreator.",
   "private": true,
   "type": "module",

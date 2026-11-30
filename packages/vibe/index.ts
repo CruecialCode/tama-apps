@@ -23,7 +23,7 @@ const vibe = defineProvider({
   hosts: ["api.vibe.co"],
   auth: {
     // Create the app under My Applications in the Vibe Developer tool, choosing OAuth. Register
-    // Executor's redirect URI and copy the client id and secret into the connect page.
+    // Tama's redirect URI and copy the client id and secret into the connect page.
     oauth: oauth2({
       discover: "https://api.vibe.co",
       scopes: [

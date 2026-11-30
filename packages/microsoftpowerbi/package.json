@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/microsoftpowerbi",
+  "name": "@tama/microsoftpowerbi",
   "description": "Workspaces, datasets, reports, dashboards, dataflows, refreshes, DAX queries, imports, capacities and admin APIs of the Power BI REST API.",
   "private": true,
   "type": "module",

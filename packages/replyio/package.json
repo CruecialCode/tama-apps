@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/replyio",
+  "name": "@tama/replyio",
   "description": "Reply.io sales engagement: contacts, accounts, sequences, inbox, email accounts, templates, reports and AI SDR.",
   "private": true,
   "type": "module",

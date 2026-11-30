@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/sendfox",
+  "name": "@tama/sendfox",
   "description": "Manage SendFox email marketing: contacts, lists, tags, campaigns, forms, automations, domains and transactional email.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/anvil",
+  "name": "@tama/anvil",
   "description": "Anvil PDF filling, generation, e-signatures (Etch), workflows and webforms, through the official MCP server (OAuth) or the GraphQL API (API key).",
   "private": true,
   "type": "module",

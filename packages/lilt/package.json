@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/lilt",
+  "name": "@tama/lilt",
   "description": "LILT translation and localization: machine translation, translation memories, projects, jobs, documents and files.",
   "private": true,
   "type": "module",

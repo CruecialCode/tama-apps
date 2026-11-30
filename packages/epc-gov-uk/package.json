@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/epc-gov-uk",
+  "name": "@tama/epc-gov-uk",
   "description": "Search and download England and Wales Energy Performance Certificates (domestic, non-domestic and display) from the UK government Get Energy Performance Data service.",
   "private": true,
   "type": "module",

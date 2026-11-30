@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chaser",
+  "name": "@tama/chaser",
   "description": "Chaser accounts receivable automation: customers, invoices, credit notes, overpayments, contact persons, notes, chasing schedules, tasks and templates.",
   "private": true,
   "type": "module",

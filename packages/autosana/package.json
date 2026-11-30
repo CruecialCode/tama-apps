@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/autosana",
+  "name": "@tama/autosana",
   "description": "Autosana AI end-to-end testing: flows, suites, hooks, apps, devices, environments and run results, through Autosana's official MCP server.",
   "private": true,
   "type": "module",

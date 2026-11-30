@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/flutterwave",
+  "name": "@tama/flutterwave",
   "description": "Flutterwave payments: transactions, refunds, transfers, beneficiaries, payment plans, subscriptions, subaccounts, virtual accounts, bills, banks, balances and settlements.",
   "private": true,
   "type": "module",

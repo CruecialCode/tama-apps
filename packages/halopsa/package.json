@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/halopsa",
+  "name": "@tama/halopsa",
   "description": "Halo PSA: tickets, actions, clients, sites, users, agents, assets, projects, opportunities, quotes, invoices, contracts, knowledge base and reports.",
   "private": true,
   "type": "module",

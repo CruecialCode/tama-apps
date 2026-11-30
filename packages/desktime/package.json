@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/desktime",
+  "name": "@tama/desktime",
   "description": "DeskTime automatic time tracking: company settings, employees, daily tracking data, projects and tasks, and starting or stopping project timers.",
   "private": true,
   "type": "module",

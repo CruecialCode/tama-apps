@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/zendesk",
+  "name": "@tama/zendesk",
   "description": "Zendesk Support tickets, users, organizations, groups, views, macros, triggers and the Help Center articles API.",
   "private": true,
   "type": "module",

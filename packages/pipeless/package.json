@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/pipeless",
+  "name": "@tama/pipeless",
   "description": "Pipeless graph-based recommendations and activity feeds: send events, read feeds, and get content, user and tag recommendations.",
   "private": true,
   "type": "module",

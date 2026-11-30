@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/gerrit",
+  "name": "@tama/gerrit",
   "description": "Gerrit Code Review: changes, reviews, comments, reviewers, files and diffs, projects, branches, accounts and groups on any Gerrit server.",
   "private": true,
   "type": "module",

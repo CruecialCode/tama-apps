@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/cloudinary",
+  "name": "@tama/cloudinary",
   "description": "Manage Cloudinary media: upload, assets, folders, tags, transformations, upload presets, structured metadata and search.",
   "private": true,
   "type": "module",

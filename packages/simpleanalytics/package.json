@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/simpleanalytics",
+  "name": "@tama/simpleanalytics",
   "description": "Query Simple Analytics stats, list and add websites, and export raw pageviews and events.",
   "private": true,
   "type": "module",

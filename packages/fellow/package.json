@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fellow",
+  "name": "@tama/fellow",
   "description": "Meetings, summaries, transcripts, participants, action items, channels and agendas in Fellow, through Fellow's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/activetrail",
+  "name": "@tama/activetrail",
   "description": "Email, SMS, WhatsApp and push marketing with ActiveTrail: contacts, groups, mailing lists, campaigns, automations, templates, reports, webhooks and commerce.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/outline",
+  "name": "@tama/outline",
   "description": "Outline team knowledge base: documents, collections, comments, shares, users, groups and search.",
   "private": true,
   "type": "module",

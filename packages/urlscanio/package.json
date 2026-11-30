@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/urlscanio",
+  "name": "@tama/urlscanio",
   "description": "Scan and investigate websites with urlscan.io: submit scans, search results, fetch screenshots and DOM, and manage urlscan Pro searches, subscriptions and incidents.",
   "private": true,
   "type": "module",

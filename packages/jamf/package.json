@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jamf",
+  "name": "@tama/jamf",
   "description": "Manage Apple devices in Jamf Pro: computers, mobile devices, prestages, patch management, PKI, groups, inventory and more.",
   "private": true,
   "type": "module",

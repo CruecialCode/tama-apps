@@ -6,7 +6,7 @@ Manage [Extrovert](https://www.goextrovert.com) LinkedIn prospect engagement: ca
 
 **Auth:**
 - API key (`apiKey`), sent as the `X-API-Key` header, for the REST tools. Create it in Extrovert under Settings > Integrations (https://app.goextrovert.com/dashboard/settings/integrations). The plan must include API access, otherwise requests return 403. The health check reads the workspace plan features.
-- OAuth (`oauth`), for the MCP tools. The server publishes OAuth metadata (authorization code with S256 PKCE, refresh tokens, dynamic client registration), so no OAuth app needs to be created by hand. Executor supplies the redirect URI during registration.
+- OAuth (`oauth`), for the MCP tools. The server publishes OAuth metadata (authorization code with S256 PKCE, refresh tokens, dynamic client registration), so no OAuth app needs to be created by hand. Tama supplies the redirect URI during registration.
 
 An account uses one method: API key accounts expose the REST tools, OAuth accounts expose the MCP tools. MCP tools without a read-only hint require approval.
 

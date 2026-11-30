@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/speechmatics",
+  "name": "@tama/speechmatics",
   "description": "Speechmatics speech-to-text: submit batch transcription jobs, track them, fetch transcripts and read usage.",
   "private": true,
   "type": "module",

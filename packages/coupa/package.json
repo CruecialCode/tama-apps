@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/coupa",
+  "name": "@tama/coupa",
   "description": "Coupa spend management: purchase orders, invoices, suppliers, requisitions, users, expenses and any other Core API resource of one Coupa instance.",
   "private": true,
   "type": "module",

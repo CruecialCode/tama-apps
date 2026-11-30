@@ -8,7 +8,7 @@ Search and analyze Fullstory behavioral data: sessions, users, metrics, funnels,
 
 - API key: create a Fullstory API key in Fullstory under Settings > Integrations > API Keys with Standard permission, which Fullstory recommends as the lowest level that works with the MCP server. It is sent as a `Bearer` token to the MCP server.
 - Org prerequisite (both methods): an org admin must enable the Model Context Protocol (MCP) toggle at Settings > Account Management > StoryAI Features. If StoryAI is opted out for the org, the server appears to connect but returns zero tools.
-- OAuth: the server advertises OAuth metadata and dynamic client registration (`https://auth.fullstory.com`, PKCE S256, public clients), so no OAuth app needs to be created by hand. Use the Executor OAuth redirect URI shown when connecting.
+- OAuth: the server advertises OAuth metadata and dynamic client registration (`https://auth.fullstory.com`, PKCE S256, public clients), so no OAuth app needs to be created by hand. Use the Tama OAuth redirect URI shown when connecting.
 
 **Icon:** Fullstory's official app icon (the 192px apple-touch icon served from fullstory.com, the same mark as its favicon.svg). No press or brand SVG is published (the /press/ and /brand/ pages 404).
 

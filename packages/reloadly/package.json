@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/reloadly",
+  "name": "@tama/reloadly",
   "description": "Reloadly: gift cards, airtime and data top-ups, and utility bill payments.",
   "private": true,
   "type": "module",

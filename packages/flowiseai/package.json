@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/flowiseai",
+  "name": "@tama/flowiseai",
   "description": "Flowise: chatflows, agentflows, predictions, chat messages, document stores, tools, variables, assistants and feedback.",
   "private": true,
   "type": "module",

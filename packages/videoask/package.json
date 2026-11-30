@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/videoask",
+  "name": "@tama/videoask",
   "description": "Interactive video forms in VideoAsk: forms, questions, contacts and responses, tags, webhooks, folders and brands.",
   "private": true,
   "type": "module",

@@ -7,7 +7,7 @@ Twenty CRM on the cloud API (`https://api.twenty.com`): people, companies, oppor
 ## Auth
 
 - **API key.** In Twenty, Settings > APIs & Webhooks > Create key (shown once). Sent as `Authorization: Bearer`. Restrict access by assigning the key a role.
-- **OAuth.** Twenty publishes RFC 8414 metadata (`https://api.twenty.com/.well-known/oauth-authorization-server`) with scope `api` and a `registration_endpoint`, so Executor registers its own OAuth client (RFC 7591) when you connect; nothing to set up by hand. Only if the connect page asks for a client ID and secret, create a client yourself (Twenty has no developer dashboard; register one through the registration endpoint with `token_endpoint_auth_method: client_secret_post`, `grant_types: authorization_code, refresh_token`) and enter them. The connect page shows Executor's redirect URI; it must be added to `redirect_uris` of any manually created client. See https://docs.twenty.com/developers/extend/oauth
+- **OAuth.** Twenty publishes RFC 8414 metadata (`https://api.twenty.com/.well-known/oauth-authorization-server`) with scope `api` and a `registration_endpoint`, so Tama registers its own OAuth client (RFC 7591) when you connect; nothing to set up by hand. Only if the connect page asks for a client ID and secret, create a client yourself (Twenty has no developer dashboard; register one through the registration endpoint with `token_endpoint_auth_method: client_secret_post`, `grant_types: authorization_code, refresh_token`) and enter them. The connect page shows Tama's redirect URI; it must be added to `redirect_uris` of any manually created client. See https://docs.twenty.com/developers/extend/oauth
 
 ## Known gaps
 

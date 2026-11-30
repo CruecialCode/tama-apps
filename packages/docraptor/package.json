@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/docraptor",
+  "name": "@tama/docraptor",
   "description": "Convert HTML to PDF, XLS and XLSX with DocRaptor: create documents synchronously, asynchronously or hosted, check status and download.",
   "private": true,
   "type": "module",

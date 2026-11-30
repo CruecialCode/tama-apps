@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/daffy",
+  "name": "@tama/daffy",
   "description": "Give with Daffy, the donor-advised fund: fund balance, contributions, donations, gifts, charity search by name or EIN, and user profiles.",
   "private": true,
   "type": "module",

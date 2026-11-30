@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/parma",
+  "name": "@tama/parma",
   "description": "Relationships, notes, deals, groups and pipeline stages in Parma CRM.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/scaleai",
+  "name": "@tama/scaleai",
   "description": "Scale AI data labeling: projects, batches and tasks, with task creation for any task type.",
   "private": true,
   "type": "module",

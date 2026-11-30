@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/supermemory",
+  "name": "@tama/supermemory",
   "description": "Store, search and recall memories and documents with Supermemory: documents, memories, profiles, search, container tags and connections.",
   "private": true,
   "type": "module",

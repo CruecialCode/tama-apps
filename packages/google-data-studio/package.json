@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-data-studio",
+  "name": "@tama/google-data-studio",
   "description": "Search Google Data Studio (Looker Studio) reports and data sources and manage who can access them.",
   "private": true,
   "type": "module",

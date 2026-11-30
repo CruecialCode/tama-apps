@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/linkedin",
+  "name": "@tama/linkedin",
   "description": "Publish, edit and delete LinkedIn posts as the connected member, reserve image and video uploads, and read the member profile.",
   "private": true,
   "type": "module",

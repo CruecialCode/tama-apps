@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/yotpo",
+  "name": "@tama/yotpo",
   "description": "Sync and manage a Yotpo store through the Core API: products, variants, collections, orders, fulfillments, customers and webhooks.",
   "private": true,
   "type": "module",

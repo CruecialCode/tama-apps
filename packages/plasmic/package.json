@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/plasmic",
+  "name": "@tama/plasmic",
   "description": "Plasmic CMS: query, count, create, update, publish and delete content entries.",
   "private": true,
   "type": "module",

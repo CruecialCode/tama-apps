@@ -21,7 +21,8 @@ import { icons } from "./icon.js";
 const production = "https://api.freeagent.com/v2";
 const sandbox = "https://api.sandbox.freeagent.com/v2";
 // FreeAgent rejects requests without a User-Agent.
-const userAgent = "Executor (https://executor.sh)";
+// TODO(release): add a Tama contact address to the User-Agent once one is on record.
+const userAgent = "Tama";
 
 const Me = object({
   user: object({ url: string(), first_name: string(), last_name: string(), email: string() }),

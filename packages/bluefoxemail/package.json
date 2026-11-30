@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/bluefoxemail",
+  "name": "@tama/bluefoxemail",
   "description": "Send transactional and triggered email, run campaigns and manage contacts, subscriber lists, domains and sender identities with BlueFox Email.",
   "private": true,
   "type": "module",

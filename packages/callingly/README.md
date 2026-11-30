@@ -6,7 +6,7 @@ Callingly lead response management: create a lead and trigger an instant call, l
 
 **Auth:** two methods.
 - `apiKey`: sent as `Authorization: Bearer <key>`. Create it in the Callingly dashboard under Settings, API Keys, "Add API Key"; the key is shown once. This is the only method the REST API documents, so REST tools are only mounted for API-key accounts. Agency accounts can pass `account_id` on calls.create, agents and team creation to act for a client.
-- `oauth`: the MCP server advertises OAuth (probe verdict `oauth`: protected-resource metadata at `https://api.callingly.com/.well-known/oauth-protected-resource/mcp`, authorization server `https://api.callingly.com`, dynamic client registration at `/oauth/register`, scope `mcp:use`, S256 PKCE). OAuth accounts get the `mcp` group only. The redirect URI is Executor's callback shown on the connect screen.
+- `oauth`: the MCP server advertises OAuth (probe verdict `oauth`: protected-resource metadata at `https://api.callingly.com/.well-known/oauth-protected-resource/mcp`, authorization server `https://api.callingly.com`, dynamic client registration at `/oauth/register`, scope `mcp:use`, S256 PKCE). OAuth accounts get the `mcp` group only. The redirect URI is Tama's callback shown on the connect screen.
 
 The vendor's MCP marketing page says to paste a `clly_live_` API key as the bearer token, while the endpoint's own 401 challenge points to OAuth. We could not test a valid key (no credentials in this environment), so the key-as-MCP-bearer claim is untested: API-key accounts send the key to the MCP server as the page says, and OAuth is the verified-by-probe method. If the key is rejected, use an OAuth account for MCP tools.
 

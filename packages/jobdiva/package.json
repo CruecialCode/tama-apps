@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/jobdiva",
+  "name": "@tama/jobdiva",
   "description": "Staffing and recruiting with JobDiva: candidates, jobs, companies, contacts, activities, placements, timesheets and BI reports.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/craftmypdf",
+  "name": "@tama/craftmypdf",
   "description": "Generate PDFs and images from CraftMyPDF templates, and manage templates and versions.",
   "private": true,
   "type": "module",

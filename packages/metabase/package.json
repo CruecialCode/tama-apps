@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/metabase",
+  "name": "@tama/metabase",
   "description": "Metabase questions, dashboards, collections, databases, tables, users, permissions and queries on your own Metabase instance.",
   "private": true,
   "type": "module",

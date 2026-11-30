@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/amazingmarvin",
+  "name": "@tama/amazingmarvin",
   "description": "Amazing Marvin tasks, projects, categories, labels, time tracking, habits, reminders and reward points.",
   "private": true,
   "type": "module",

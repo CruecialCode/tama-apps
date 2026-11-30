@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ewaycrm",
+  "name": "@tama/ewaycrm",
   "description": "Contacts, companies, leads, projects, journals, tasks and the rest of the eWay-CRM Web Service API.",
   "private": true,
   "type": "module",

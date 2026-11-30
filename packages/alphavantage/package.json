@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/alphavantage",
+  "name": "@tama/alphavantage",
   "description": "Stock, forex, crypto, commodity and economic data, fundamentals and technical indicators from Alpha Vantage's official MCP server.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/xquik",
+  "name": "@tama/xquik",
   "description": "Search and monitor public X (Twitter) data, publish posts, run giveaways and exports with Xquik.",
   "private": true,
   "type": "module",

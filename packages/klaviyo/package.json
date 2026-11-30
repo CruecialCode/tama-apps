@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/klaviyo",
+  "name": "@tama/klaviyo",
   "description": "Profiles, lists, segments, campaigns, flows, events, metrics, catalogs and the rest of the Klaviyo REST API.",
   "private": true,
   "type": "module",

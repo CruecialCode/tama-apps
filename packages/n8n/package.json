@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/n8n",
+  "name": "@tama/n8n",
   "description": "Manage an n8n instance: workflows, executions, credentials, tags, variables, users, projects and source control.",
   "private": true,
   "type": "module",

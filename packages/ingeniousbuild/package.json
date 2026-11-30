@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ingeniousbuild",
+  "name": "@tama/ingeniousbuild",
   "description": "INGENIOUS.BUILD construction management: projects, accounting, cost codes, contracts, change orders, RFIs, submittals, daily logs and more.",
   "private": true,
   "type": "module",

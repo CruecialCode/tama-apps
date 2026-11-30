@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ory",
+  "name": "@tama/ory",
   "description": "Manage identities, sessions, OAuth2 clients, relationships and project configuration on Ory Network.",
   "private": true,
   "type": "module",

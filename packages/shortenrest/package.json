@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/shortenrest",
+  "name": "@tama/shortenrest",
   "description": "Create and manage Shorten.REST short link aliases and read click analytics.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/trivago",
+  "name": "@tama/trivago",
   "description": "Search Trivago accommodations and compare hotel prices, through Trivago's official MCP server.",
   "private": true,
   "type": "module",

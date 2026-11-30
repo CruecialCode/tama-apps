@@ -7,7 +7,7 @@ Interface: OpenAPI, GitLab's own generated OpenAPI 3.0 document at https://gitla
 ## Auth
 
 - **Access token** (`token`): a personal, project or group access token created at https://gitlab.com/-/user_settings/personal_access_tokens (project/group tokens under Settings > Access tokens). Use the `api` scope for full access, or `read_api` for read-only use. Sent as the `PRIVATE-TOKEN` header.
-- **OAuth 2.0** (`oauth`): create an application at https://gitlab.com/-/user_settings/applications (or a group/instance application), tick "Confidential", set the redirect URI to the one shown on Executor's connect page, and enter the application's id and secret there. Scopes requested: `api read_user`. `api` already covers `read_user`; the latter is listed explicitly so the profile endpoint used by the health check stays available if the scope is ever narrowed. GitLab rotates the refresh token on every refresh (access tokens last 2 hours); Executor stores the newly issued refresh token each time.
+- **OAuth 2.0** (`oauth`): create an application at https://gitlab.com/-/user_settings/applications (or a group/instance application), tick "Confidential", set the redirect URI to the one shown on Tama's connect page, and enter the application's id and secret there. Scopes requested: `api read_user`. `api` already covers `read_user`; the latter is listed explicitly so the profile endpoint used by the health check stays available if the scope is ever narrowed. GitLab rotates the refresh token on every refresh (access tokens last 2 hours); Tama stores the newly issued refresh token each time.
 
 ## Known gaps
 

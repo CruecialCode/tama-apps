@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/heartbeat",
+  "name": "@tama/heartbeat",
   "description": "Manage a Heartbeat community: users, groups, channels, threads, events, courses, invitations and webhooks.",
   "private": true,
   "type": "module",

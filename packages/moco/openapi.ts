@@ -1,7 +1,7 @@
 import type { OpenapiToolNamesOptions } from "apps/openapi";
 
 // POST /session ("Create API session") takes an email and password and returns an API key. Credentials must only
-// go through Executor's connection links, so it is dropped. GET /session stays for the health check.
+// go through Tama's connection links, so it is dropped. GET /session stays for the health check.
 const patches = [{ op: "remove", path: "/paths/~1session/post" }] as unknown as NonNullable<OpenapiToolNamesOptions["patches"]>;
 
 // MOCO is hosted per account (https://<account>.mocoapp.com/api/v1). index.ts swaps in the account's origin.

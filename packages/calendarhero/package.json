@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/calendarhero",
+  "name": "@tama/calendarhero",
   "description": "Manage CalendarHero meetings, meeting tasks, contacts, meeting types, webhooks and user settings.",
   "private": true,
   "type": "module",

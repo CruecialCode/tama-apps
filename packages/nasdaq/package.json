@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/nasdaq",
+  "name": "@tama/nasdaq",
   "description": "Nasdaq Data Link: search databases, time-series datasets and datatables, and fetch their metadata and data.",
   "private": true,
   "type": "module",

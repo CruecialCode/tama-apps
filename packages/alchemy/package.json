@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/alchemy",
+  "name": "@tama/alchemy",
   "description": "Blockchain data on 80+ networks with Alchemy: JSON-RPC and enhanced node methods, NFT API, token prices, and multi-chain portfolio data.",
   "private": true,
   "type": "module",

@@ -6,7 +6,7 @@ Interface: OpenAPI, from SoundCloud's official document at https://developers.so
 
 ## Auth
 
-- OAuth 2.1 (authorization code with PKCE): register an app at https://soundcloud.com/you/apps (API access is granted by SoundCloud), then enter its client ID and secret on the connect page. Add Executor's redirect URI to the app's redirect URIs. SoundCloud defines no scopes. Tokens are sent as `Authorization: OAuth <token>`.
+- OAuth 2.1 (authorization code with PKCE): register an app at https://soundcloud.com/you/apps (API access is granted by SoundCloud), then enter its client ID and secret on the connect page. Add Tama's redirect URI to the app's redirect URIs. SoundCloud defines no scopes. Tokens are sent as `Authorization: OAuth <token>`.
 
 ## Known gaps
 

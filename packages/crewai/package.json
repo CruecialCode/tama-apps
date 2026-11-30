@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/crewai",
+  "name": "@tama/crewai",
   "description": "Run deployed CrewAI AMP crews: discover inputs, kick off executions, check status and resume human-in-the-loop runs.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/chattermill",
+  "name": "@tama/chattermill",
   "description": "Chattermill: projects, customer feedback responses, themes, categories, attributes, tags, segments and metrics.",
   "private": true,
   "type": "module",

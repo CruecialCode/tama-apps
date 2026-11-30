@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/clearout",
+  "name": "@tama/clearout",
   "description": "Verify and find email addresses with Clearout: instant and bulk email verification, email finder, reverse lookup, name validation, domain MX/Whois and account credits.",
   "private": true,
   "type": "module",

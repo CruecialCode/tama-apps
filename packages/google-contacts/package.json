@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/google-contacts",
+  "name": "@tama/google-contacts",
   "description": "Manage Google Contacts: people, contact groups, other contacts and directory search via the Google People API.",
   "private": true,
   "type": "module",

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/shortpixel",
+  "name": "@tama/shortpixel",
   "description": "Compress, resize, convert and upscale images with the ShortPixel Reducer API, and check API credit usage.",
   "private": true,
   "type": "module",

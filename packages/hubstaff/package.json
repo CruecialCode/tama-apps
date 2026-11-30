@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/hubstaff",
+  "name": "@tama/hubstaff",
   "description": "Time tracking, projects, tasks, members, timesheets, payments and reports in Hubstaff, via the Hubstaff API v2.",
   "private": true,
   "type": "module",

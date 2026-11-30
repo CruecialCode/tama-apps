@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/thoughtspot",
+  "name": "@tama/thoughtspot",
   "description": "Governed analytics, natural-language questions, deep research and insights in ThoughtSpot, through ThoughtSpot's official Spotter MCP server.",
   "private": true,
   "type": "module",

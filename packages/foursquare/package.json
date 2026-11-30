@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/foursquare",
+  "name": "@tama/foursquare",
   "description": "Foursquare Places API: place search, details, photos, tips, autocomplete, geotagging candidates and place matching.",
   "private": true,
   "type": "module",

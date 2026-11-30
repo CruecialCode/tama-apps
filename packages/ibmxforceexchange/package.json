@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ibmxforceexchange",
+  "name": "@tama/ibmxforceexchange",
   "description": "IBM X-Force Exchange threat intelligence: IP, URL and malware reports, vulnerabilities, threat groups, casefiles and TAXII feeds.",
   "private": true,
   "type": "module",

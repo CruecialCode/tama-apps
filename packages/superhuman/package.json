@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/superhuman",
+  "name": "@tama/superhuman",
   "description": "Search and manage your Superhuman Mail inbox and calendar, through Superhuman's official MCP server.",
   "private": true,
   "type": "module",

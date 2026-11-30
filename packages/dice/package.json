@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/dice",
+  "name": "@tama/dice",
   "description": "Search Dice's tech-job database by role, company, location and employment type, through Dice's official MCP server.",
   "private": true,
   "type": "module",

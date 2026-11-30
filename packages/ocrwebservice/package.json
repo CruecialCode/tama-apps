@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/ocrwebservice",
+  "name": "@tama/ocrwebservice",
   "description": "OCR Web Service: extract text from scanned documents and images, convert to searchable PDF, Word, Excel and more, and check account page balance.",
   "private": true,
   "type": "module",

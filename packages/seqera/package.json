@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/seqera",
+  "name": "@tama/seqera",
   "description": "Seqera Platform: launch and monitor Nextflow pipelines, compute environments, workspaces, datasets, runs and credentials.",
   "private": true,
   "type": "module",

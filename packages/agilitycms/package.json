@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/agilitycms",
+  "name": "@tama/agilitycms",
   "description": "Manage Agility CMS content, pages, models, assets and containers through Agility's official MCP server.",
   "private": true,
   "type": "module",

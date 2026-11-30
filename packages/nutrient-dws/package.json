@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/nutrient-dws",
+  "name": "@tama/nutrient-dws",
   "description": "Process documents with Nutrient DWS: build, convert, OCR, redact, watermark, sign PDFs, plus account usage and JWT tokens.",
   "private": true,
   "type": "module",

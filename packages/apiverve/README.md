@@ -6,6 +6,6 @@ Exposes APIVerve's catalog of ready-made lookup and utility APIs (372 per its do
 
 **Auth**
 - API key: create one at https://dashboard.apiverve.com. It is sent in the `x-api-key` header. A scoped sub-key is a good choice.
-- OAuth: the MCP server publishes OAuth metadata with dynamic client registration and PKCE (S256), so no OAuth app needs to be created by hand. Executor's redirect URI is registered automatically through dynamic registration.
+- OAuth: the MCP server publishes OAuth metadata with dynamic client registration and PKCE (S256), so no OAuth app needs to be created by hand. Tama's redirect URI is registered automatically through dynamic registration.
 
 **Gaps:** The VerveKit platform tools beyond the MCP catalog (JSON bins, mock endpoints, forms) and the REST-only batch and GraphQL endpoints are not exposed. The MCP probe confirms OAuth discovery; tool counts depend on the live catalog and could not be listed without credentials.

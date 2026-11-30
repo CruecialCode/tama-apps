@@ -1,7 +1,7 @@
 // Builds a per-product slice of Microsoft's Graph v1.0 OpenAPI document, offline.
 //
 // The whole Graph document (44 MB of YAML, ~11,500 paths, ~5,200 schemas) is far too large for
-// hosted Executor, and even a path-filtered document is too heavy: Graph's entity types link to one
+// hosted Tama, and even a path-filtered document is too heavy: Graph's entity types link to one
 // another through navigation properties (team -> channels -> messages -> ... -> user -> everything),
 // so every tool's schema reaches most of the document and the tool listing, which inlines each
 // tool's reachable definitions, grows to hundreds of MB. A slice therefore:
@@ -176,7 +176,7 @@ for (const [path, item] of Object.entries(paths)) if (config.keep(path)) keptPat
 
 // Graph's operationIds for actions and functions repeat every key segment of the path
 // (drives.drive.items.driveItem.workbook.worksheets.workbookWorksheet.pivotTables.workbookPivotTable.refresh),
-// which makes tool names longer than hosted Executor's 100-character tool name limit. Drop the
+// which makes tool names longer than hosted Tama's 100-character tool name limit. Drop the
 // segments that name a path parameter ({workbookWorksheet-id} -> workbookWorksheet), unless the
 // shorter id would collide with another operation's.
 const shortened = new Map<JsonObject, string>();
@@ -239,7 +239,7 @@ const slice: JsonObject = {
   info: {
     ...info,
     title: `${info.title ?? "Microsoft Graph"} (${config.title} slice)`,
-    "x-executor-slice": {
+    "x-tama-slice": {
       product: product!,
       source: `https://raw.githubusercontent.com/microsoftgraph/msgraph-metadata/${commit}/openapi/v1.0/openapi.yaml`,
       generator: "scripts/graph-slice.ts",

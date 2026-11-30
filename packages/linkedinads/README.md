@@ -11,7 +11,7 @@ Custom tools over LinkedIn's Marketing REST API at `https://api.linkedin.com/res
 OAuth 2.0 only; LinkedIn has no personal API keys.
 
 1. Create an app at <https://www.linkedin.com/developers/apps> and request the **Advertising API** product (LinkedIn reviews it; development tier works for test ad accounts).
-2. On the Auth tab add the redirect URI shown on Executor's connect page, then paste the Client ID and Client Secret into the connect page.
+2. On the Auth tab add the redirect URI shown on Tama's connect page, then paste the Client ID and Client Secret into the connect page.
 
 Scopes requested: `r_ads`, `rw_ads`, `r_ads_reporting`. The member also needs a role on the ad account (VIEWER is read-only; CAMPAIGN_MANAGER or higher to change things).
 
@@ -20,6 +20,6 @@ Scopes requested: `r_ads`, `rw_ads`, `r_ads_reporting`. The member also needs a 
 - Not included because they need other LinkedIn products or permissions: lead gen forms and lead responses, conversion rules and the Conversions API (`rw_conversions`), matched audiences/DMP segments, organization pages and organic share statistics (Community Management), media/image uploads for creatives (create the post first, then reference it).
 - Tools for the audience count and targeting entity endpoints were written from LinkedIn's targeting docs and are not exercised against a live account.
 - Batch operations are not exposed; call the single-entity tools.
-- PKCE: the package declares `pkce: false` (needs `apps` 0.0.1-beta.142 or later), so sign-in sends no `code_challenge` and no `code_verifier`. LinkedIn's web token endpoint answers a request carrying `code_verifier` with 401 `invalid_client` even with the right secret (public Executor issue 2087; LinkedIn documents PKCE only for its separate native flow). Not yet confirmed with a live LinkedIn developer app.
+- PKCE: the package declares `pkce: false` (needs `apps` 0.0.1-beta.142 or later), so sign-in sends no `code_challenge` and no `code_verifier`. LinkedIn's web token endpoint answers a request carrying `code_verifier` with 401 `invalid_client` even with the right secret (LinkedIn documents PKCE only for its separate native flow). Not yet confirmed with a live LinkedIn developer app.
 - LinkedIn only returns refresh tokens to approved partner apps; other tokens last about 60 days.
 - The `LinkedIn-Version` header is pinned to `202609`; LinkedIn sunsets versions after a year.

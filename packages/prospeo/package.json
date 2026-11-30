@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/prospeo",
+  "name": "@tama/prospeo",
   "description": "B2B person and company search, enrichment and verified contact data in Prospeo, through Prospeo's official MCP server.",
   "private": true,
   "type": "module",

@@ -6,6 +6,6 @@ Keap (formerly Infusionsoft) CRM: contacts, companies, opportunities, orders, pr
 
 **Auth:**
 - Service account key or personal access token (`apiKey`): create one in the Keap developer portal (keys.developer.keap.com) or in Keap under Settings, API. Sent in the `X-Keap-API-Key` header.
-- OAuth 2.0 (`oauth`): register an app at keys.developer.keap.com and enter its client ID and secret on the connect page. Add Executor's redirect URI to the app's allowed callbacks. Authorization at `accounts.infusionsoft.com`, tokens from `api.infusionsoft.com/token`, single scope `full`.
+- OAuth 2.0 (`oauth`): register an app at keys.developer.keap.com and enter its client ID and secret on the connect page. Add Tama's redirect URI to the app's allowed callbacks. Authorization at `accounts.infusionsoft.com`, tokens from `api.infusionsoft.com/token`, single scope `full`.
 
 **Known gaps:** The XML-RPC API is not covered. The v1 and v2 documents overlap, so some operations appear in both.

@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/freshdesk",
+  "name": "@tama/freshdesk",
   "description": "Freshdesk helpdesk: tickets, conversations, contacts, companies, agents, groups, canned responses, knowledge base and settings.",
   "private": true,
   "type": "module",

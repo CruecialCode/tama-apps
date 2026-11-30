@@ -1,5 +1,5 @@
 {
-  "name": "@executor.sh/fixer",
+  "name": "@tama/fixer",
   "description": "Real-time and historical foreign exchange rates and currency conversion with Fixer.",
   "private": true,
   "type": "module",
