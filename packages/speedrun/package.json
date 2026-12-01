@@ -1,0 +1,12 @@
+{
+  "name": "@tama/speedrun",
+  "description": "Speedrun.com API v1: search games, categories, world records, leaderboards, runner profiles, personal bests, and verified runs.",
+  "private": true,
+  "type": "module",
+  "executor": {
+    "title": "Speedrun.com"
+  },
+  "dependencies": {
+    "apps": "0.0.1-beta.148"
+  }
+}

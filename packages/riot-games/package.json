@@ -1,0 +1,12 @@
+{
+  "name": "@tama/riot-games",
+  "description": "Riot Games API for League of Legends, Teamfight Tactics, and VALORANT: Riot IDs, ranked tiers, match history, champion mastery, and status.",
+  "private": true,
+  "type": "module",
+  "executor": {
+    "title": "Riot Games"
+  },
+  "dependencies": {
+    "apps": "0.0.1-beta.148"
+  }
+}

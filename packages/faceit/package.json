@@ -1,0 +1,12 @@
+{
+  "name": "@tama/faceit",
+  "description": "FACEIT Data API v4: player lookup, CS2 ELO and skill level, match history, match stats, leaderboards, hubs, and championships.",
+  "private": true,
+  "type": "module",
+  "executor": {
+    "title": "FACEIT"
+  },
+  "dependencies": {
+    "apps": "0.0.1-beta.148"
+  }
+}

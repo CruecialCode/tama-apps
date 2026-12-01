@@ -1,0 +1,12 @@
+{
+  "name": "@tama/lichess",
+  "description": "Lichess API: player profiles, rating history, recent games, ongoing matches, daily puzzles, leaderboards, and cloud engine evaluations.",
+  "private": true,
+  "type": "module",
+  "executor": {
+    "title": "Lichess"
+  },
+  "dependencies": {
+    "apps": "0.0.1-beta.148"
+  }
+}

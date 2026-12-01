@@ -1,0 +1,12 @@
+{
+  "name": "@tama/steam",
+  "description": "Steam Web API and Store: owned games, playtime, recently played games, achievements, player profiles, friends list, and game news.",
+  "private": true,
+  "type": "module",
+  "executor": {
+    "title": "Steam"
+  },
+  "dependencies": {
+    "apps": "0.0.1-beta.148"
+  }
+}

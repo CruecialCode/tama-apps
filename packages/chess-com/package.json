@@ -1,0 +1,12 @@
+{
+  "name": "@tama/chess-com",
+  "description": "Chess.com Published-Data API: player profiles, ratings, monthly game archives, ongoing games, leaderboards, and daily puzzles.",
+  "private": true,
+  "type": "module",
+  "executor": {
+    "title": "Chess.com"
+  },
+  "dependencies": {
+    "apps": "0.0.1-beta.148"
+  }
+}
